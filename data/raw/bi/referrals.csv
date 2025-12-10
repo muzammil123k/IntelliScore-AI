@@ -1,0 +1,1001 @@
+referral_id,partner_id,partner_name,partner_tier,partner_region,product_id,product_name,product_category,client_name,client_email,client_credit_score,client_income_level,deal_value,commission_rate,commission_earned,status,submitted_date,response_time_hours,documentation_completeness
+REF_000000,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Cheryl Randolph,rita13@example.net,766.0,Medium,89949.59,0.06,0.0,Submitted,2025-03-28,171.14,0.5863
+REF_000001,PART_0023,Eaton LLC,Bronze,East,PROD_002,Credit Card,Cards,Hunter Wade,novakjames@example.com,518.0,High,2783.64,0.03,0.0,Contacted,2025-07-25,58.28,0.6732
+REF_000002,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,John Smith,martinjessica@example.org,754.0,High,318126.94,0.06,0.0,Lost,2025-09-06,31.89,0.9525
+REF_000003,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Kristin Kaiser,singhkimberly@example.com,615.0,Low,3204.9,0.02,0.0,Submitted,2025-03-16,173.39,0.7487
+REF_000004,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_004,Business Loan,Loans,Christopher Jackson,danielsanchez@example.net,565.0,Medium,347185.63,0.06,20831.14,Won,2025-04-25,4.09,0.5914
+REF_000005,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Dylan Palmer,brownmadeline@example.net,633.0,Low,261058.32,0.06,0.0,Proposal,2025-11-25,8.29,0.72
+REF_000006,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Kenneth Barrett,richardjackson@example.net,646.0,Very High,5283.49,0.02,105.67,Won,2025-06-22,19.69,0.2966
+REF_000007,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_002,Credit Card,Cards,Andrea Mcintosh,cisnerostiffany@example.org,700.0,Medium,2106.43,0.03,0.0,Lost,2025-04-05,128.29,0.743
+REF_000008,PART_0047,Barton-Stafford,Silver,East,PROD_003,Personal Loan,Loans,Lauren Diaz,tbailey@example.net,771.0,High,13871.72,0.05,693.59,Won,2025-06-30,77.76,0.5869
+REF_000009,PART_0031,Watkins-Randall,Bronze,South,PROD_002,Credit Card,Cards,John Walker,perkinsvincent@example.net,644.0,High,5033.37,0.03,0.0,Qualified,2025-02-14,31.42,0.3749
+REF_000010,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_004,Business Loan,Loans,Frederick Lewis,mckenziealexander@example.com,684.0,High,276723.19,0.06,16603.39,Won,2025-01-19,44.96,0.4672
+REF_000011,PART_0034,Foster-Richardson,Platinum,South,PROD_004,Business Loan,Loans,Michael Nelson,christymontgomery@example.com,665.0,Low,122048.25,0.06,0.0,Qualified,2025-05-14,10.87,0.8943
+REF_000012,PART_0003,Acosta-Parrish,Silver,West,PROD_003,Personal Loan,Loans,Sarah Torres,emilyhernandez@example.org,575.0,Very High,97863.38,0.05,0.0,Proposal,2025-09-20,31.35,0.7079
+REF_000013,PART_0016,Hodge Inc,Bronze,North,PROD_001,Savings Account,Deposits,Caitlin Lyons,harrisondavid@example.net,731.0,Very High,3172.73,0.02,0.0,Lost,2025-04-27,63.97,0.7601
+REF_000014,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Lisa Gross,justin29@example.net,729.0,Medium,4359.75,0.02,0.0,Lost,2025-08-16,42.6,0.3389
+REF_000015,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,Lisa Martinez,joneskristen@example.net,721.0,Very High,5867.17,0.03,176.02,Won,2025-06-26,21.93,0.8385
+REF_000016,PART_0043,Logan and Sons,Platinum,West,PROD_005,Investment Account,Investments,Gregory Gallagher,william58@example.net,615.0,Low,188714.06,0.045,8492.13,Won,2025-06-11,14.45,0.9481
+REF_000017,PART_0009,Brown-Miller,Gold,West,PROD_001,Savings Account,Deposits,Raymond Hunt,jeffrey38@example.net,756.0,High,5161.64,0.02,0.0,Submitted,2025-04-28,38.72,0.6743
+REF_000018,PART_0008,Washington-Rodriguez,Silver,West,PROD_003,Personal Loan,Loans,Micheal Adams,chavezmichele@example.com,701.0,High,41867.37,0.05,0.0,Lost,2025-08-26,40.04,0.5873
+REF_000019,PART_0002,Peterson-Hart,Gold,South,PROD_004,Business Loan,Loans,Tara Lutz,georgelogan@example.com,777.0,Very High,223398.68,0.06,13403.92,Won,2025-04-18,59.31,0.6904
+REF_000020,PART_0049,Smith and Sons,Bronze,North,PROD_004,Business Loan,Loans,Cynthia Hill,aaronbaker@example.net,681.0,High,255017.4,0.06,15301.04,Won,2025-11-03,112.17,0.6358
+REF_000021,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Maria Ramsey,laurahamilton@example.net,684.0,High,7143.03,0.02,0.0,Submitted,2025-10-13,76.96,0.3897
+REF_000022,PART_0047,Barton-Stafford,Silver,East,PROD_003,Personal Loan,Loans,Duane Moore,sarah38@example.org,775.0,Very High,36354.92,0.05,0.0,Contacted,2025-11-14,2.86,0.7691
+REF_000023,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_005,Investment Account,Investments,Angela Simpson,kellerdavid@example.net,651.0,Medium,133905.49,0.045,0.0,Contacted,2025-11-24,76.64,0.6716
+REF_000024,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_003,Personal Loan,Loans,Gregory Joyce,rachel29@example.net,757.0,Very High,20227.51,0.05,1011.38,Won,2025-07-16,46.56,0.5166
+REF_000025,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_001,Savings Account,Deposits,Amanda Jenkins,sandra84@example.org,678.0,Very High,6437.81,0.02,0.0,Contacted,2025-04-19,4.93,0.788
+REF_000026,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,Katie Mcconnell,reevesemily@example.org,687.0,Low,83395.44,0.05,0.0,Submitted,2025-06-03,2.07,0.6493
+REF_000027,PART_0036,Beard and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Jennifer Powell DVM,phelpscody@example.net,715.0,Low,11860.45,0.02,0.0,Contacted,2024-12-24,12.45,0.4156
+REF_000028,PART_0040,Hebert-Soto,Bronze,Central,PROD_001,Savings Account,Deposits,Holly Robertson,jrhodes@example.com,751.0,Very High,12370.12,0.02,0.0,Qualified,2025-11-05,4.81,0.3272
+REF_000029,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Austin Kerr,yodermelissa@example.org,608.0,Medium,110017.46,0.045,4950.79,Won,2025-04-06,55.94,0.9179
+REF_000030,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_001,Savings Account,Deposits,Thomas Garcia,roblesabigail@example.org,660.0,Low,8264.83,0.02,0.0,Contacted,2025-01-04,73.2,0.7233
+REF_000031,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Paul Gomez,jessica59@example.com,694.0,Medium,22124.52,0.05,1106.23,Won,2025-07-03,31.08,0.9411
+REF_000032,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Gary Carrillo,burnsjonathan@example.net,850.0,High,56586.58,0.05,0.0,Lost,2025-12-01,43.21,0.5445
+REF_000033,PART_0049,Smith and Sons,Bronze,North,PROD_002,Credit Card,Cards,Jesse Campos,william99@example.net,776.0,High,3038.22,0.03,0.0,Contacted,2025-02-01,19.74,0.6193
+REF_000034,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Mark Martin,patrickbarrett@example.org,743.0,Low,3430.78,0.02,68.62,Won,2025-07-09,53.44,0.6684
+REF_000035,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_004,Business Loan,Loans,Scott Morris,wchase@example.org,679.0,Very High,253547.58,0.06,0.0,Submitted,2025-04-16,49.17,0.583
+REF_000036,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,Christine Hanna,colemanryan@example.net,730.0,Very High,132194.79,0.06,7931.69,Won,2025-11-08,12.71,0.6456
+REF_000037,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Mr. David Taylor,runderwood@example.net,762.0,Low,85766.01,0.045,3859.47,Won,2025-01-20,150.17,0.6609
+REF_000038,PART_0036,Beard and Sons,Bronze,Central,PROD_005,Investment Account,Investments,Debra Harvey,julia93@example.net,785.0,Very High,135468.04,0.045,0.0,Contacted,2025-08-16,23.1,0.6374
+REF_000039,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Leonard Schultz,kyleschultz@example.org,682.0,Very High,5885.99,0.02,0.0,Contacted,2025-10-01,133.0,0.7626
+REF_000040,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Richard Fitzgerald,james30@example.net,650.0,High,3587.59,0.03,0.0,Qualified,2025-06-16,269.22,0.8616
+REF_000041,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_002,Credit Card,Cards,Fred Koch,bethanyhoward@example.org,828.0,Medium,1498.1,0.03,0.0,Qualified,2025-08-09,48.53,0.559
+REF_000042,PART_0049,Smith and Sons,Bronze,North,PROD_002,Credit Card,Cards,Angela Harris,robertadams@example.net,709.0,Very High,2232.34,0.03,0.0,Proposal,2025-10-25,15.23,0.3971
+REF_000043,PART_0038,Kirk Group,Silver,South,PROD_002,Credit Card,Cards,Katelyn James,mendozajackie@example.org,735.0,High,3097.82,0.03,0.0,Submitted,2025-03-13,3.36,0.4468
+REF_000044,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,Jacob Thomas,hannah60@example.net,635.0,High,4811.59,0.03,0.0,Submitted,2025-06-13,160.2,0.8395
+REF_000045,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Kimberly Elliott,tchoi@example.net,850.0,Low,4526.66,0.03,135.8,Won,2025-01-16,30.5,0.6879
+REF_000046,PART_0006,Mcmillan PLC,Bronze,Central,PROD_005,Investment Account,Investments,James Richards,plopez@example.com,583.0,Medium,74263.48,0.045,3341.86,Won,2025-11-26,3.41,0.3875
+REF_000047,PART_0027,Parrish Inc,Silver,Central,PROD_003,Personal Loan,Loans,Danielle Daniel,brett82@example.org,636.0,Medium,75717.1,0.05,3785.86,Won,2025-04-14,3.7,0.8153
+REF_000048,PART_0022,Larson PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Carol Crane,kimberlypennington@example.org,613.0,Low,4421.18,0.02,0.0,Lost,2025-03-16,32.1,0.66
+REF_000049,PART_0001,Solomon-Ward,Platinum,North,PROD_002,Credit Card,Cards,Jessica Murray,callen@example.net,633.0,Low,2421.18,0.03,72.64,Won,2025-06-21,63.63,0.9181
+REF_000050,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_005,Investment Account,Investments,Natasha Brown MD,zroberts@example.com,620.0,Low,102960.53,0.045,0.0,Lost,2025-04-09,7.36,0.6625
+REF_000051,PART_0012,Poole-Holmes,Gold,Central,PROD_004,Business Loan,Loans,Sarah Mccarthy,mho@example.net,689.0,Low,460596.58,0.06,0.0,Qualified,2025-08-16,20.83,0.7424
+REF_000052,PART_0020,Mitchell LLC,Silver,North,PROD_001,Savings Account,Deposits,Meredith Gonzalez,whardy@example.org,639.0,Low,6868.13,0.02,0.0,Contacted,2025-04-07,37.78,0.8208
+REF_000053,PART_0032,Weaver-Nguyen,Bronze,South,PROD_002,Credit Card,Cards,David Evans,deleondavid@example.net,698.0,Medium,4238.97,0.03,0.0,Qualified,2025-09-22,189.59,0.7826
+REF_000054,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Joshua Rose,denise94@example.com,740.0,Low,3730.33,0.03,0.0,Proposal,2025-01-29,51.58,0.6353
+REF_000055,PART_0047,Barton-Stafford,Silver,East,PROD_002,Credit Card,Cards,Joseph Booth,kennethfrench@example.net,707.0,Low,1630.61,0.03,48.92,Won,2025-09-16,105.37,0.1927
+REF_000056,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Diana Park,allisonvargas@example.net,666.0,Low,3380.2,0.03,0.0,Lost,2025-11-12,26.98,0.8451
+REF_000057,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Glenda Cruz,brittanydeleon@example.com,745.0,High,1149.6,0.03,0.0,Lost,2025-03-02,7.05,0.6546
+REF_000058,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Emily Horton,johnsonwayne@example.org,700.0,Medium,848.33,0.03,25.45,Won,2025-10-08,22.31,0.6466
+REF_000059,PART_0001,Solomon-Ward,Platinum,North,PROD_001,Savings Account,Deposits,Evelyn Simmons,davidjohnson@example.net,685.0,Low,3513.89,0.02,70.28,Won,2025-01-23,28.11,0.8226
+REF_000060,PART_0018,Miller-Martinez,Silver,West,PROD_001,Savings Account,Deposits,Mrs. Tina Tate,zwoodard@example.org,741.0,Very High,6533.93,0.02,130.68,Won,2025-11-22,21.05,0.3329
+REF_000061,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Shelly Hunter,cynthiaward@example.org,761.0,Very High,98316.41,0.06,0.0,Contacted,2025-10-30,74.35,0.871
+REF_000062,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_005,Investment Account,Investments,Cheryl Walton,stephanieflores@example.net,696.0,Low,27195.82,0.045,1223.81,Won,2025-11-30,79.94,0.4486
+REF_000063,PART_0016,Hodge Inc,Bronze,North,PROD_001,Savings Account,Deposits,Wayne Smith,andrewspaul@example.net,792.0,Medium,6163.45,0.02,0.0,Proposal,2025-01-26,145.98,0.3243
+REF_000064,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Michelle Sherman,marktanner@example.org,786.0,Medium,2753.56,0.03,82.61,Won,2025-02-15,81.9,0.8899
+REF_000065,PART_0020,Mitchell LLC,Silver,North,PROD_004,Business Loan,Loans,Jacob Turner,murphyjillian@example.org,677.0,High,271464.89,0.06,0.0,Contacted,2025-07-12,73.75,0.5219
+REF_000066,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Amy Baker,elizabeththomas@example.com,756.0,Medium,9941.37,0.02,198.83,Won,2025-11-24,22.43,0.1961
+REF_000067,PART_0032,Weaver-Nguyen,Bronze,South,PROD_002,Credit Card,Cards,Brenda Williams,lindadavis@example.org,558.0,Very High,2852.56,0.03,0.0,Submitted,2025-01-02,53.31,0.4271
+REF_000068,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,James Jones,fparker@example.org,752.0,Low,117947.72,0.045,5307.65,Won,2025-06-14,86.09,0.8599
+REF_000069,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Daisy Williamson,jack36@example.org,618.0,Medium,2470.37,0.02,0.0,Qualified,2024-12-21,12.66,0.7354
+REF_000070,PART_0030,Key LLC,Silver,East,PROD_001,Savings Account,Deposits,James Jackson,kgonzalez@example.com,716.0,High,5289.44,0.02,0.0,Qualified,2025-02-07,39.07,0.7631
+REF_000071,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Karen Cunningham,joseph42@example.net,478.0,Low,4063.06,0.02,0.0,Contacted,2025-09-11,0.65,0.883
+REF_000072,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Robert Walsh,jennifer33@example.net,642.0,Medium,2003.25,0.03,0.0,Proposal,2024-12-17,106.13,0.6432
+REF_000073,PART_0030,Key LLC,Silver,East,PROD_003,Personal Loan,Loans,Michael Mclaughlin,chad51@example.org,523.0,Medium,30197.09,0.05,0.0,Qualified,2025-08-01,1.52,0.5286
+REF_000074,PART_0027,Parrish Inc,Silver,Central,PROD_003,Personal Loan,Loans,Adam Thompson,davidcook@example.org,666.0,Very High,35841.14,0.05,0.0,Proposal,2025-01-31,48.82,0.5747
+REF_000075,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,Dana King,patrick24@example.org,516.0,Medium,922.82,0.03,0.0,Submitted,2025-01-29,27.78,0.7508
+REF_000076,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_004,Business Loan,Loans,Melanie Hogan,garciajordan@example.com,789.0,Very High,205111.37,0.06,0.0,Lost,2025-03-31,8.84,0.5625
+REF_000077,PART_0034,Foster-Richardson,Platinum,South,PROD_003,Personal Loan,Loans,Lisa Norton,lindsay26@example.org,517.0,Low,68510.05,0.05,0.0,Contacted,2025-05-21,115.21,0.6646
+REF_000078,PART_0001,Solomon-Ward,Platinum,North,PROD_001,Savings Account,Deposits,Amber Franklin,kristina01@example.net,698.0,High,2877.74,0.02,57.55,Won,2025-10-06,11.26,0.6273
+REF_000079,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Bianca Mitchell,william85@example.org,732.0,Very High,54386.51,0.045,0.0,Proposal,2025-06-30,53.22,0.7872
+REF_000080,PART_0003,Acosta-Parrish,Silver,West,PROD_002,Credit Card,Cards,Jose Heath,nashjoy@example.net,724.0,High,1445.67,0.03,43.37,Won,2025-07-26,16.82,0.5657
+REF_000081,PART_0044,Rivera and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Rebecca Chase,cindymccormick@example.com,661.0,Medium,79687.98,0.05,0.0,Contacted,2025-07-22,108.44,0.5221
+REF_000082,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Jennifer Powell,xgreen@example.org,801.0,Medium,389543.85,0.06,23372.63,Won,2025-05-07,95.58,0.7229
+REF_000083,PART_0006,Mcmillan PLC,Bronze,Central,PROD_003,Personal Loan,Loans,Michelle Porter,cody57@example.com,627.0,Very High,14409.09,0.05,0.0,Qualified,2024-12-18,8.44,0.6458
+REF_000084,PART_0020,Mitchell LLC,Silver,North,PROD_001,Savings Account,Deposits,Sarah Perez,steven12@example.com,601.0,Medium,2814.05,0.02,0.0,Contacted,2025-09-25,4.6,0.6251
+REF_000085,PART_0011,Ford LLC,Platinum,South,PROD_004,Business Loan,Loans,Lauren Montoya,vcamacho@example.org,726.0,Medium,130959.77,0.06,7857.59,Won,2025-05-20,8.81,0.4338
+REF_000086,PART_0019,Freeman LLC,Bronze,West,PROD_003,Personal Loan,Loans,Cynthia Ramos,kennedykatherine@example.com,635.0,Low,39557.06,0.05,1977.85,Won,2025-10-14,18.34,0.6268
+REF_000087,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_002,Credit Card,Cards,Richard Robertson,gary71@example.net,590.0,High,2685.76,0.03,80.57,Won,2025-08-25,5.36,0.702
+REF_000088,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Melissa Lin,michael74@example.org,658.0,Low,3854.52,0.02,0.0,Proposal,2025-04-06,159.33,0.7098
+REF_000089,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_001,Savings Account,Deposits,Susan Boyd,wilkinsdennis@example.net,736.0,Very High,7767.9,0.02,0.0,Contacted,2025-07-02,249.01,0.3146
+REF_000090,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_002,Credit Card,Cards,Eugene Thomas,brandyduarte@example.org,682.0,High,1624.89,0.03,0.0,Contacted,2025-01-12,19.1,0.973
+REF_000091,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Chad Nicholson,kristen39@example.net,601.0,Low,4867.04,0.02,0.0,Proposal,2025-07-18,42.28,0.5211
+REF_000092,PART_0022,Larson PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Andrea Pitts DDS,daniel46@example.org,755.0,Very High,2005.66,0.02,0.0,Qualified,2025-06-25,81.2,0.5499
+REF_000093,PART_0038,Kirk Group,Silver,South,PROD_005,Investment Account,Investments,Tiffany Riley,tonymitchell@example.com,616.0,Medium,45452.69,0.045,0.0,Lost,2025-01-14,7.43,0.7786
+REF_000094,PART_0028,Cunningham and Sons,Silver,West,PROD_001,Savings Account,Deposits,John Jones,murphytroy@example.net,659.0,Medium,4478.08,0.02,0.0,Contacted,2025-06-29,29.52,0.6429
+REF_000095,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_002,Credit Card,Cards,Alexandra Pitts,sgriffin@example.org,646.0,High,2561.08,0.03,0.0,Submitted,2024-12-30,35.28,0.6261
+REF_000096,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,William Peterson,collinpatton@example.com,620.0,Low,42469.92,0.05,0.0,Submitted,2025-07-11,73.04,0.8857
+REF_000097,PART_0031,Watkins-Randall,Bronze,South,PROD_002,Credit Card,Cards,Carolyn West,chadgarza@example.com,813.0,Very High,3611.25,0.03,0.0,Submitted,2025-09-13,133.99,0.5995
+REF_000098,PART_0011,Ford LLC,Platinum,South,PROD_004,Business Loan,Loans,Matthew Ryan,murraybrian@example.net,766.0,Very High,280338.63,0.06,16820.32,Won,2025-10-22,53.12,0.84
+REF_000099,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_005,Investment Account,Investments,Victoria Burke,xbell@example.org,662.0,Low,118302.24,0.045,0.0,Proposal,2025-07-05,14.21,0.6375
+REF_000100,PART_0032,Weaver-Nguyen,Bronze,South,PROD_005,Investment Account,Investments,Caitlin Becker,woodswendy@example.net,587.0,Low,47043.67,0.045,0.0,Submitted,2025-10-21,3.09,0.5209
+REF_000101,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_002,Credit Card,Cards,Peter Meza,trevinojohn@example.com,758.0,High,3273.51,0.03,0.0,Proposal,2025-06-08,48.52,0.93
+REF_000102,PART_0009,Brown-Miller,Gold,West,PROD_005,Investment Account,Investments,Jessica Thomas,efletcher@example.net,669.0,Medium,171291.02,0.045,0.0,Contacted,2025-08-11,18.12,0.7778
+REF_000103,PART_0022,Larson PLC,Bronze,Central,PROD_004,Business Loan,Loans,Jon Woods,rsmith@example.com,615.0,Low,366059.43,0.06,0.0,Contacted,2025-12-01,15.4,0.5223
+REF_000104,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Cassandra Anderson,lopezsteven@example.com,744.0,High,6792.05,0.02,0.0,Contacted,2025-12-07,36.97,0.4505
+REF_000105,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,David Wilkerson,rebeccajohnson@example.org,604.0,High,44267.9,0.05,0.0,Submitted,2025-12-03,75.63,0.6495
+REF_000106,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Leslie Hensley,smithscott@example.net,643.0,Low,431337.89,0.06,0.0,Submitted,2025-02-28,10.96,0.7756
+REF_000107,PART_0049,Smith and Sons,Bronze,North,PROD_002,Credit Card,Cards,Bonnie Bradford,mooresharon@example.com,546.0,Very High,2216.94,0.03,0.0,Contacted,2025-07-14,12.36,0.6435
+REF_000108,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Paige Hill,jason28@example.com,675.0,Low,8038.44,0.02,0.0,Submitted,2025-11-29,35.74,0.3942
+REF_000109,PART_0046,Cline Ltd,Bronze,West,PROD_002,Credit Card,Cards,Carolyn Robinson,atkinsnathan@example.com,622.0,Medium,2014.29,0.03,60.43,Won,2025-06-23,35.04,0.638
+REF_000110,PART_0006,Mcmillan PLC,Bronze,Central,PROD_003,Personal Loan,Loans,Timothy Davies,emilygarcia@example.net,618.0,Low,130810.0,0.05,0.0,Contacted,2025-04-19,27.64,0.8848
+REF_000111,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_004,Business Loan,Loans,Tina Clark,hhodge@example.org,566.0,Very High,739836.5,0.06,0.0,Qualified,2025-11-17,40.61,0.6694
+REF_000112,PART_0031,Watkins-Randall,Bronze,South,PROD_002,Credit Card,Cards,Charles Perez,sdean@example.com,693.0,Very High,1259.36,0.03,0.0,Contacted,2025-07-21,60.97,0.7101
+REF_000113,PART_0038,Kirk Group,Silver,South,PROD_001,Savings Account,Deposits,Curtis Steele,uramos@example.com,609.0,Very High,4617.96,0.02,0.0,Lost,2025-09-14,47.53,0.8006
+REF_000114,PART_0046,Cline Ltd,Bronze,West,PROD_001,Savings Account,Deposits,Angelica Washington,qhoward@example.net,683.0,Low,2221.03,0.02,0.0,Lost,2025-05-30,66.61,0.6282
+REF_000115,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Julie Wright,douglascoleman@example.com,522.0,High,5119.07,0.02,0.0,Proposal,2025-07-16,2.59,0.6968
+REF_000116,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Mr. Randy Williams DDS,jacksonethan@example.com,544.0,Very High,1319.86,0.03,0.0,Submitted,2025-10-03,9.13,0.8428
+REF_000117,PART_0040,Hebert-Soto,Bronze,Central,PROD_002,Credit Card,Cards,Natalie Keller,salaslinda@example.com,694.0,Medium,3099.76,0.03,92.99,Won,2025-06-25,76.45,0.4985
+REF_000118,PART_0015,Campbell-Coffey,Bronze,East,PROD_003,Personal Loan,Loans,Melissa Powers,caleb02@example.org,632.0,Medium,67226.94,0.05,0.0,Submitted,2025-03-29,176.88,0.7653
+REF_000119,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Alan Haynes,dwalsh@example.org,650.0,Low,279547.64,0.06,16772.86,Won,2025-04-12,0.61,0.4291
+REF_000120,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Jason May,lwilson@example.net,705.0,Low,184930.2,0.06,11095.81,Won,2025-01-09,71.79,0.6062
+REF_000121,PART_0018,Miller-Martinez,Silver,West,PROD_004,Business Loan,Loans,Joshua Hunt,lferguson@example.net,667.0,Medium,293506.32,0.06,0.0,Lost,2025-10-20,1.2,0.6211
+REF_000122,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Joe Byrd,jill41@example.net,502.0,High,1026.04,0.03,0.0,Contacted,2025-01-15,1.92,0.8148
+REF_000123,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Natalie Lucas,knelson@example.org,730.0,Low,1473.43,0.03,44.2,Won,2025-06-22,10.43,0.8192
+REF_000124,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,David Ramos,jennifergriffin@example.net,676.0,Medium,112139.5,0.045,0.0,Submitted,2025-10-24,16.59,0.7405
+REF_000125,PART_0009,Brown-Miller,Gold,West,PROD_003,Personal Loan,Loans,Michael Ray,jeffreyhenson@example.org,458.0,High,61772.76,0.05,0.0,Lost,2025-10-19,3.64,0.8239
+REF_000126,PART_0002,Peterson-Hart,Gold,South,PROD_005,Investment Account,Investments,Terry Lewis,katherinecain@example.net,695.0,High,91963.48,0.045,0.0,Contacted,2025-10-11,1.14,0.844
+REF_000127,PART_0014,Wagner and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Kathy Martin,stephanie22@example.org,631.0,High,45310.0,0.05,0.0,Contacted,2024-12-17,36.73,0.6132
+REF_000128,PART_0012,Poole-Holmes,Gold,Central,PROD_004,Business Loan,Loans,John Mclaughlin,hgalloway@example.com,642.0,High,255229.18,0.06,0.0,Contacted,2025-02-26,1.3,0.7894
+REF_000129,PART_0036,Beard and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Felicia Miller,dstewart@example.com,566.0,Very High,485777.48,0.06,0.0,Lost,2025-08-10,60.24,0.5058
+REF_000130,PART_0048,Barker and Sons,Silver,Central,PROD_002,Credit Card,Cards,Kenneth Jimenez,dwolfe@example.org,727.0,Medium,2350.82,0.03,0.0,Lost,2025-11-19,70.93,0.7303
+REF_000131,PART_0009,Brown-Miller,Gold,West,PROD_002,Credit Card,Cards,Brandy Haynes,grayjeffrey@example.net,716.0,Low,2089.79,0.03,0.0,Qualified,2025-07-18,22.46,0.8988
+REF_000132,PART_0010,Zuniga-Martinez,Bronze,West,PROD_004,Business Loan,Loans,Robert Meyer,fisherkevin@example.net,768.0,Low,283936.65,0.06,0.0,Submitted,2025-09-14,3.95,0.8175
+REF_000133,PART_0033,Williams-Porter,Platinum,South,PROD_005,Investment Account,Investments,Billy Gibbs,coreymacdonald@example.com,634.0,Medium,111871.17,0.045,5034.2,Won,2025-02-25,6.51,0.7
+REF_000134,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Cindy Case,jacquelinebrown@example.com,850.0,Very High,1790.0,0.02,0.0,Submitted,2025-05-09,190.49,0.524
+REF_000135,PART_0031,Watkins-Randall,Bronze,South,PROD_005,Investment Account,Investments,Holly Kelley,moniquekramer@example.com,661.0,Very High,85419.01,0.045,0.0,Contacted,2025-04-10,168.5,0.422
+REF_000136,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Cheryl Scott,lisa18@example.org,502.0,Low,5123.34,0.02,102.47,Won,2025-01-27,32.63,0.6617
+REF_000137,PART_0034,Foster-Richardson,Platinum,South,PROD_004,Business Loan,Loans,Laura Avery,wesleytaylor@example.com,808.0,Low,503068.35,0.06,0.0,Qualified,2025-10-09,45.45,0.8637
+REF_000138,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Maureen Cantu,clarkrandy@example.org,619.0,Very High,2338.45,0.03,0.0,Proposal,2025-02-28,28.03,0.3339
+REF_000139,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,Katie Garcia,bthompson@example.com,579.0,Medium,100701.54,0.045,4531.57,Won,2025-05-02,85.11,0.3188
+REF_000140,PART_0038,Kirk Group,Silver,South,PROD_005,Investment Account,Investments,Pedro Gonzalez,georgesellers@example.com,664.0,Low,145038.04,0.045,0.0,Contacted,2025-10-08,68.89,0.6674
+REF_000141,PART_0014,Wagner and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Laura Murray,tadams@example.com,708.0,Low,71118.68,0.05,0.0,Proposal,2024-12-24,142.1,0.8032
+REF_000142,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_005,Investment Account,Investments,Mrs. Lori Fleming,wellslori@example.net,733.0,High,134211.99,0.045,6039.54,Won,2024-12-30,118.4,0.5691
+REF_000143,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Renee Scott,ksteele@example.com,741.0,Very High,28164.93,0.05,0.0,Qualified,2025-07-19,65.33,0.3869
+REF_000144,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_001,Savings Account,Deposits,Lisa Wong,nathanturner@example.org,606.0,Very High,9394.93,0.02,187.9,Won,2025-01-03,16.24,0.7521
+REF_000145,PART_0018,Miller-Martinez,Silver,West,PROD_003,Personal Loan,Loans,Ashley Walker,joe37@example.com,660.0,High,95498.99,0.05,4774.95,Won,2025-10-12,38.26,0.7362
+REF_000146,PART_0015,Campbell-Coffey,Bronze,East,PROD_003,Personal Loan,Loans,Miguel Stanley,davisjeffrey@example.net,651.0,Low,66633.14,0.05,0.0,Proposal,2025-02-22,66.99,0.691
+REF_000147,PART_0010,Zuniga-Martinez,Bronze,West,PROD_001,Savings Account,Deposits,Jessica Jones,holmeschristopher@example.org,565.0,Low,12975.81,0.02,0.0,Proposal,2025-07-27,4.51,0.5994
+REF_000148,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Rhonda Rodriguez,asmith@example.net,626.0,Medium,157761.76,0.045,0.0,Proposal,2025-05-28,113.37,0.489
+REF_000149,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Justin Jackson,jeremiah60@example.org,744.0,Medium,344739.58,0.06,0.0,Qualified,2025-12-07,26.67,0.6692
+REF_000150,PART_0038,Kirk Group,Silver,South,PROD_005,Investment Account,Investments,Eric Nicholson,michael46@example.org,576.0,Very High,83731.22,0.045,0.0,Submitted,2025-11-05,28.6,0.5299
+REF_000151,PART_0040,Hebert-Soto,Bronze,Central,PROD_001,Savings Account,Deposits,Susan Cummings,andersonpamela@example.net,648.0,Low,3063.5,0.02,61.27,Won,2025-05-26,34.24,0.7343
+REF_000152,PART_0034,Foster-Richardson,Platinum,South,PROD_003,Personal Loan,Loans,Michael Evans,stacey03@example.net,767.0,Very High,24700.15,0.05,0.0,Contacted,2025-10-12,2.36,0.7838
+REF_000153,PART_0022,Larson PLC,Bronze,Central,PROD_005,Investment Account,Investments,James Alexander,kimberlyrose@example.net,685.0,Medium,144436.62,0.045,6499.65,Won,2025-03-21,86.47,0.4629
+REF_000154,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Jeffery Robinson,abbottdebbie@example.net,742.0,Very High,62056.02,0.05,3102.8,Won,2025-04-17,12.33,0.8641
+REF_000155,PART_0003,Acosta-Parrish,Silver,West,PROD_001,Savings Account,Deposits,Melinda Pace,john91@example.com,650.0,High,4209.76,0.02,84.2,Won,2025-09-13,21.8,0.8917
+REF_000156,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Norma Clark,lferrell@example.com,741.0,Very High,229744.46,0.06,0.0,Proposal,2025-07-28,10.19,0.7163
+REF_000157,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,Katherine Robinson,audrey42@example.org,760.0,Medium,157488.2,0.06,0.0,Qualified,2025-06-07,64.12,0.2308
+REF_000158,PART_0021,Hunter-Williams,Bronze,South,PROD_003,Personal Loan,Loans,Dorothy Mitchell,norriskatrina@example.net,560.0,Very High,37709.99,0.05,0.0,Qualified,2025-03-17,23.19,0.4243
+REF_000159,PART_0022,Larson PLC,Bronze,Central,PROD_005,Investment Account,Investments,Larry Mack,caldwellchad@example.com,711.0,Very High,89687.14,0.045,4035.92,Won,2025-06-20,112.46,0.9075
+REF_000160,PART_0032,Weaver-Nguyen,Bronze,South,PROD_004,Business Loan,Loans,Colleen Molina,erin63@example.net,785.0,Medium,131205.88,0.06,0.0,Proposal,2025-03-20,162.63,0.5341
+REF_000161,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_004,Business Loan,Loans,Joyce Molina,lpratt@example.org,606.0,Very High,289383.66,0.06,0.0,Contacted,2025-12-02,27.01,0.66
+REF_000162,PART_0003,Acosta-Parrish,Silver,West,PROD_004,Business Loan,Loans,Lance Smith,amcbride@example.org,609.0,Low,479446.96,0.06,0.0,Qualified,2025-03-29,4.01,0.8316
+REF_000163,PART_0014,Wagner and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Joanne Jones,alexandrabaker@example.net,637.0,High,3705.36,0.02,0.0,Qualified,2025-11-11,27.12,0.6277
+REF_000164,PART_0001,Solomon-Ward,Platinum,North,PROD_003,Personal Loan,Loans,Zachary Leon,jamesrobinson@example.com,677.0,Low,142282.03,0.05,0.0,Proposal,2025-08-15,0.31,0.678
+REF_000165,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Jared Copeland,jamesliu@example.com,706.0,Very High,11229.57,0.02,0.0,Lost,2025-08-28,36.77,0.9405
+REF_000166,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,Carlos Ramos,perkinsgary@example.org,700.0,Very High,1152.44,0.03,0.0,Contacted,2025-07-04,40.92,0.2923
+REF_000167,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Kenneth Long,jamesjohnson@example.com,722.0,Very High,151761.09,0.06,0.0,Lost,2025-06-09,41.67,0.5141
+REF_000168,PART_0018,Miller-Martinez,Silver,West,PROD_005,Investment Account,Investments,Jason Munoz,brookskevin@example.com,632.0,Low,55197.62,0.045,0.0,Qualified,2025-03-28,67.7,0.486
+REF_000169,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,Debra Day,williamssheila@example.org,817.0,Very High,4986.47,0.02,0.0,Submitted,2025-11-07,7.63,0.9362
+REF_000170,PART_0048,Barker and Sons,Silver,Central,PROD_001,Savings Account,Deposits,Sara Boyd,xyu@example.org,629.0,High,11618.74,0.02,0.0,Submitted,2025-04-07,29.82,0.5095
+REF_000171,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Miranda Martin,dustinpratt@example.net,581.0,Medium,139171.74,0.06,8350.3,Won,2025-11-27,1.25,0.8018
+REF_000172,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Bryan Curtis,brendahopkins@example.net,696.0,Medium,187944.76,0.06,0.0,Lost,2025-11-08,47.86,0.5578
+REF_000173,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Jeffrey Williams,bsmith@example.com,592.0,Very High,1896.78,0.03,0.0,Submitted,2025-08-25,21.26,0.5141
+REF_000174,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Matthew Khan,paulaarnold@example.org,709.0,High,1713.12,0.03,51.39,Won,2025-11-17,5.8,0.8826
+REF_000175,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_001,Savings Account,Deposits,Sarah Sellers,ylawrence@example.net,618.0,High,7447.32,0.02,0.0,Contacted,2025-04-18,42.38,0.6794
+REF_000176,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Paul Daniels,tylerhumphrey@example.net,682.0,High,241588.94,0.06,0.0,Contacted,2025-02-05,87.79,0.8718
+REF_000177,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,Timothy Hart,gary65@example.net,686.0,Low,2540.02,0.03,76.2,Won,2025-01-22,77.58,0.5956
+REF_000178,PART_0013,Sharp and Sons,Bronze,South,PROD_005,Investment Account,Investments,Amanda Thompson,willisbrittney@example.org,565.0,Medium,279800.2,0.045,0.0,Submitted,2025-05-23,81.31,0.4133
+REF_000179,PART_0030,Key LLC,Silver,East,PROD_004,Business Loan,Loans,Lonnie Coleman,michael92@example.org,669.0,Medium,319967.34,0.06,0.0,Qualified,2025-02-16,1.08,0.7156
+REF_000180,PART_0046,Cline Ltd,Bronze,West,PROD_004,Business Loan,Loans,Chloe Baker,gphillips@example.org,709.0,Medium,175577.15,0.06,10534.63,Won,2025-04-20,12.59,0.8271
+REF_000181,PART_0043,Logan and Sons,Platinum,West,PROD_001,Savings Account,Deposits,Sonya Clayton,whitneyowens@example.net,715.0,Very High,12427.03,0.02,248.54,Won,2025-04-14,37.77,0.7003
+REF_000182,PART_0021,Hunter-Williams,Bronze,South,PROD_005,Investment Account,Investments,Joseph Quinn,douglasgary@example.net,745.0,Medium,83167.82,0.045,0.0,Lost,2025-11-24,42.54,0.4565
+REF_000183,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Paula Juarez,aaronswanson@example.com,637.0,Very High,166152.25,0.06,0.0,Contacted,2025-06-16,19.61,0.5348
+REF_000184,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Jesse Butler,wwise@example.com,680.0,Medium,134157.71,0.06,0.0,Lost,2025-09-21,19.99,0.9039
+REF_000185,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Cindy Chambers,markkramer@example.com,648.0,High,100612.77,0.05,0.0,Contacted,2025-05-27,7.5,0.9649
+REF_000186,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Kim Gonzales,heatherrojas@example.com,690.0,High,530500.85,0.06,0.0,Qualified,2025-12-03,8.12,0.9273
+REF_000187,PART_0022,Larson PLC,Bronze,Central,PROD_002,Credit Card,Cards,Sabrina Lee,bfields@example.com,568.0,Medium,823.99,0.03,0.0,Lost,2025-09-16,8.18,0.9563
+REF_000188,PART_0001,Solomon-Ward,Platinum,North,PROD_002,Credit Card,Cards,Jeffrey Sanchez,morrowalex@example.org,687.0,High,3775.44,0.03,0.0,Contacted,2025-05-13,55.24,0.7605
+REF_000189,PART_0036,Beard and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Patrick Miles,laurenwebster@example.org,697.0,High,35570.41,0.05,0.0,Lost,2025-11-05,32.14,0.747
+REF_000190,PART_0044,Rivera and Sons,Bronze,Central,PROD_002,Credit Card,Cards,James Holland,victoriawinters@example.net,736.0,High,1585.86,0.03,0.0,Contacted,2025-01-16,10.53,0.5271
+REF_000191,PART_0008,Washington-Rodriguez,Silver,West,PROD_004,Business Loan,Loans,Brandi Nelson,michaelwilson@example.com,612.0,High,637145.57,0.06,0.0,Lost,2025-02-25,14.7,0.6813
+REF_000192,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_005,Investment Account,Investments,Lisa Ortiz,georgebrittany@example.org,660.0,Medium,56460.2,0.045,0.0,Lost,2025-05-18,78.81,0.6783
+REF_000193,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_005,Investment Account,Investments,Sharon Kelly,bperez@example.org,638.0,Low,173063.65,0.045,7787.86,Won,2025-07-03,18.48,0.786
+REF_000194,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Sean Brown,donnahines@example.com,552.0,High,3004.07,0.02,60.08,Won,2025-08-31,14.59,0.8002
+REF_000195,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_004,Business Loan,Loans,Robert Tapia,amanda32@example.net,626.0,Very High,217677.85,0.06,0.0,Qualified,2025-12-03,11.23,0.9521
+REF_000196,PART_0002,Peterson-Hart,Gold,South,PROD_002,Credit Card,Cards,Lisa Ryan,jesse94@example.org,759.0,High,3126.07,0.03,93.78,Won,2025-01-15,16.74,0.8432
+REF_000197,PART_0013,Sharp and Sons,Bronze,South,PROD_004,Business Loan,Loans,Troy Walsh,jparks@example.org,733.0,Medium,114987.02,0.06,0.0,Submitted,2025-10-04,3.98,0.947
+REF_000198,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Christopher Pennington,michelle33@example.net,787.0,Low,3335.54,0.03,0.0,Submitted,2025-10-23,43.82,0.8581
+REF_000199,PART_0022,Larson PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Samantha Hernandez,walshaaron@example.com,546.0,High,5086.42,0.02,0.0,Lost,2025-05-02,1.49,0.3818
+REF_000200,PART_0008,Washington-Rodriguez,Silver,West,PROD_002,Credit Card,Cards,Penny Johnson,aporter@example.org,645.0,Very High,2653.43,0.03,79.6,Won,2025-09-28,39.68,0.8875
+REF_000201,PART_0024,Smith LLC,Silver,North,PROD_002,Credit Card,Cards,Shawn Hughes,phamryan@example.net,733.0,Low,2709.1,0.03,81.27,Won,2025-03-05,51.71,0.7376
+REF_000202,PART_0013,Sharp and Sons,Bronze,South,PROD_004,Business Loan,Loans,Scott Bailey,karen15@example.net,583.0,Very High,716258.84,0.06,0.0,Submitted,2025-10-28,31.05,0.7947
+REF_000203,PART_0020,Mitchell LLC,Silver,North,PROD_003,Personal Loan,Loans,David Thomas,taylor81@example.org,602.0,Low,36564.03,0.05,0.0,Qualified,2025-11-16,2.08,0.3706
+REF_000204,PART_0038,Kirk Group,Silver,South,PROD_003,Personal Loan,Loans,John Diaz,kathleencollins@example.net,558.0,Low,51675.91,0.05,0.0,Lost,2025-05-21,38.2,0.6775
+REF_000205,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_001,Savings Account,Deposits,Kimberly Barker,christinenelson@example.net,559.0,High,2792.05,0.02,0.0,Qualified,2025-10-07,113.69,0.4827
+REF_000206,PART_0043,Logan and Sons,Platinum,West,PROD_005,Investment Account,Investments,Michelle Jenkins,julie57@example.net,690.0,Low,77697.48,0.045,3496.39,Won,2025-09-07,50.71,0.7317
+REF_000207,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Randy Smith,jhodge@example.net,773.0,High,2229.01,0.03,0.0,Submitted,2025-05-23,84.68,0.5155
+REF_000208,PART_0010,Zuniga-Martinez,Bronze,West,PROD_002,Credit Card,Cards,Lisa Williams,gregory22@example.org,626.0,Medium,2257.76,0.03,0.0,Contacted,2025-12-08,56.03,0.4546
+REF_000209,PART_0021,Hunter-Williams,Bronze,South,PROD_005,Investment Account,Investments,Melissa Baxter,mwilliams@example.org,672.0,High,163031.39,0.045,7336.41,Won,2025-11-10,4.76,0.778
+REF_000210,PART_0012,Poole-Holmes,Gold,Central,PROD_004,Business Loan,Loans,Victoria Anderson,reginaldrobles@example.org,590.0,High,116177.47,0.06,6970.65,Won,2025-11-24,30.37,0.885
+REF_000211,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,Jerry Walton,bgreene@example.com,634.0,Low,2196.67,0.02,43.93,Won,2025-11-03,15.28,0.7178
+REF_000212,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Timothy Moore,lewischristine@example.org,702.0,Low,232342.96,0.06,0.0,Submitted,2025-06-12,24.55,0.4725
+REF_000213,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_002,Credit Card,Cards,Amy Schwartz,rsmith@example.com,566.0,Very High,2538.13,0.03,0.0,Qualified,2025-05-14,53.49,0.5163
+REF_000214,PART_0022,Larson PLC,Bronze,Central,PROD_002,Credit Card,Cards,Benjamin Hicks,samueljohnson@example.com,760.0,Very High,3176.8,0.03,95.3,Won,2024-12-25,20.62,0.576
+REF_000215,PART_0012,Poole-Holmes,Gold,Central,PROD_003,Personal Loan,Loans,Ray Jackson MD,lunathomas@example.net,672.0,High,36643.11,0.05,0.0,Submitted,2025-08-22,2.41,0.7411
+REF_000216,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Joseph Larsen,angelazuniga@example.com,714.0,Very High,7050.7,0.02,0.0,Submitted,2025-02-12,30.97,0.5249
+REF_000217,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Jennifer Fischer,hector79@example.org,613.0,Very High,37993.27,0.05,0.0,Proposal,2025-08-27,34.92,0.6445
+REF_000218,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Hannah Reed,jacobcastillo@example.com,850.0,Medium,60656.24,0.045,0.0,Lost,2025-05-24,133.83,0.6591
+REF_000219,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,Sarah Chapman,hmckee@example.com,737.0,Low,139802.59,0.045,0.0,Qualified,2025-07-12,93.52,0.509
+REF_000220,PART_0024,Smith LLC,Silver,North,PROD_003,Personal Loan,Loans,Miss Carolyn Oneal,kathleenhernandez@example.net,850.0,Low,38468.85,0.05,0.0,Lost,2025-03-10,96.37,0.6845
+REF_000221,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Alexandria Cruz,millerrachel@example.com,703.0,Very High,7444.93,0.02,148.9,Won,2025-11-25,103.76,0.3624
+REF_000222,PART_0040,Hebert-Soto,Bronze,Central,PROD_005,Investment Account,Investments,Jack Evans,emitchell@example.org,506.0,Very High,91006.93,0.045,0.0,Submitted,2025-06-25,184.48,0.5619
+REF_000223,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Sean Byrd,daniel18@example.org,756.0,Very High,64804.43,0.05,0.0,Submitted,2025-06-11,3.24,0.6652
+REF_000224,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_001,Savings Account,Deposits,Michelle Kim MD,davidfoster@example.org,576.0,Very High,1709.86,0.02,34.2,Won,2025-03-23,37.13,0.7215
+REF_000225,PART_0008,Washington-Rodriguez,Silver,West,PROD_004,Business Loan,Loans,Michelle Richardson,morsedavid@example.org,578.0,High,100977.83,0.06,0.0,Qualified,2024-12-28,23.16,0.6664
+REF_000226,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Cheryl Wade,philip31@example.org,607.0,Low,33839.38,0.045,0.0,Proposal,2025-08-27,27.18,0.5195
+REF_000227,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,Sharon Sweeney,ryandean@example.com,827.0,Medium,2877.4,0.03,0.0,Lost,2025-04-19,31.19,0.8246
+REF_000228,PART_0034,Foster-Richardson,Platinum,South,PROD_001,Savings Account,Deposits,Angela Davila,usanders@example.net,716.0,Low,3740.45,0.02,0.0,Qualified,2025-08-06,32.47,0.7673
+REF_000229,PART_0038,Kirk Group,Silver,South,PROD_003,Personal Loan,Loans,Paul Smith,manndiane@example.com,640.0,Low,34144.29,0.05,0.0,Lost,2025-04-15,10.45,0.8787
+REF_000230,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_002,Credit Card,Cards,Sandra Bates,ronnie34@example.com,841.0,Very High,2181.39,0.03,0.0,Contacted,2025-02-12,243.79,0.4386
+REF_000231,PART_0011,Ford LLC,Platinum,South,PROD_005,Investment Account,Investments,Theodore Contreras,angelamarsh@example.net,740.0,High,219962.06,0.045,0.0,Submitted,2025-06-25,8.69,0.8837
+REF_000232,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,Kerry Juarez,joseph73@example.net,742.0,Very High,7701.38,0.02,154.03,Won,2025-06-10,56.59,0.8588
+REF_000233,PART_0024,Smith LLC,Silver,North,PROD_005,Investment Account,Investments,Kathy Mccall,vbrown@example.net,688.0,High,103769.51,0.045,4669.63,Won,2025-03-09,7.21,0.53
+REF_000234,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,Melissa Snow,campbellamy@example.com,671.0,Low,60945.51,0.05,3047.28,Won,2025-01-28,28.17,0.6098
+REF_000235,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_001,Savings Account,Deposits,Michelle Harrison,mclark@example.net,687.0,High,6756.7,0.02,0.0,Qualified,2025-03-10,43.72,0.7343
+REF_000236,PART_0049,Smith and Sons,Bronze,North,PROD_003,Personal Loan,Loans,Katelyn Anderson,qshea@example.net,700.0,Very High,44334.28,0.05,0.0,Qualified,2024-12-19,63.09,0.673
+REF_000237,PART_0001,Solomon-Ward,Platinum,North,PROD_003,Personal Loan,Loans,Kenneth Glenn,lbernard@example.com,644.0,Medium,174993.26,0.05,0.0,Lost,2025-06-22,15.35,0.5435
+REF_000238,PART_0044,Rivera and Sons,Bronze,Central,PROD_005,Investment Account,Investments,Kevin Soto,robertsheppard@example.net,706.0,Very High,78881.5,0.045,3549.67,Won,2025-12-08,85.97,0.4872
+REF_000239,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Meghan Herring,morenomichael@example.net,722.0,High,92504.11,0.05,0.0,Lost,2025-06-30,15.81,0.7314
+REF_000240,PART_0030,Key LLC,Silver,East,PROD_001,Savings Account,Deposits,Alyssa Fry,adambailey@example.com,778.0,Very High,4837.8,0.02,96.76,Won,2025-06-01,36.38,0.5475
+REF_000241,PART_0008,Washington-Rodriguez,Silver,West,PROD_001,Savings Account,Deposits,Rebecca Williamson,eric67@example.net,684.0,High,8524.0,0.02,170.48,Won,2025-08-26,52.02,0.7792
+REF_000242,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Michael Hernandez,jimmy96@example.net,537.0,Low,26435.75,0.05,0.0,Contacted,2025-09-04,24.54,0.8767
+REF_000243,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Jennifer Melendez,ldean@example.com,748.0,Low,62770.2,0.05,0.0,Submitted,2025-03-19,139.39,0.6679
+REF_000244,PART_0012,Poole-Holmes,Gold,Central,PROD_003,Personal Loan,Loans,Jacob Parks,claykelly@example.net,486.0,Very High,46566.56,0.05,0.0,Contacted,2025-11-24,7.68,0.9415
+REF_000245,PART_0012,Poole-Holmes,Gold,Central,PROD_002,Credit Card,Cards,Jonathan Pierce,gharrington@example.org,795.0,Medium,1157.29,0.03,0.0,Submitted,2025-05-10,0.85,0.5294
+REF_000246,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Jared Hall,martinezharold@example.net,758.0,Low,9763.42,0.02,0.0,Contacted,2025-11-07,12.26,0.6015
+REF_000247,PART_0048,Barker and Sons,Silver,Central,PROD_002,Credit Card,Cards,Adam Reese,williamfuentes@example.net,674.0,Very High,6231.75,0.03,186.95,Won,2025-07-28,7.33,0.6552
+REF_000248,PART_0001,Solomon-Ward,Platinum,North,PROD_002,Credit Card,Cards,Debbie Harrison,kyle16@example.com,693.0,Low,2656.53,0.03,79.7,Won,2025-10-15,10.94,0.8988
+REF_000249,PART_0037,Cohen PLC,Bronze,West,PROD_002,Credit Card,Cards,Jorge Warren,valeriewilliamson@example.net,539.0,Very High,2387.58,0.03,0.0,Contacted,2025-05-20,5.94,0.39
+REF_000250,PART_0046,Cline Ltd,Bronze,West,PROD_001,Savings Account,Deposits,Michael Odonnell,nathaniel78@example.com,653.0,High,9717.36,0.02,0.0,Proposal,2024-12-30,145.36,0.7548
+REF_000251,PART_0043,Logan and Sons,Platinum,West,PROD_004,Business Loan,Loans,Sarah Duran,andrewday@example.org,631.0,Medium,215129.13,0.06,0.0,Lost,2024-12-11,40.83,0.8347
+REF_000252,PART_0037,Cohen PLC,Bronze,West,PROD_004,Business Loan,Loans,Erika Burton,ryoung@example.com,614.0,High,246930.15,0.06,0.0,Qualified,2024-12-16,19.22,0.251
+REF_000253,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_001,Savings Account,Deposits,Cynthia Carroll DVM,matthew58@example.net,608.0,Very High,5790.87,0.02,0.0,Proposal,2025-01-08,45.18,0.5735
+REF_000254,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Alexandra Alvarez,nmoore@example.com,808.0,Very High,3854.04,0.02,0.0,Contacted,2025-06-17,33.97,0.6874
+REF_000255,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_001,Savings Account,Deposits,Kyle Hunter,lisa26@example.net,631.0,High,10135.51,0.02,0.0,Contacted,2024-12-09,0.19,0.6811
+REF_000256,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Jennifer Hicks,tracy01@example.net,663.0,Medium,205589.76,0.06,0.0,Contacted,2025-06-15,11.1,0.6936
+REF_000257,PART_0004,Evans Group,Bronze,North,PROD_004,Business Loan,Loans,Whitney Smith,maxwelljasmine@example.net,700.0,High,241871.05,0.06,14512.26,Won,2025-08-09,144.07,0.8806
+REF_000258,PART_0038,Kirk Group,Silver,South,PROD_002,Credit Card,Cards,Michael Garcia,alex39@example.com,683.0,Very High,1574.84,0.03,47.25,Won,2025-09-28,51.94,0.4905
+REF_000259,PART_0008,Washington-Rodriguez,Silver,West,PROD_004,Business Loan,Loans,Brandy Zimmerman,rachelhorton@example.com,719.0,High,106425.32,0.06,0.0,Proposal,2025-10-07,17.85,0.5892
+REF_000260,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,Ashley Burke,johnmoreno@example.com,660.0,Very High,177168.08,0.045,7972.56,Won,2025-06-04,53.25,0.4971
+REF_000261,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Joseph Davis,mark25@example.org,682.0,High,5082.61,0.02,0.0,Contacted,2025-03-16,36.57,0.7748
+REF_000262,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Emma Beck,ikoch@example.org,646.0,Medium,1779.23,0.03,0.0,Qualified,2025-05-05,6.12,0.5216
+REF_000263,PART_0047,Barton-Stafford,Silver,East,PROD_003,Personal Loan,Loans,Jasmine Martin,mary97@example.com,664.0,Medium,42915.23,0.05,0.0,Proposal,2025-07-01,186.41,0.7549
+REF_000264,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_002,Credit Card,Cards,Tracey Doyle,nmiller@example.com,596.0,Very High,2843.65,0.03,85.31,Won,2025-08-31,109.63,0.474
+REF_000265,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_002,Credit Card,Cards,Emily Clark,shelly28@example.org,690.0,Low,5181.73,0.03,0.0,Submitted,2025-09-25,5.88,0.7229
+REF_000266,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Andrew Rodriguez DDS,waltervictoria@example.org,746.0,Medium,7476.22,0.02,0.0,Submitted,2025-06-24,34.23,0.4295
+REF_000267,PART_0018,Miller-Martinez,Silver,West,PROD_004,Business Loan,Loans,Daniel Rivera,thomasromero@example.net,580.0,Very High,130932.88,0.06,7855.97,Won,2024-12-09,110.5,0.6836
+REF_000268,PART_0008,Washington-Rodriguez,Silver,West,PROD_005,Investment Account,Investments,Leah Wallace,xdelacruz@example.org,688.0,Medium,126491.74,0.045,0.0,Qualified,2025-07-05,53.24,0.8083
+REF_000269,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Dustin Crawford,susanperkins@example.com,685.0,Low,199579.43,0.045,8981.07,Won,2025-03-11,19.36,0.6761
+REF_000270,PART_0036,Beard and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Charles Stokes,bhubbard@example.org,674.0,Low,105678.49,0.05,0.0,Proposal,2025-03-01,31.9,0.602
+REF_000271,PART_0036,Beard and Sons,Bronze,Central,PROD_002,Credit Card,Cards,Tami Turner,danaharding@example.com,638.0,Medium,3157.44,0.03,0.0,Contacted,2025-01-12,50.17,0.4459
+REF_000272,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_002,Credit Card,Cards,Maria Marquez,wolfemaria@example.com,654.0,Medium,1315.12,0.03,39.45,Won,2024-12-10,0.4,0.5663
+REF_000273,PART_0047,Barton-Stafford,Silver,East,PROD_002,Credit Card,Cards,Phillip Vega,sullivanglenda@example.net,707.0,Low,1460.04,0.03,0.0,Qualified,2025-07-18,85.22,0.6139
+REF_000274,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Amy Hernandez,kathleenlarson@example.com,709.0,Very High,172897.99,0.06,0.0,Proposal,2025-05-20,6.29,0.3547
+REF_000275,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,Tiffany Diaz,barrvictoria@example.net,650.0,Very High,144069.39,0.045,0.0,Proposal,2025-04-29,73.06,0.6121
+REF_000276,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Kyle Williams,timothy15@example.org,618.0,Very High,5616.52,0.02,0.0,Lost,2025-05-16,119.25,0.8828
+REF_000277,PART_0044,Rivera and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Brian Lutz,claytonboyle@example.org,614.0,Medium,3509.42,0.02,0.0,Qualified,2025-03-31,5.1,0.6674
+REF_000278,PART_0011,Ford LLC,Platinum,South,PROD_005,Investment Account,Investments,Isaac Glenn,mkerr@example.com,836.0,Very High,119535.12,0.045,0.0,Lost,2025-04-19,26.39,0.9562
+REF_000279,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Amy Coleman,ephillips@example.com,718.0,Medium,42860.57,0.045,0.0,Submitted,2025-06-13,2.41,0.8449
+REF_000280,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Michael Brown,sconley@example.org,761.0,High,165576.17,0.06,9934.57,Won,2025-07-21,69.17,0.4196
+REF_000281,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Regina Manning,ogarcia@example.net,725.0,Very High,114778.22,0.045,0.0,Qualified,2025-11-16,125.1,0.6248
+REF_000282,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_001,Savings Account,Deposits,Marilyn Camacho,emily19@example.net,615.0,High,9866.09,0.02,0.0,Lost,2025-01-28,17.03,0.178
+REF_000283,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Anthony Mendoza,lorraine71@example.com,742.0,Medium,3807.8,0.03,114.23,Won,2025-07-28,4.14,0.842
+REF_000284,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Jamie Pierce,martinezsarah@example.net,687.0,Very High,2313.36,0.02,46.27,Won,2025-02-12,25.39,0.5024
+REF_000285,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Rebecca Rodriguez,jennylewis@example.com,685.0,Low,1322.97,0.03,0.0,Proposal,2025-10-29,184.21,0.5775
+REF_000286,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Brian Torres,kathryntucker@example.org,568.0,Very High,3229.08,0.02,0.0,Lost,2025-10-22,46.66,0.7451
+REF_000287,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Thomas Armstrong,oliviameyer@example.com,619.0,Low,65107.58,0.05,0.0,Lost,2025-12-01,9.75,0.5228
+REF_000288,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Janice Elliott,chelseadelgado@example.org,835.0,High,327554.0,0.06,0.0,Proposal,2025-01-13,0.17,0.6844
+REF_000289,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,John Hernandez,vincent99@example.com,658.0,High,4198.78,0.03,0.0,Contacted,2025-07-27,9.59,0.6898
+REF_000290,PART_0040,Hebert-Soto,Bronze,Central,PROD_003,Personal Loan,Loans,Jamie Decker,fraziercolleen@example.net,660.0,Low,35845.41,0.05,0.0,Submitted,2025-03-10,31.32,0.4759
+REF_000291,PART_0009,Brown-Miller,Gold,West,PROD_003,Personal Loan,Loans,Andrea Cardenas,jensenkeith@example.org,668.0,Very High,45884.06,0.05,0.0,Contacted,2025-09-16,59.13,0.9312
+REF_000292,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,Bethany Thompson,randall50@example.com,631.0,Medium,2154.19,0.03,0.0,Contacted,2025-06-18,33.35,0.8587
+REF_000293,PART_0038,Kirk Group,Silver,South,PROD_002,Credit Card,Cards,Eric Greene,bobby45@example.net,596.0,Low,1088.03,0.03,0.0,Submitted,2025-05-06,27.51,0.4839
+REF_000294,PART_0019,Freeman LLC,Bronze,West,PROD_002,Credit Card,Cards,Brian Taylor,chelsea67@example.com,809.0,Medium,2088.4,0.03,0.0,Qualified,2025-05-19,139.16,0.5411
+REF_000295,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Dennis Moore,cruzbrittany@example.org,614.0,Very High,2933.81,0.02,58.68,Won,2025-04-13,23.28,0.3339
+REF_000296,PART_0002,Peterson-Hart,Gold,South,PROD_002,Credit Card,Cards,David Johnson,cookgregory@example.org,713.0,Medium,1366.22,0.03,0.0,Proposal,2025-04-04,23.66,0.8454
+REF_000297,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Adam Russell,hbrown@example.net,655.0,Very High,3483.13,0.02,0.0,Contacted,2025-03-21,131.26,0.5045
+REF_000298,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Michael Wilson,lindsay12@example.net,686.0,Low,1786.63,0.03,0.0,Contacted,2025-07-20,5.07,0.8496
+REF_000299,PART_0027,Parrish Inc,Silver,Central,PROD_005,Investment Account,Investments,John Strong,darrellhammond@example.org,693.0,Very High,116725.11,0.045,5252.63,Won,2025-06-03,57.99,0.8127
+REF_000300,PART_0030,Key LLC,Silver,East,PROD_001,Savings Account,Deposits,Mary Kim,david39@example.com,800.0,Low,4481.27,0.02,0.0,Proposal,2025-10-06,18.14,0.6537
+REF_000301,PART_0023,Eaton LLC,Bronze,East,PROD_003,Personal Loan,Loans,Nicholas Moss,mwilliams@example.net,570.0,Medium,51814.32,0.05,0.0,Submitted,2025-08-16,5.82,0.5143
+REF_000302,PART_0032,Weaver-Nguyen,Bronze,South,PROD_002,Credit Card,Cards,William Ellison,ijefferson@example.net,730.0,Medium,4312.64,0.03,0.0,Qualified,2025-09-21,55.87,0.4774
+REF_000303,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Denise Boyd,dmason@example.net,692.0,High,8383.39,0.02,0.0,Contacted,2025-08-31,13.61,0.5809
+REF_000304,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Felicia Edwards,charles51@example.org,823.0,Very High,9727.31,0.02,194.55,Won,2025-03-27,34.6,0.7121
+REF_000305,PART_0034,Foster-Richardson,Platinum,South,PROD_005,Investment Account,Investments,Richard Howell,ellisjessica@example.org,580.0,High,98944.96,0.045,0.0,Contacted,2025-09-13,7.31,0.8379
+REF_000306,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Carl Campos,rachel23@example.net,618.0,High,2931.52,0.03,0.0,Contacted,2025-03-29,26.67,0.6405
+REF_000307,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Kevin Watson,robertsellers@example.com,731.0,Very High,12614.27,0.02,0.0,Contacted,2025-09-21,69.39,0.455
+REF_000308,PART_0011,Ford LLC,Platinum,South,PROD_005,Investment Account,Investments,Denise Carr,laura05@example.org,594.0,Medium,91299.93,0.045,4108.5,Won,2025-08-11,49.53,0.9658
+REF_000309,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Cheryl Phillips,dixoncarlos@example.org,713.0,Medium,150965.3,0.045,6793.44,Won,2025-04-20,19.38,0.5131
+REF_000310,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Kara Stokes,gonzalezamanda@example.org,580.0,Low,4570.21,0.02,0.0,Contacted,2025-07-04,43.04,0.2896
+REF_000311,PART_0030,Key LLC,Silver,East,PROD_002,Credit Card,Cards,Michael Griffith,john00@example.com,608.0,High,1150.58,0.03,0.0,Qualified,2025-04-19,28.33,0.8356
+REF_000312,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Brandy Young,jeffreyharmon@example.net,633.0,Low,278908.71,0.06,0.0,Proposal,2025-01-19,31.95,0.5334
+REF_000313,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Lauren Guzman,robertrichards@example.org,622.0,Very High,169643.64,0.06,0.0,Lost,2025-07-09,88.11,0.5895
+REF_000314,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Alexandra Foley,amberosborn@example.net,743.0,High,463148.4,0.06,0.0,Lost,2025-06-19,39.96,0.6889
+REF_000315,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_005,Investment Account,Investments,Brandon Newton,christophersmith@example.com,784.0,High,122284.0,0.045,5502.78,Won,2024-12-27,81.55,0.5973
+REF_000316,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Lauren Fuentes,seth67@example.com,680.0,Low,95295.05,0.045,4288.28,Won,2025-09-30,58.57,0.712
+REF_000317,PART_0014,Wagner and Sons,Bronze,Central,PROD_005,Investment Account,Investments,Daniel Harmon,xgardner@example.net,523.0,Medium,112630.28,0.045,5068.36,Won,2025-04-01,9.69,0.7763
+REF_000318,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Tanya Richardson,amberwright@example.net,698.0,Low,85499.43,0.045,0.0,Qualified,2025-06-27,33.66,0.5628
+REF_000319,PART_0003,Acosta-Parrish,Silver,West,PROD_005,Investment Account,Investments,Karen Owens,jacquelineprince@example.net,734.0,High,77280.03,0.045,0.0,Lost,2025-10-07,29.47,0.5774
+REF_000320,PART_0034,Foster-Richardson,Platinum,South,PROD_002,Credit Card,Cards,Michael Harvey,wilsonashley@example.org,629.0,High,1396.43,0.03,41.89,Won,2025-05-29,48.97,0.8549
+REF_000321,PART_0021,Hunter-Williams,Bronze,South,PROD_005,Investment Account,Investments,Robin Lang,diamond07@example.org,643.0,Medium,213896.07,0.045,0.0,Proposal,2025-07-09,7.38,0.711
+REF_000322,PART_0010,Zuniga-Martinez,Bronze,West,PROD_003,Personal Loan,Loans,Christina Farrell,xmann@example.org,681.0,Low,93453.62,0.05,4672.68,Won,2025-01-05,7.28,0.7499
+REF_000323,PART_0011,Ford LLC,Platinum,South,PROD_002,Credit Card,Cards,Timothy Gomez,jcruz@example.com,647.0,High,2470.93,0.03,74.13,Won,2025-07-15,42.98,0.938
+REF_000324,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Robert Rodriguez,smithkimberly@example.com,842.0,Low,172196.76,0.045,0.0,Proposal,2025-03-21,23.74,0.7727
+REF_000325,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,John Walker,werickson@example.com,779.0,Medium,126785.54,0.045,0.0,Lost,2025-06-22,36.53,0.6989
+REF_000326,PART_0049,Smith and Sons,Bronze,North,PROD_002,Credit Card,Cards,Katie Nelson,sherrylopez@example.org,668.0,High,2836.7,0.03,0.0,Submitted,2024-12-11,84.21,0.8649
+REF_000327,PART_0023,Eaton LLC,Bronze,East,PROD_002,Credit Card,Cards,David Arias,charlene98@example.net,674.0,Very High,2476.75,0.03,0.0,Proposal,2025-01-07,115.4,0.6082
+REF_000328,PART_0034,Foster-Richardson,Platinum,South,PROD_002,Credit Card,Cards,Abigail Gomez,annethomas@example.net,579.0,Very High,1373.64,0.03,41.21,Won,2025-06-07,12.05,0.8851
+REF_000329,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Tammy Morrison,jeffreyphelps@example.org,653.0,Medium,7046.29,0.02,0.0,Proposal,2025-11-19,4.68,0.9015
+REF_000330,PART_0023,Eaton LLC,Bronze,East,PROD_004,Business Loan,Loans,Taylor Patton,gregory17@example.com,784.0,Medium,267431.01,0.06,0.0,Lost,2025-02-05,31.89,0.612
+REF_000331,PART_0024,Smith LLC,Silver,North,PROD_003,Personal Loan,Loans,Calvin Parker,jacksonmichael@example.net,646.0,High,32814.65,0.05,0.0,Submitted,2025-08-14,29.16,0.429
+REF_000332,PART_0030,Key LLC,Silver,East,PROD_003,Personal Loan,Loans,Mary Ramirez,michael83@example.org,643.0,Medium,28358.01,0.05,0.0,Submitted,2025-12-04,124.11,0.7774
+REF_000333,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_002,Credit Card,Cards,Paul White Jr.,cole92@example.net,636.0,Medium,3278.37,0.03,0.0,Lost,2025-10-01,67.18,0.3788
+REF_000334,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Anthony Gilbert,yriley@example.org,672.0,High,68823.05,0.045,3097.04,Won,2025-03-20,15.92,0.7343
+REF_000335,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_004,Business Loan,Loans,Clayton Vega,smithtara@example.net,623.0,Low,497482.5,0.06,29848.95,Won,2025-11-06,16.16,0.8578
+REF_000336,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_005,Investment Account,Investments,April Ramos,cblair@example.net,676.0,High,176517.12,0.045,0.0,Qualified,2025-03-11,12.31,0.8038
+REF_000337,PART_0020,Mitchell LLC,Silver,North,PROD_003,Personal Loan,Loans,Kristin Cook,joycebrandon@example.net,669.0,Medium,60317.24,0.05,0.0,Submitted,2025-09-17,7.91,0.8887
+REF_000338,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,Matthew Wagner,martinbruce@example.net,767.0,Medium,148119.92,0.045,6665.4,Won,2025-10-15,110.7,0.3525
+REF_000339,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Laurie Hall,annavang@example.com,656.0,Low,244719.66,0.06,0.0,Contacted,2025-07-13,21.07,0.6886
+REF_000340,PART_0010,Zuniga-Martinez,Bronze,West,PROD_001,Savings Account,Deposits,Jacqueline Wells,danieldavidson@example.com,667.0,Medium,5568.6,0.02,0.0,Submitted,2025-09-19,18.67,0.588
+REF_000341,PART_0015,Campbell-Coffey,Bronze,East,PROD_004,Business Loan,Loans,Amy Johnson,jenniferduke@example.com,604.0,Very High,354804.11,0.06,0.0,Lost,2025-05-18,131.23,0.6736
+REF_000342,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_001,Savings Account,Deposits,Kelly Day,williamgreen@example.com,697.0,Low,7385.02,0.02,147.7,Won,2025-09-04,75.11,0.5265
+REF_000343,PART_0023,Eaton LLC,Bronze,East,PROD_003,Personal Loan,Loans,Vanessa Franklin,thompsonkelsey@example.org,750.0,Very High,37294.67,0.05,0.0,Qualified,2025-06-11,228.37,0.5794
+REF_000344,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Chelsea Avery,claire15@example.net,631.0,Medium,69248.12,0.05,0.0,Contacted,2025-08-01,11.54,0.6534
+REF_000345,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Nicole Robertson,samuel01@example.com,692.0,High,4540.1,0.02,0.0,Lost,2025-06-20,2.12,0.8854
+REF_000346,PART_0030,Key LLC,Silver,East,PROD_003,Personal Loan,Loans,Eric Singleton,gmcguire@example.net,557.0,Medium,35889.45,0.05,0.0,Submitted,2024-12-16,1.83,0.6331
+REF_000347,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Heather Carr,ffoster@example.net,837.0,High,294705.1,0.06,0.0,Lost,2025-09-28,4.17,0.8847
+REF_000348,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,George Reyes,brian49@example.net,640.0,Medium,29404.69,0.05,1470.23,Won,2025-03-29,18.64,0.7466
+REF_000349,PART_0028,Cunningham and Sons,Silver,West,PROD_005,Investment Account,Investments,Lindsey Mclaughlin,maldonadolauren@example.net,648.0,High,45401.43,0.045,0.0,Lost,2025-07-18,19.54,0.6841
+REF_000350,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Justin Hanson,chavezelizabeth@example.org,656.0,Very High,108527.77,0.045,4883.75,Won,2025-11-15,17.06,0.5267
+REF_000351,PART_0014,Wagner and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Shelly Diaz,ddean@example.org,789.0,Low,2897.36,0.02,0.0,Proposal,2025-10-14,47.55,0.6215
+REF_000352,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Melissa Moore,ssims@example.net,560.0,Very High,40231.71,0.05,0.0,Qualified,2025-02-02,0.71,0.4709
+REF_000353,PART_0044,Rivera and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Susan Hernandez,ophillips@example.org,850.0,High,33134.97,0.05,0.0,Proposal,2025-01-03,23.04,0.6511
+REF_000354,PART_0027,Parrish Inc,Silver,Central,PROD_005,Investment Account,Investments,Jennifer Hartman,melissa57@example.net,714.0,Medium,31099.91,0.045,0.0,Qualified,2025-07-14,2.19,0.7719
+REF_000355,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_001,Savings Account,Deposits,Mark Barber,andersonjennifer@example.org,718.0,Medium,15720.91,0.02,0.0,Proposal,2025-04-10,34.0,0.7772
+REF_000356,PART_0002,Peterson-Hart,Gold,South,PROD_004,Business Loan,Loans,Shawn Cardenas,eperry@example.com,640.0,Medium,104852.85,0.06,0.0,Lost,2025-08-29,3.96,0.8565
+REF_000357,PART_0004,Evans Group,Bronze,North,PROD_001,Savings Account,Deposits,Caleb Sloan,zsawyer@example.org,583.0,Very High,5326.11,0.02,0.0,Proposal,2025-05-25,162.78,0.6548
+REF_000358,PART_0018,Miller-Martinez,Silver,West,PROD_004,Business Loan,Loans,Daniel Cummings,ericmorgan@example.com,673.0,High,218367.76,0.06,13102.07,Won,2025-08-18,15.39,0.618
+REF_000359,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Anne Olson,michael49@example.net,819.0,Low,5018.98,0.02,0.0,Lost,2025-04-19,44.51,0.6207
+REF_000360,PART_0033,Williams-Porter,Platinum,South,PROD_003,Personal Loan,Loans,Nancy Spencer,toddtanya@example.com,632.0,Very High,30101.19,0.05,1505.06,Won,2025-06-02,40.25,0.7035
+REF_000361,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Thomas Morton,pbennett@example.org,784.0,High,3631.2,0.02,72.62,Won,2025-03-30,8.78,0.6482
+REF_000362,PART_0022,Larson PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Spencer Williams Jr.,bpayne@example.com,586.0,Very High,6589.75,0.02,0.0,Proposal,2025-10-01,0.85,0.6421
+REF_000363,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Chase Cunningham,kjackson@example.org,850.0,Very High,116351.37,0.06,0.0,Lost,2025-07-01,36.64,0.4454
+REF_000364,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Larry Ward,jacksonruth@example.org,754.0,Very High,5477.12,0.02,0.0,Submitted,2025-05-02,31.81,0.4816
+REF_000365,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Scott Skinner,riverajoshua@example.net,850.0,Very High,162501.22,0.06,0.0,Proposal,2025-09-14,47.98,0.8523
+REF_000366,PART_0020,Mitchell LLC,Silver,North,PROD_003,Personal Loan,Loans,Chad Garner,gregoryochoa@example.com,703.0,Very High,58741.32,0.05,0.0,Lost,2025-10-20,5.36,0.59
+REF_000367,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Felicia Swanson,margaretramirez@example.org,653.0,High,62936.22,0.05,3146.81,Won,2025-09-11,144.22,0.6673
+REF_000368,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,William Hampton,lwall@example.net,730.0,Very High,4740.37,0.03,0.0,Contacted,2025-05-09,46.37,0.4028
+REF_000369,PART_0012,Poole-Holmes,Gold,Central,PROD_002,Credit Card,Cards,Kayla Taylor,john41@example.org,806.0,Medium,3130.01,0.03,0.0,Lost,2025-06-13,1.9,0.8383
+REF_000370,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_005,Investment Account,Investments,Kayla Luna,savannah46@example.com,697.0,High,118352.46,0.045,5325.86,Won,2025-01-09,13.7,0.6736
+REF_000371,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Cindy Baker,norrislaurie@example.net,602.0,Medium,116215.51,0.05,0.0,Qualified,2025-07-14,3.83,0.2233
+REF_000372,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,Tiffany Rivas,evelyncarroll@example.com,665.0,High,111036.63,0.045,4996.65,Won,2025-06-10,4.06,0.4676
+REF_000373,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,Brooke Larson,sheaallison@example.org,684.0,High,255546.0,0.06,0.0,Contacted,2025-11-05,14.06,0.6152
+REF_000374,PART_0048,Barker and Sons,Silver,Central,PROD_005,Investment Account,Investments,Kelly Watkins,charlesstevens@example.com,666.0,Low,329464.66,0.045,0.0,Submitted,2025-05-22,13.63,0.4732
+REF_000375,PART_0036,Beard and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Mary Gonzalez,nancy35@example.net,703.0,Medium,8526.44,0.02,0.0,Contacted,2025-03-27,75.16,0.7168
+REF_000376,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_003,Personal Loan,Loans,Miranda Nelson,tweber@example.net,717.0,Low,30665.73,0.05,0.0,Contacted,2025-06-11,9.51,0.8051
+REF_000377,PART_0014,Wagner and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Nancy Jenkins,judith11@example.com,849.0,Very High,77043.07,0.05,0.0,Lost,2025-01-04,18.62,0.7944
+REF_000378,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,Michael Rivera,simmonskathleen@example.net,641.0,Very High,81379.08,0.045,0.0,Lost,2025-05-22,0.08,0.6732
+REF_000379,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,Michelle Malone,thompsonmichael@example.org,638.0,High,71797.2,0.05,3589.86,Won,2025-04-09,13.38,0.974
+REF_000380,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Michael Hubbard,emily98@example.com,554.0,Very High,3517.0,0.02,0.0,Proposal,2025-11-16,1.5,0.7274
+REF_000381,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Thomas Butler,fullerdebbie@example.com,651.0,Very High,360731.86,0.06,0.0,Contacted,2025-03-05,86.82,0.1804
+REF_000382,PART_0040,Hebert-Soto,Bronze,Central,PROD_003,Personal Loan,Loans,Zachary Evans,james09@example.com,730.0,Medium,94260.05,0.05,0.0,Contacted,2025-04-01,43.44,0.1354
+REF_000383,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,Brandon Bishop,michaelscott@example.org,762.0,High,283019.68,0.045,0.0,Lost,2024-12-29,81.95,0.6411
+REF_000384,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Chad Carroll,ksanders@example.com,762.0,High,581839.25,0.06,0.0,Proposal,2025-08-04,3.27,0.6267
+REF_000385,PART_0019,Freeman LLC,Bronze,West,PROD_005,Investment Account,Investments,Joshua Cooper,marissa80@example.org,651.0,Low,174803.05,0.045,0.0,Submitted,2025-01-17,7.22,0.7218
+REF_000386,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,David Allen,mercadodeanna@example.net,458.0,High,2048.21,0.02,0.0,Contacted,2025-01-13,22.28,0.8715
+REF_000387,PART_0032,Weaver-Nguyen,Bronze,South,PROD_002,Credit Card,Cards,Robert Robertson,john84@example.com,704.0,Low,2259.06,0.03,0.0,Contacted,2025-10-17,72.48,0.3319
+REF_000388,PART_0037,Cohen PLC,Bronze,West,PROD_003,Personal Loan,Loans,Travis Casey,lisa56@example.com,560.0,High,54985.86,0.05,0.0,Qualified,2025-05-25,88.94,0.581
+REF_000389,PART_0028,Cunningham and Sons,Silver,West,PROD_001,Savings Account,Deposits,Daniel Gibson,laurenkline@example.com,684.0,Medium,10328.67,0.02,0.0,Proposal,2025-11-07,125.89,0.5105
+REF_000390,PART_0010,Zuniga-Martinez,Bronze,West,PROD_001,Savings Account,Deposits,Christopher Small,inichols@example.net,701.0,Low,2951.31,0.02,59.03,Won,2025-02-23,37.07,0.5466
+REF_000391,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,Ricardo Hall,hmoss@example.com,732.0,High,37186.15,0.05,0.0,Proposal,2025-11-04,30.5,0.4437
+REF_000392,PART_0047,Barton-Stafford,Silver,East,PROD_002,Credit Card,Cards,Steven Harris,lisa06@example.org,793.0,Low,1728.11,0.03,0.0,Qualified,2025-05-11,0.55,0.3526
+REF_000393,PART_0001,Solomon-Ward,Platinum,North,PROD_001,Savings Account,Deposits,Adam Pena,normahicks@example.net,578.0,Medium,6514.24,0.02,0.0,Proposal,2025-06-08,23.94,0.5675
+REF_000394,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Andrea Johnson,yvettecannon@example.com,674.0,Very High,235339.51,0.06,0.0,Proposal,2025-11-11,223.0,0.9176
+REF_000395,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_001,Savings Account,Deposits,Mitchell Greer,robertclark@example.org,631.0,High,4050.69,0.02,0.0,Proposal,2025-02-07,22.99,0.7183
+REF_000396,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Meagan Smith,jeremybarrett@example.net,730.0,Very High,256199.01,0.06,15371.94,Won,2025-10-25,30.13,0.7015
+REF_000397,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Chelsea Watson,zsmith@example.com,574.0,Very High,3833.18,0.03,0.0,Lost,2025-06-09,27.72,0.8108
+REF_000398,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Bradley Sanchez,xmcgee@example.org,677.0,High,46923.99,0.05,0.0,Qualified,2025-12-04,15.1,0.5399
+REF_000399,PART_0048,Barker and Sons,Silver,Central,PROD_001,Savings Account,Deposits,Lawrence Ortiz,ghoover@example.net,759.0,Very High,5464.0,0.02,109.28,Won,2025-07-10,75.83,0.8052
+REF_000400,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Karen Davis,hollandanthony@example.org,673.0,Medium,5830.26,0.03,0.0,Lost,2025-06-28,78.91,0.6868
+REF_000401,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Benjamin Ward,brucecollins@example.org,627.0,Low,57269.13,0.05,0.0,Lost,2025-06-04,66.99,0.7701
+REF_000402,PART_0016,Hodge Inc,Bronze,North,PROD_002,Credit Card,Cards,Charles Young,vrichards@example.net,738.0,Low,2229.76,0.03,66.89,Won,2024-12-09,61.35,0.5091
+REF_000403,PART_0046,Cline Ltd,Bronze,West,PROD_004,Business Loan,Loans,Lauren Hill,njones@example.org,646.0,Medium,395119.27,0.06,0.0,Submitted,2025-10-11,85.35,0.8389
+REF_000404,PART_0034,Foster-Richardson,Platinum,South,PROD_001,Savings Account,Deposits,Dawn Gutierrez,hailey39@example.com,685.0,Low,3337.78,0.02,0.0,Lost,2025-06-09,3.42,0.6634
+REF_000405,PART_0008,Washington-Rodriguez,Silver,West,PROD_002,Credit Card,Cards,Randy Rose,joseph74@example.com,661.0,Medium,2529.33,0.03,75.88,Won,2025-05-31,66.7,0.6957
+REF_000406,PART_0011,Ford LLC,Platinum,South,PROD_001,Savings Account,Deposits,Ian Bradford,erinmeyer@example.net,691.0,High,8556.93,0.02,0.0,Proposal,2025-08-16,0.28,0.868
+REF_000407,PART_0022,Larson PLC,Bronze,Central,PROD_003,Personal Loan,Loans,Anna Nguyen,mcampbell@example.org,812.0,High,34944.2,0.05,0.0,Qualified,2025-07-29,11.95,0.8999
+REF_000408,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Dennis Ruiz Jr.,hamiltonjennifer@example.com,711.0,Very High,193102.26,0.045,0.0,Qualified,2025-07-31,127.42,0.3995
+REF_000409,PART_0019,Freeman LLC,Bronze,West,PROD_002,Credit Card,Cards,Jennifer Brewer,scortez@example.org,754.0,High,3479.0,0.03,0.0,Qualified,2025-09-07,113.77,0.4365
+REF_000410,PART_0003,Acosta-Parrish,Silver,West,PROD_005,Investment Account,Investments,Beth Gutierrez,anitacampbell@example.com,660.0,High,66116.71,0.045,2975.25,Won,2025-03-03,116.32,0.504
+REF_000411,PART_0014,Wagner and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Denise Webb,martinezvincent@example.net,702.0,Very High,4477.15,0.02,0.0,Submitted,2025-05-18,18.88,0.5999
+REF_000412,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_004,Business Loan,Loans,Julie Wilson,molly53@example.net,723.0,Low,299607.47,0.06,0.0,Contacted,2025-04-15,43.86,0.8325
+REF_000413,PART_0032,Weaver-Nguyen,Bronze,South,PROD_004,Business Loan,Loans,John Hernandez,emily88@example.org,832.0,Very High,262992.23,0.06,15779.53,Won,2025-02-25,91.81,0.4123
+REF_000414,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,Aaron Thompson,yjenkins@example.net,721.0,Very High,70276.62,0.045,3162.45,Won,2025-02-06,2.49,0.6727
+REF_000415,PART_0019,Freeman LLC,Bronze,West,PROD_005,Investment Account,Investments,Kenneth Arnold,rporter@example.net,818.0,Medium,81529.12,0.045,0.0,Lost,2025-02-28,105.99,0.7051
+REF_000416,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_003,Personal Loan,Loans,Nicholas Campbell,suzanne98@example.net,750.0,Low,61764.5,0.05,3088.23,Won,2025-11-13,0.78,0.4121
+REF_000417,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_002,Credit Card,Cards,Caleb Berry,zbauer@example.org,807.0,High,1729.12,0.03,0.0,Lost,2025-06-21,53.16,0.633
+REF_000418,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_001,Savings Account,Deposits,Katrina Coleman,justinsanders@example.net,696.0,Low,5514.14,0.02,110.28,Won,2025-01-26,2.29,0.4088
+REF_000419,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Ralph Parker,markjames@example.com,651.0,Very High,1682.29,0.03,0.0,Submitted,2025-04-28,8.96,0.4473
+REF_000420,PART_0046,Cline Ltd,Bronze,West,PROD_002,Credit Card,Cards,Abigail Moore,petersmorgan@example.org,591.0,Very High,1203.19,0.03,36.1,Won,2025-10-19,3.69,0.4215
+REF_000421,PART_0006,Mcmillan PLC,Bronze,Central,PROD_003,Personal Loan,Loans,Amanda Dunn,rebecca11@example.net,610.0,Medium,28747.78,0.05,0.0,Submitted,2024-12-16,58.6,0.7141
+REF_000422,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,Jimmy Webb,fgeorge@example.com,630.0,Very High,191866.7,0.06,11512.0,Won,2025-05-23,16.16,0.4671
+REF_000423,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Jaime Humphrey,hughesmartha@example.org,758.0,High,2660.35,0.03,0.0,Lost,2025-08-15,39.3,0.8089
+REF_000424,PART_0036,Beard and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Catherine Johnson,johncooper@example.com,731.0,Medium,32095.53,0.05,0.0,Contacted,2025-09-07,40.93,0.5401
+REF_000425,PART_0022,Larson PLC,Bronze,Central,PROD_005,Investment Account,Investments,Cody Dixon,johnsonrandall@example.net,616.0,Very High,163541.38,0.045,0.0,Contacted,2025-11-09,9.9,0.5609
+REF_000426,PART_0049,Smith and Sons,Bronze,North,PROD_003,Personal Loan,Loans,Amy Fischer,wilkinsjeffrey@example.net,729.0,Low,63243.42,0.05,0.0,Lost,2025-09-12,26.07,0.8809
+REF_000427,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_004,Business Loan,Loans,Andrea Lee MD,ramseyvirginia@example.com,705.0,High,123065.14,0.06,0.0,Submitted,2025-05-20,0.14,0.7511
+REF_000428,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Diane Bishop,rvance@example.net,733.0,High,246598.07,0.06,0.0,Contacted,2025-06-04,50.27,0.9195
+REF_000429,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_004,Business Loan,Loans,David Burns,bakerdebra@example.com,686.0,High,185931.98,0.06,0.0,Proposal,2025-09-12,96.76,0.735
+REF_000430,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Andrew Erickson,icummings@example.org,687.0,Medium,3337.61,0.03,0.0,Lost,2025-02-25,19.68,0.6073
+REF_000431,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Melissa Robertson,nstokes@example.net,721.0,Medium,16664.22,0.02,0.0,Qualified,2025-09-05,98.49,0.4352
+REF_000432,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_001,Savings Account,Deposits,Brian Alvarado,emilylopez@example.org,649.0,Low,3134.53,0.02,0.0,Qualified,2025-02-07,60.23,0.3545
+REF_000433,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_001,Savings Account,Deposits,Henry Joseph,kathryn85@example.net,691.0,Medium,6233.33,0.02,124.67,Won,2025-03-31,37.05,0.691
+REF_000434,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Jesus Scott,juan93@example.com,473.0,Low,9112.04,0.02,0.0,Submitted,2025-09-05,42.66,0.6947
+REF_000435,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Brian Scott,tlee@example.org,642.0,Very High,30060.24,0.05,0.0,Contacted,2024-12-10,46.0,0.7022
+REF_000436,PART_0002,Peterson-Hart,Gold,South,PROD_004,Business Loan,Loans,Gary Black,lwhite@example.org,623.0,Medium,157550.54,0.06,0.0,Qualified,2024-12-31,1.31,0.8424
+REF_000437,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_003,Personal Loan,Loans,David Fisher,jherrera@example.net,659.0,High,142910.82,0.05,0.0,Proposal,2025-10-19,26.65,0.6617
+REF_000438,PART_0027,Parrish Inc,Silver,Central,PROD_002,Credit Card,Cards,Nichole Welch,alyssa40@example.org,697.0,Very High,2203.25,0.03,66.1,Won,2025-09-09,27.6,0.7034
+REF_000439,PART_0016,Hodge Inc,Bronze,North,PROD_002,Credit Card,Cards,Matthew Wilson,michealfuller@example.com,647.0,Very High,3010.38,0.03,0.0,Contacted,2025-03-01,41.52,0.6856
+REF_000440,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,David Chavez,james45@example.com,743.0,Low,2791.15,0.03,0.0,Contacted,2025-02-10,59.85,0.7693
+REF_000441,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_005,Investment Account,Investments,Jennifer Campbell,ubailey@example.net,708.0,Low,90178.68,0.045,4058.04,Won,2025-03-06,83.1,0.8733
+REF_000442,PART_0027,Parrish Inc,Silver,Central,PROD_003,Personal Loan,Loans,Matthew Mayo,fordchristopher@example.net,811.0,Low,57919.81,0.05,0.0,Submitted,2025-03-29,16.82,0.4996
+REF_000443,PART_0004,Evans Group,Bronze,North,PROD_001,Savings Account,Deposits,Tracy Anthony,wrightamanda@example.org,649.0,Medium,7820.75,0.02,0.0,Contacted,2024-12-25,5.74,0.6293
+REF_000444,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Daniel Guzman,farmerchad@example.com,781.0,Low,2800.51,0.02,0.0,Proposal,2025-07-22,40.66,0.2861
+REF_000445,PART_0046,Cline Ltd,Bronze,West,PROD_001,Savings Account,Deposits,Stacy Haynes,yjuarez@example.org,713.0,High,7220.2,0.02,0.0,Proposal,2025-02-09,83.56,0.8357
+REF_000446,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_002,Credit Card,Cards,Chad Phillips,michelle13@example.net,795.0,Low,2089.97,0.03,0.0,Qualified,2025-08-27,59.86,0.5726
+REF_000447,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,William Nelson,deanna09@example.org,668.0,Low,6774.51,0.02,0.0,Proposal,2025-06-07,16.04,0.8359
+REF_000448,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_002,Credit Card,Cards,Denise Rollins,robinsonkaren@example.org,599.0,Medium,3527.06,0.03,0.0,Contacted,2025-01-04,57.55,0.7637
+REF_000449,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Laura Reed,kevin75@example.com,719.0,Medium,143679.08,0.045,0.0,Submitted,2025-06-18,37.21,0.4062
+REF_000450,PART_0009,Brown-Miller,Gold,West,PROD_005,Investment Account,Investments,Mrs. Meredith Mcneil,jon86@example.org,643.0,Very High,52180.22,0.045,2348.11,Won,2025-04-13,1.56,0.9509
+REF_000451,PART_0012,Poole-Holmes,Gold,Central,PROD_001,Savings Account,Deposits,Zachary Gonzalez,nburns@example.com,627.0,Low,9005.45,0.02,180.11,Won,2025-10-16,6.25,0.7238
+REF_000452,PART_0024,Smith LLC,Silver,North,PROD_003,Personal Loan,Loans,Olivia Roberts,villastephen@example.net,803.0,Very High,34709.04,0.05,0.0,Proposal,2025-06-29,16.88,0.8314
+REF_000453,PART_0002,Peterson-Hart,Gold,South,PROD_002,Credit Card,Cards,Joshua Byrd,raymondweiss@example.org,753.0,Low,1665.46,0.03,49.96,Won,2025-10-05,9.06,0.8981
+REF_000454,PART_0014,Wagner and Sons,Bronze,Central,PROD_002,Credit Card,Cards,Robert Santana,marybryant@example.net,534.0,Very High,2344.02,0.03,0.0,Qualified,2025-08-25,6.54,0.4888
+REF_000455,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_003,Personal Loan,Loans,Elizabeth Saunders,nlawrence@example.com,729.0,High,31367.28,0.05,0.0,Lost,2025-07-15,45.12,0.6547
+REF_000456,PART_0020,Mitchell LLC,Silver,North,PROD_001,Savings Account,Deposits,Timothy Kelley,brownmary@example.net,604.0,Very High,14014.05,0.02,280.28,Won,2025-01-01,16.69,0.7767
+REF_000457,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Anthony Miller,gmiller@example.com,690.0,High,27663.02,0.045,0.0,Submitted,2025-05-08,177.47,0.2349
+REF_000458,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_004,Business Loan,Loans,Brandon Powell,hbrown@example.com,697.0,High,285568.79,0.06,0.0,Qualified,2025-03-07,191.29,0.477
+REF_000459,PART_0040,Hebert-Soto,Bronze,Central,PROD_005,Investment Account,Investments,Lawrence Schultz,wvasquez@example.com,691.0,Very High,28763.58,0.045,0.0,Lost,2025-11-17,16.59,0.864
+REF_000460,PART_0018,Miller-Martinez,Silver,West,PROD_005,Investment Account,Investments,Autumn Robbins,seandavis@example.org,600.0,Medium,101086.13,0.045,0.0,Submitted,2025-10-11,116.93,0.9079
+REF_000461,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_004,Business Loan,Loans,Brendan Santana Jr.,bspencer@example.com,543.0,High,370956.45,0.06,0.0,Qualified,2025-10-11,20.24,0.5962
+REF_000462,PART_0009,Brown-Miller,Gold,West,PROD_004,Business Loan,Loans,Shannon Baker,afoster@example.org,563.0,Very High,261507.0,0.06,0.0,Proposal,2025-04-03,13.5,0.821
+REF_000463,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Mr. James Fritz,tracie62@example.org,598.0,Medium,3678.01,0.02,0.0,Proposal,2025-04-02,29.91,0.365
+REF_000464,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Timothy Hall,perezdenise@example.net,850.0,Low,54141.63,0.05,2707.08,Won,2025-05-06,16.85,0.9161
+REF_000465,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_005,Investment Account,Investments,William Warren PhD,kimberly02@example.net,630.0,Low,151683.79,0.045,0.0,Proposal,2025-06-28,47.3,0.3531
+REF_000466,PART_0013,Sharp and Sons,Bronze,South,PROD_004,Business Loan,Loans,Larry Taylor,kristenpeterson@example.net,651.0,Medium,155468.01,0.06,9328.08,Won,2025-04-08,177.68,0.553
+REF_000467,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Robert Lewis,hstanley@example.net,756.0,Medium,4788.03,0.02,0.0,Lost,2025-04-27,29.39,0.6472
+REF_000468,PART_0038,Kirk Group,Silver,South,PROD_005,Investment Account,Investments,Jocelyn Owen,vschmidt@example.com,441.0,Low,131083.36,0.045,0.0,Qualified,2025-10-13,60.4,0.9209
+REF_000469,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,Andrew Smith,michael19@example.com,611.0,Very High,246446.7,0.06,0.0,Qualified,2025-03-05,34.06,0.5226
+REF_000470,PART_0004,Evans Group,Bronze,North,PROD_003,Personal Loan,Loans,Veronica Kennedy,ohuffman@example.net,718.0,Medium,45683.99,0.05,0.0,Submitted,2025-10-02,17.96,0.5057
+REF_000471,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Dustin Miller,taylor77@example.org,570.0,Low,5196.74,0.02,0.0,Contacted,2025-04-23,24.11,0.8356
+REF_000472,PART_0006,Mcmillan PLC,Bronze,Central,PROD_004,Business Loan,Loans,Robert Williams,lewismichele@example.net,623.0,Medium,255264.82,0.06,0.0,Contacted,2025-06-05,33.23,0.6767
+REF_000473,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Corey Yates,hoffmanapril@example.com,683.0,Medium,242877.15,0.06,0.0,Contacted,2025-02-06,34.99,0.5751
+REF_000474,PART_0022,Larson PLC,Bronze,Central,PROD_004,Business Loan,Loans,Rachel Nicholson,john39@example.net,702.0,Very High,363261.07,0.06,0.0,Proposal,2025-05-16,39.67,0.7955
+REF_000475,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Mark Lozano MD,joserobinson@example.net,639.0,Medium,33603.31,0.05,0.0,Proposal,2025-05-03,42.74,0.6667
+REF_000476,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Logan Hogan,megan33@example.com,657.0,Medium,4526.93,0.03,135.81,Won,2025-09-12,3.35,0.7939
+REF_000477,PART_0008,Washington-Rodriguez,Silver,West,PROD_001,Savings Account,Deposits,Tiffany Bauer,mariohahn@example.org,837.0,Very High,4232.83,0.02,84.66,Won,2024-12-27,39.47,0.8762
+REF_000478,PART_0009,Brown-Miller,Gold,West,PROD_003,Personal Loan,Loans,David Ford,paul57@example.com,740.0,Medium,62678.95,0.05,3133.95,Won,2025-03-21,45.59,0.8706
+REF_000479,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Kaitlyn Andrade,jasonsmith@example.org,636.0,Low,109534.29,0.045,0.0,Proposal,2025-06-30,53.11,0.7167
+REF_000480,PART_0048,Barker and Sons,Silver,Central,PROD_005,Investment Account,Investments,Tony Martinez,steelemichael@example.org,744.0,Medium,45099.47,0.045,2029.48,Won,2025-06-28,31.35,0.6696
+REF_000481,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_002,Credit Card,Cards,Brittany Rosales,thompsonanne@example.com,692.0,High,2550.35,0.03,0.0,Contacted,2025-01-09,49.67,0.6285
+REF_000482,PART_0040,Hebert-Soto,Bronze,Central,PROD_001,Savings Account,Deposits,Ryan Ortega,conniepalmer@example.net,791.0,Medium,3924.97,0.02,0.0,Qualified,2025-06-02,32.74,0.3577
+REF_000483,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_005,Investment Account,Investments,Christopher Fowler,bauerbrenda@example.net,794.0,Very High,65816.97,0.045,0.0,Submitted,2025-04-22,22.37,0.4978
+REF_000484,PART_0036,Beard and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Michael Brady,kara34@example.net,649.0,High,70598.34,0.05,3529.92,Won,2025-10-14,90.13,0.4955
+REF_000485,PART_0001,Solomon-Ward,Platinum,North,PROD_004,Business Loan,Loans,Jennifer Warner,ritterchristina@example.net,714.0,Low,888504.73,0.06,0.0,Qualified,2025-09-27,10.62,0.7397
+REF_000486,PART_0048,Barker and Sons,Silver,Central,PROD_002,Credit Card,Cards,Manuel Wood,sgallagher@example.net,733.0,Very High,1746.56,0.03,0.0,Contacted,2025-02-17,32.29,0.7071
+REF_000487,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Joel Massey,isabellong@example.net,830.0,Very High,2790.28,0.02,0.0,Proposal,2025-11-07,7.43,0.8896
+REF_000488,PART_0022,Larson PLC,Bronze,Central,PROD_005,Investment Account,Investments,Nicholas Moses,lcastaneda@example.net,611.0,Medium,158970.54,0.045,0.0,Submitted,2025-04-08,26.07,0.7672
+REF_000489,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_001,Savings Account,Deposits,Cynthia Glover,jamie78@example.com,611.0,Low,3902.46,0.02,78.05,Won,2025-08-06,94.49,0.48
+REF_000490,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,Lisa Davis,victor29@example.org,676.0,Very High,53537.14,0.05,2676.86,Won,2025-04-25,80.32,0.6097
+REF_000491,PART_0046,Cline Ltd,Bronze,West,PROD_004,Business Loan,Loans,Jamie Scott,david24@example.org,567.0,High,197589.44,0.06,11855.37,Won,2025-05-22,8.08,0.3332
+REF_000492,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Charles Wells,andersonjeffery@example.org,621.0,Very High,23523.15,0.05,0.0,Proposal,2025-10-08,41.42,0.128
+REF_000493,PART_0043,Logan and Sons,Platinum,West,PROD_003,Personal Loan,Loans,Samantha Hudson,emily58@example.org,706.0,High,92991.29,0.05,0.0,Lost,2025-05-07,47.46,0.8768
+REF_000494,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Tina Rivera,jcastillo@example.net,725.0,Medium,5671.41,0.02,0.0,Proposal,2025-05-04,64.15,0.8562
+REF_000495,PART_0009,Brown-Miller,Gold,West,PROD_004,Business Loan,Loans,Philip Baker,joshuaburns@example.com,551.0,Low,125296.93,0.06,0.0,Submitted,2025-02-26,14.78,0.6131
+REF_000496,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Kristen Rodriguez,frogers@example.net,741.0,Medium,225145.17,0.06,0.0,Submitted,2025-01-07,5.27,0.8249
+REF_000497,PART_0010,Zuniga-Martinez,Bronze,West,PROD_003,Personal Loan,Loans,Kelly Jones,tricia30@example.com,637.0,Medium,53422.42,0.05,2671.12,Won,2025-11-23,45.69,0.3747
+REF_000498,PART_0033,Williams-Porter,Platinum,South,PROD_005,Investment Account,Investments,Dennis Mccoy,chaserobles@example.net,673.0,Very High,90806.49,0.045,0.0,Lost,2025-01-08,21.17,0.6676
+REF_000499,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Austin Smith,robert82@example.net,735.0,Low,3584.56,0.02,0.0,Submitted,2025-04-02,71.03,0.5354
+REF_000500,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Vincent Cook,janetrogers@example.org,709.0,High,103941.84,0.06,6236.51,Won,2025-02-14,29.83,0.8428
+REF_000501,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Nathan Cherry,millermichael@example.com,654.0,Medium,227590.84,0.06,13655.45,Won,2025-05-23,38.76,0.5727
+REF_000502,PART_0037,Cohen PLC,Bronze,West,PROD_004,Business Loan,Loans,Eric Sherman,ritaluna@example.net,722.0,Very High,211032.7,0.06,0.0,Qualified,2025-07-22,20.68,0.7445
+REF_000503,PART_0043,Logan and Sons,Platinum,West,PROD_003,Personal Loan,Loans,Tammy Ryan,hryan@example.org,793.0,Very High,28442.9,0.05,0.0,Proposal,2025-02-18,20.82,0.7231
+REF_000504,PART_0018,Miller-Martinez,Silver,West,PROD_001,Savings Account,Deposits,Christy Miller DDS,mcurry@example.com,664.0,Medium,8034.1,0.02,160.68,Won,2024-12-23,13.5,0.5864
+REF_000505,PART_0002,Peterson-Hart,Gold,South,PROD_004,Business Loan,Loans,Sean Miller MD,hobrian@example.net,612.0,Very High,104648.03,0.06,0.0,Qualified,2024-12-21,44.94,0.7035
+REF_000506,PART_0023,Eaton LLC,Bronze,East,PROD_005,Investment Account,Investments,Kimberly Sullivan,april18@example.org,691.0,Very High,54660.58,0.045,2459.73,Won,2025-07-11,30.6,0.7482
+REF_000507,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,Rodney Palmer,shawn59@example.net,695.0,High,1747.51,0.03,0.0,Lost,2025-02-26,31.14,0.792
+REF_000508,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Craig Mcclure,tammylewis@example.org,693.0,Very High,8573.12,0.02,0.0,Contacted,2025-04-11,26.03,0.9286
+REF_000509,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Jason Vega,ibarron@example.org,653.0,Medium,87506.94,0.05,0.0,Contacted,2025-02-01,27.68,0.8632
+REF_000510,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_004,Business Loan,Loans,Alan Morris,patricia10@example.com,625.0,High,343714.02,0.06,0.0,Proposal,2025-07-14,0.2,0.8455
+REF_000511,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Bruce Fox,michaelking@example.com,651.0,Low,1593.89,0.03,0.0,Lost,2025-03-05,4.11,0.8156
+REF_000512,PART_0031,Watkins-Randall,Bronze,South,PROD_003,Personal Loan,Loans,Jennifer Carr,christopher30@example.org,555.0,Medium,196017.53,0.05,9800.88,Won,2025-05-21,37.89,0.6524
+REF_000513,PART_0002,Peterson-Hart,Gold,South,PROD_001,Savings Account,Deposits,Molly Whitaker,arodriguez@example.net,806.0,Low,4756.73,0.02,95.13,Won,2025-02-03,69.38,0.9387
+REF_000514,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_004,Business Loan,Loans,Mark Watts,cwilkerson@example.com,677.0,Medium,362708.26,0.06,0.0,Proposal,2025-08-17,16.39,0.6104
+REF_000515,PART_0009,Brown-Miller,Gold,West,PROD_001,Savings Account,Deposits,Robin Jackson,jesse51@example.com,575.0,Medium,6351.76,0.02,127.04,Won,2025-10-10,16.72,0.8853
+REF_000516,PART_0032,Weaver-Nguyen,Bronze,South,PROD_004,Business Loan,Loans,Crystal Allen,timothyhall@example.com,802.0,Very High,286681.65,0.06,0.0,Lost,2025-11-01,57.57,0.9
+REF_000517,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,David Montgomery,calebbarron@example.org,601.0,Very High,2551.8,0.03,0.0,Qualified,2025-05-19,24.11,0.1711
+REF_000518,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Jason Gray,qadams@example.net,648.0,Low,9107.75,0.02,0.0,Qualified,2025-07-06,18.98,0.4954
+REF_000519,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Dawn Young,omarperry@example.net,663.0,Very High,5852.47,0.03,175.57,Won,2025-01-18,2.4,0.4901
+REF_000520,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Joshua Taylor,xsmith@example.com,633.0,Very High,3722.1,0.02,74.44,Won,2025-10-18,3.24,0.3556
+REF_000521,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,John Conley,tyronerich@example.net,641.0,Very High,228723.57,0.045,10292.56,Won,2025-11-23,32.44,0.4991
+REF_000522,PART_0009,Brown-Miller,Gold,West,PROD_005,Investment Account,Investments,Steven Smith,joshuawilliams@example.net,733.0,Low,70767.95,0.045,3184.56,Won,2025-09-15,7.65,0.8933
+REF_000523,PART_0043,Logan and Sons,Platinum,West,PROD_003,Personal Loan,Loans,Amanda Thomas MD,ashley94@example.org,604.0,High,29775.6,0.05,0.0,Proposal,2025-03-18,48.85,0.9309
+REF_000524,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,John Blankenship,amanda39@example.org,649.0,Very High,2444.76,0.03,73.34,Won,2025-02-09,106.97,0.7992
+REF_000525,PART_0023,Eaton LLC,Bronze,East,PROD_003,Personal Loan,Loans,Melvin Marshall,shannon78@example.net,755.0,Very High,74477.57,0.05,3723.88,Won,2025-02-07,33.85,0.7055
+REF_000526,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Ronald Thompson,alexis06@example.org,736.0,Medium,2143.29,0.03,64.3,Won,2025-05-07,11.44,0.7738
+REF_000527,PART_0002,Peterson-Hart,Gold,South,PROD_001,Savings Account,Deposits,Glen Owen,timothyrichards@example.org,826.0,Very High,6535.69,0.02,0.0,Qualified,2025-04-21,12.98,0.8431
+REF_000528,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Todd Hayden,jennifer78@example.com,714.0,Medium,2899.63,0.03,86.99,Won,2025-06-21,0.84,0.7803
+REF_000529,PART_0004,Evans Group,Bronze,North,PROD_003,Personal Loan,Loans,Colleen Wolfe,ityler@example.org,507.0,High,34290.38,0.05,0.0,Proposal,2025-10-01,57.59,0.7118
+REF_000530,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Amanda Garrett,timothybrown@example.net,658.0,Low,97057.29,0.045,0.0,Lost,2025-11-24,106.01,0.3052
+REF_000531,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Raymond Heath,rtate@example.net,673.0,Low,339615.43,0.06,0.0,Proposal,2025-12-07,59.59,0.8083
+REF_000532,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Sarah Simmons,antonioturner@example.org,676.0,Medium,3562.76,0.02,0.0,Proposal,2025-10-19,120.35,0.5827
+REF_000533,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Kathryn Bridges,thomasmanning@example.com,661.0,Medium,3999.46,0.02,0.0,Lost,2025-02-09,56.36,0.4211
+REF_000534,PART_0043,Logan and Sons,Platinum,West,PROD_005,Investment Account,Investments,Crystal Turner DDS,burnettlaura@example.org,731.0,Very High,64173.21,0.045,0.0,Contacted,2025-05-27,14.79,0.9571
+REF_000535,PART_0037,Cohen PLC,Bronze,West,PROD_002,Credit Card,Cards,Anita Mckenzie,kramermatthew@example.net,758.0,High,3977.45,0.03,0.0,Submitted,2025-10-26,4.56,0.5237
+REF_000536,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Daniel Miller,jose45@example.org,569.0,High,9429.36,0.02,0.0,Proposal,2025-12-03,28.34,0.7175
+REF_000537,PART_0038,Kirk Group,Silver,South,PROD_001,Savings Account,Deposits,Carl Mcintyre,oliverkelsey@example.org,578.0,Very High,5954.21,0.02,0.0,Lost,2025-07-02,10.5,0.4312
+REF_000538,PART_0012,Poole-Holmes,Gold,Central,PROD_002,Credit Card,Cards,Natalie Moore,heather81@example.net,734.0,Low,3811.08,0.03,0.0,Contacted,2025-09-01,18.77,0.8944
+REF_000539,PART_0003,Acosta-Parrish,Silver,West,PROD_004,Business Loan,Loans,Mrs. Jamie Henry DDS,jacquelinedoyle@example.com,608.0,High,597283.41,0.06,0.0,Submitted,2025-01-19,32.29,0.4898
+REF_000540,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Jacob Rich,vanderson@example.org,608.0,Very High,170358.48,0.06,10221.51,Won,2025-08-01,11.95,0.7213
+REF_000541,PART_0014,Wagner and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Francis Reyes,heidisimmons@example.com,639.0,Medium,4307.66,0.02,0.0,Proposal,2025-06-23,0.27,0.7741
+REF_000542,PART_0020,Mitchell LLC,Silver,North,PROD_002,Credit Card,Cards,Vickie Hinton,james96@example.net,665.0,Medium,4591.03,0.03,0.0,Proposal,2025-03-29,186.51,0.663
+REF_000543,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Susan Salinas,tpaul@example.net,727.0,Low,378614.96,0.06,0.0,Submitted,2025-08-10,33.76,0.7335
+REF_000544,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Briana Brandt,gregoryburnett@example.com,639.0,High,8700.92,0.02,0.0,Proposal,2025-12-03,123.02,0.6037
+REF_000545,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Laura Davis,umiller@example.org,717.0,Low,5802.9,0.02,0.0,Lost,2025-02-07,0.22,0.7214
+REF_000546,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_004,Business Loan,Loans,Latoya Bailey,stanleyjay@example.com,850.0,Very High,983681.32,0.06,0.0,Lost,2025-07-14,144.17,0.3511
+REF_000547,PART_0020,Mitchell LLC,Silver,North,PROD_004,Business Loan,Loans,William Sanders,carl48@example.org,703.0,Very High,211598.16,0.06,0.0,Submitted,2025-04-21,17.87,0.6836
+REF_000548,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,Cheryl Clark,larry91@example.net,609.0,Very High,3075.13,0.03,92.25,Won,2025-11-25,25.06,0.7655
+REF_000549,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Amanda Farmer,vwall@example.org,637.0,Low,255882.11,0.06,0.0,Submitted,2025-09-29,28.69,0.8561
+REF_000550,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Mr. Brian Griffin PhD,cheryl11@example.org,645.0,Low,13368.93,0.02,267.38,Won,2025-01-11,37.09,0.5501
+REF_000551,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Mark Fields,joel40@example.net,681.0,High,200109.57,0.06,0.0,Contacted,2025-01-22,37.4,0.6087
+REF_000552,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Christine Love,andremartinez@example.net,669.0,High,4269.5,0.02,0.0,Lost,2025-04-21,22.3,0.6198
+REF_000553,PART_0010,Zuniga-Martinez,Bronze,West,PROD_004,Business Loan,Loans,Heather Hill,richardsonjuan@example.org,703.0,Low,395351.31,0.06,0.0,Contacted,2025-01-12,64.72,0.6744
+REF_000554,PART_0040,Hebert-Soto,Bronze,Central,PROD_004,Business Loan,Loans,Anna Davidson,megan60@example.org,738.0,Very High,534402.88,0.06,32064.17,Won,2025-10-24,4.42,0.2864
+REF_000555,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Amy Jones,pamelaburton@example.org,687.0,Low,106015.18,0.045,0.0,Qualified,2025-10-28,41.98,0.8334
+REF_000556,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Matthew Finley,tracylee@example.com,523.0,Low,2670.51,0.03,80.12,Won,2025-03-07,2.77,0.8924
+REF_000557,PART_0049,Smith and Sons,Bronze,North,PROD_003,Personal Loan,Loans,Brian Morales,kaylasmith@example.net,687.0,High,40873.29,0.05,0.0,Contacted,2025-09-13,48.13,0.6927
+REF_000558,PART_0048,Barker and Sons,Silver,Central,PROD_001,Savings Account,Deposits,John Butler,wendy68@example.net,637.0,Medium,5102.0,0.02,0.0,Contacted,2025-11-01,36.09,0.701
+REF_000559,PART_0001,Solomon-Ward,Platinum,North,PROD_004,Business Loan,Loans,Maria Valdez,uperez@example.net,693.0,Very High,457390.59,0.06,27443.44,Won,2025-07-15,33.22,0.6174
+REF_000560,PART_0044,Rivera and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Angela Roberts,kennethbell@example.com,585.0,Medium,4263.41,0.02,0.0,Contacted,2025-10-12,4.8,0.7706
+REF_000561,PART_0018,Miller-Martinez,Silver,West,PROD_001,Savings Account,Deposits,Steven Holland,campbelldylan@example.net,669.0,High,6658.88,0.02,0.0,Proposal,2025-07-03,54.26,0.5721
+REF_000562,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Tyler Romero,donald45@example.org,747.0,Low,137981.41,0.06,0.0,Submitted,2025-08-27,48.59,0.7319
+REF_000563,PART_0038,Kirk Group,Silver,South,PROD_004,Business Loan,Loans,Connie Mccann,murphyrobert@example.org,598.0,Low,384839.55,0.06,0.0,Submitted,2025-06-30,68.1,0.5052
+REF_000564,PART_0004,Evans Group,Bronze,North,PROD_001,Savings Account,Deposits,Christina Mclaughlin,caitlynjackson@example.net,737.0,Medium,11326.3,0.02,0.0,Submitted,2025-09-16,92.39,0.745
+REF_000565,PART_0036,Beard and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Megan Castillo,charlesstevens@example.com,667.0,Medium,44132.06,0.05,0.0,Submitted,2025-07-20,4.65,0.416
+REF_000566,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Cory Greene,zdouglas@example.com,576.0,Low,79555.49,0.045,3580.0,Won,2025-04-12,94.34,0.4005
+REF_000567,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,John Meyer,lgonzalez@example.net,789.0,Very High,25464.06,0.05,0.0,Submitted,2025-04-30,40.78,0.8644
+REF_000568,PART_0030,Key LLC,Silver,East,PROD_001,Savings Account,Deposits,Rebecca Massey,dianeking@example.net,737.0,Low,3577.08,0.02,71.54,Won,2025-10-22,4.95,0.7665
+REF_000569,PART_0040,Hebert-Soto,Bronze,Central,PROD_004,Business Loan,Loans,Edward Valdez,allenbrittany@example.org,576.0,Very High,238378.65,0.06,14302.72,Won,2025-06-24,30.19,0.8994
+REF_000570,PART_0038,Kirk Group,Silver,South,PROD_005,Investment Account,Investments,Sean Norman,emily65@example.net,671.0,High,149681.64,0.045,0.0,Submitted,2024-12-26,76.06,0.5692
+REF_000571,PART_0047,Barton-Stafford,Silver,East,PROD_001,Savings Account,Deposits,Alyssa Bowen,stonechristina@example.com,740.0,Medium,5936.52,0.02,118.73,Won,2025-12-08,22.2,0.7496
+REF_000572,PART_0027,Parrish Inc,Silver,Central,PROD_003,Personal Loan,Loans,Kara Diaz,uhenderson@example.com,622.0,High,34097.88,0.05,0.0,Proposal,2025-02-10,22.11,0.4541
+REF_000573,PART_0023,Eaton LLC,Bronze,East,PROD_005,Investment Account,Investments,Andrew Rios,qritter@example.net,687.0,Low,220628.37,0.045,0.0,Contacted,2024-12-17,44.0,0.6449
+REF_000574,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Rebecca Taylor,sarahgonzalez@example.com,625.0,High,1030.22,0.03,0.0,Proposal,2024-12-17,27.23,0.5031
+REF_000575,PART_0012,Poole-Holmes,Gold,Central,PROD_005,Investment Account,Investments,Sandra Martin,samanthaharris@example.net,821.0,Low,93288.61,0.045,4197.99,Won,2025-04-13,6.77,0.6018
+REF_000576,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Jessica Marks,martintricia@example.net,615.0,Low,3001.54,0.02,60.03,Won,2025-06-30,214.8,0.8095
+REF_000577,PART_0008,Washington-Rodriguez,Silver,West,PROD_005,Investment Account,Investments,Melissa Morgan,maryramirez@example.com,648.0,Very High,179010.55,0.045,8055.47,Won,2025-11-03,72.51,0.3635
+REF_000578,PART_0043,Logan and Sons,Platinum,West,PROD_004,Business Loan,Loans,Michael Ross,justin77@example.net,610.0,Medium,113074.39,0.06,0.0,Submitted,2025-07-28,46.47,0.7498
+REF_000579,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_004,Business Loan,Loans,Heather Martinez,kennetholson@example.com,598.0,Very High,310666.69,0.06,0.0,Qualified,2025-10-18,80.59,0.5368
+REF_000580,PART_0030,Key LLC,Silver,East,PROD_002,Credit Card,Cards,Bobby Rowe,kristin68@example.com,791.0,High,9662.27,0.03,289.87,Won,2025-09-21,21.24,0.36
+REF_000581,PART_0019,Freeman LLC,Bronze,West,PROD_003,Personal Loan,Loans,Jeremy Peterson,lindsey79@example.net,712.0,High,89845.02,0.05,0.0,Proposal,2025-06-27,9.55,0.6457
+REF_000582,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Rebecca Holland,mooremichele@example.net,741.0,Medium,244380.06,0.06,14662.8,Won,2025-01-24,47.78,0.3307
+REF_000583,PART_0031,Watkins-Randall,Bronze,South,PROD_003,Personal Loan,Loans,Olivia York,ronald72@example.com,707.0,Low,33654.49,0.05,0.0,Qualified,2025-06-09,44.2,0.3118
+REF_000584,PART_0037,Cohen PLC,Bronze,West,PROD_004,Business Loan,Loans,Kari Bradley,chandleralexander@example.net,638.0,Low,289671.46,0.06,0.0,Lost,2025-02-26,83.51,0.3364
+REF_000585,PART_0040,Hebert-Soto,Bronze,Central,PROD_004,Business Loan,Loans,Jessica Lyons,harmontammy@example.com,802.0,Medium,177538.9,0.06,0.0,Contacted,2025-01-19,158.91,0.7223
+REF_000586,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Mr. Jeff Reid Jr.,pedwards@example.org,585.0,High,101276.26,0.05,0.0,Qualified,2025-03-14,13.82,0.8493
+REF_000587,PART_0012,Poole-Holmes,Gold,Central,PROD_005,Investment Account,Investments,Caitlin White,grosseric@example.net,763.0,High,98888.29,0.045,0.0,Proposal,2025-08-24,5.36,0.6164
+REF_000588,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_005,Investment Account,Investments,Cody Reid,johnrichardson@example.org,593.0,Very High,69481.56,0.045,0.0,Proposal,2025-12-01,65.94,0.6466
+REF_000589,PART_0034,Foster-Richardson,Platinum,South,PROD_001,Savings Account,Deposits,Michael Sandoval,gillamy@example.net,622.0,Medium,3927.96,0.02,0.0,Lost,2025-05-24,2.52,0.7005
+REF_000590,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Mary Anderson,yhoward@example.org,647.0,High,1310.06,0.03,39.3,Won,2025-07-28,100.21,0.8014
+REF_000591,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Allison Guzman,gloverjerry@example.net,679.0,Medium,58006.67,0.045,0.0,Submitted,2025-10-07,0.18,0.8367
+REF_000592,PART_0015,Campbell-Coffey,Bronze,East,PROD_002,Credit Card,Cards,Amanda Poole,iwright@example.net,807.0,Very High,3789.72,0.03,0.0,Lost,2025-09-30,46.09,0.7802
+REF_000593,PART_0020,Mitchell LLC,Silver,North,PROD_001,Savings Account,Deposits,Elizabeth Henry,christopher39@example.com,622.0,Very High,2691.11,0.02,53.82,Won,2025-12-04,53.52,0.8975
+REF_000594,PART_0040,Hebert-Soto,Bronze,Central,PROD_003,Personal Loan,Loans,Paul Lutz,batesdennis@example.org,719.0,Very High,66648.75,0.05,0.0,Proposal,2025-03-15,249.43,0.7544
+REF_000595,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Mark Nolan,frank20@example.com,593.0,Very High,4928.54,0.03,147.86,Won,2025-02-25,10.51,0.8021
+REF_000596,PART_0023,Eaton LLC,Bronze,East,PROD_002,Credit Card,Cards,Kristie Rios,nathan26@example.org,726.0,Low,2369.36,0.03,0.0,Lost,2025-02-16,102.99,0.7538
+REF_000597,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Toni Bailey,christopher50@example.net,752.0,Medium,8387.87,0.02,167.76,Won,2025-08-01,40.37,0.8782
+REF_000598,PART_0040,Hebert-Soto,Bronze,Central,PROD_002,Credit Card,Cards,Kelly Taylor DDS,mirandamark@example.org,646.0,High,2682.49,0.03,0.0,Proposal,2025-05-25,5.1,0.5492
+REF_000599,PART_0006,Mcmillan PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Scott Nichols,kevinclarke@example.com,597.0,High,11089.41,0.02,0.0,Lost,2025-10-19,5.4,0.3017
+REF_000600,PART_0003,Acosta-Parrish,Silver,West,PROD_001,Savings Account,Deposits,Victoria Anderson,hoffmanmarc@example.org,742.0,Low,5293.07,0.02,0.0,Contacted,2025-06-02,7.22,0.7299
+REF_000601,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Donald Wilson,lpadilla@example.org,647.0,High,3528.23,0.02,0.0,Proposal,2025-09-29,16.3,0.6879
+REF_000602,PART_0021,Hunter-Williams,Bronze,South,PROD_002,Credit Card,Cards,Matthew Smith,donald97@example.com,650.0,Low,2783.11,0.03,0.0,Contacted,2025-07-14,0.28,0.867
+REF_000603,PART_0006,Mcmillan PLC,Bronze,Central,PROD_004,Business Loan,Loans,Bianca Foster,sarahanderson@example.org,663.0,Very High,191886.6,0.06,0.0,Qualified,2024-12-30,78.17,0.5985
+REF_000604,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Rebecca Townsend,rebecca77@example.com,484.0,Very High,126988.49,0.05,0.0,Qualified,2025-11-15,18.53,0.67
+REF_000605,PART_0036,Beard and Sons,Bronze,Central,PROD_002,Credit Card,Cards,Timothy Cole,leah90@example.net,733.0,Very High,1368.76,0.03,0.0,Lost,2025-01-26,31.92,0.6675
+REF_000606,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Samuel Riddle,manngrace@example.net,704.0,Very High,3965.61,0.03,0.0,Submitted,2025-10-09,17.31,0.6915
+REF_000607,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Chad Byrd,millertracy@example.org,680.0,Medium,7629.89,0.02,152.6,Won,2025-05-07,39.27,0.9124
+REF_000608,PART_0032,Weaver-Nguyen,Bronze,South,PROD_005,Investment Account,Investments,Kevin Davidson,daniel13@example.com,670.0,Medium,91967.83,0.045,4138.55,Won,2025-01-11,18.44,0.5492
+REF_000609,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Brian Phillips,bonnie64@example.org,779.0,Medium,4215.38,0.02,0.0,Submitted,2025-10-19,20.52,0.4983
+REF_000610,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Leslie Randolph,bethwood@example.com,503.0,Very High,874173.82,0.06,0.0,Contacted,2024-12-15,1.46,0.726
+REF_000611,PART_0027,Parrish Inc,Silver,Central,PROD_003,Personal Loan,Loans,Donna Simmons,margaret15@example.org,681.0,High,61438.66,0.05,0.0,Proposal,2025-05-06,56.22,0.4036
+REF_000612,PART_0024,Smith LLC,Silver,North,PROD_005,Investment Account,Investments,Timothy Gomez,heather13@example.com,639.0,Medium,138629.44,0.045,0.0,Qualified,2025-08-31,95.06,0.7036
+REF_000613,PART_0031,Watkins-Randall,Bronze,South,PROD_005,Investment Account,Investments,Robert Munoz,williamsgregory@example.net,590.0,Very High,46342.75,0.045,0.0,Submitted,2025-10-30,16.39,0.8111
+REF_000614,PART_0037,Cohen PLC,Bronze,West,PROD_001,Savings Account,Deposits,Natalie Taylor,andrew60@example.org,655.0,High,4612.18,0.02,0.0,Qualified,2025-03-19,1.92,0.6915
+REF_000615,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_005,Investment Account,Investments,Lisa Taylor,bvega@example.net,850.0,Low,114903.38,0.045,5170.65,Won,2025-11-28,13.69,0.6599
+REF_000616,PART_0043,Logan and Sons,Platinum,West,PROD_002,Credit Card,Cards,Frederick Obrien,timothybennett@example.com,779.0,Low,2126.21,0.03,0.0,Lost,2025-07-30,31.46,0.8217
+REF_000617,PART_0036,Beard and Sons,Bronze,Central,PROD_002,Credit Card,Cards,Frank Johnson,nicholasguerra@example.net,652.0,Medium,702.05,0.03,0.0,Contacted,2025-07-16,84.08,0.6474
+REF_000618,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_001,Savings Account,Deposits,Kimberly Martin,robert94@example.org,666.0,High,3685.25,0.02,73.71,Won,2025-10-06,64.3,0.7861
+REF_000619,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_003,Personal Loan,Loans,Cameron Rogers,timothy02@example.com,698.0,Low,89953.44,0.05,0.0,Contacted,2025-08-12,3.18,0.6841
+REF_000620,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Jordan Sparks,sharonrubio@example.net,732.0,Very High,61878.84,0.05,0.0,Qualified,2025-03-03,38.49,0.7383
+REF_000621,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,Harry Coleman,pwilson@example.com,810.0,Very High,70878.07,0.045,0.0,Qualified,2024-12-27,60.05,0.627
+REF_000622,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Andrew Herrera,melissajohnson@example.com,696.0,Low,39435.67,0.05,0.0,Proposal,2024-12-19,11.23,0.8134
+REF_000623,PART_0012,Poole-Holmes,Gold,Central,PROD_003,Personal Loan,Loans,Brittany Doyle,kkane@example.net,695.0,Low,56833.67,0.05,0.0,Lost,2025-09-09,87.56,0.5552
+REF_000624,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_003,Personal Loan,Loans,Lori Patel,ycamacho@example.net,717.0,Very High,79671.48,0.05,3983.57,Won,2025-11-22,12.78,0.7427
+REF_000625,PART_0023,Eaton LLC,Bronze,East,PROD_005,Investment Account,Investments,Michael Powell,nelsonfrances@example.org,569.0,Low,263763.88,0.045,0.0,Proposal,2025-04-04,3.07,0.5641
+REF_000626,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_003,Personal Loan,Loans,Douglas Peck,rhonda29@example.net,754.0,Very High,38728.13,0.05,0.0,Proposal,2025-06-24,170.62,0.7697
+REF_000627,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_002,Credit Card,Cards,Sherri Clarke,jennifer19@example.net,816.0,High,5513.35,0.03,165.4,Won,2025-02-15,22.85,0.3818
+REF_000628,PART_0023,Eaton LLC,Bronze,East,PROD_001,Savings Account,Deposits,Jennifer Rivers,dsullivan@example.com,693.0,Very High,2447.36,0.02,48.95,Won,2025-05-07,86.02,0.6795
+REF_000629,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_002,Credit Card,Cards,Andrea Cross,david89@example.net,697.0,Medium,2544.42,0.03,76.33,Won,2024-12-25,32.07,0.591
+REF_000630,PART_0008,Washington-Rodriguez,Silver,West,PROD_001,Savings Account,Deposits,Jessica Burch,wendyharvey@example.net,575.0,Medium,2936.95,0.02,0.0,Contacted,2025-12-04,43.25,0.572
+REF_000631,PART_0010,Zuniga-Martinez,Bronze,West,PROD_002,Credit Card,Cards,Kenneth Watson,leonbrenda@example.org,850.0,High,1174.0,0.03,0.0,Lost,2024-12-31,120.61,0.8652
+REF_000632,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Donald Parker,brittanycaldwell@example.com,712.0,Low,415240.19,0.045,0.0,Qualified,2024-12-28,57.04,0.1656
+REF_000633,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,Darren Taylor,williamschristopher@example.org,607.0,Low,89242.67,0.045,0.0,Contacted,2025-03-21,94.62,0.4777
+REF_000634,PART_0020,Mitchell LLC,Silver,North,PROD_002,Credit Card,Cards,Molly Stone,colecooper@example.org,691.0,Very High,3237.18,0.03,0.0,Contacted,2025-05-04,125.86,0.6026
+REF_000635,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Elizabeth Ray,zwilson@example.net,582.0,Very High,4578.1,0.03,0.0,Contacted,2025-02-09,52.56,0.539
+REF_000636,PART_0009,Brown-Miller,Gold,West,PROD_002,Credit Card,Cards,Latoya Boone,whitemelissa@example.org,599.0,Very High,2276.15,0.03,68.28,Won,2025-11-10,8.25,0.6375
+REF_000637,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Austin May,edwin03@example.org,662.0,Low,82519.98,0.05,4126.0,Won,2025-04-17,3.18,0.4991
+REF_000638,PART_0001,Solomon-Ward,Platinum,North,PROD_003,Personal Loan,Loans,James Porter,lewisscott@example.net,707.0,Very High,59640.69,0.05,0.0,Lost,2025-05-08,32.92,0.9579
+REF_000639,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Casey Esparza,timothygardner@example.org,547.0,High,2908.58,0.02,0.0,Qualified,2025-03-26,16.52,0.5634
+REF_000640,PART_0049,Smith and Sons,Bronze,North,PROD_001,Savings Account,Deposits,Michael Perez,michaelhardin@example.org,654.0,Very High,5182.94,0.02,0.0,Contacted,2025-03-08,60.11,0.6101
+REF_000641,PART_0034,Foster-Richardson,Platinum,South,PROD_003,Personal Loan,Loans,Stacy Walker,bowenmichelle@example.com,781.0,Very High,26043.37,0.05,0.0,Qualified,2025-06-02,4.92,0.9423
+REF_000642,PART_0021,Hunter-Williams,Bronze,South,PROD_003,Personal Loan,Loans,Christian Jenkins,ashlee65@example.com,518.0,Medium,34504.09,0.05,1725.2,Won,2025-08-14,5.08,0.7434
+REF_000643,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Deanna Cole,graypatrick@example.com,563.0,Very High,2309.06,0.03,0.0,Proposal,2025-01-11,50.88,0.7297
+REF_000644,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Alexander Brown,phill@example.com,506.0,Very High,144753.37,0.045,6513.9,Won,2025-02-01,91.46,0.5944
+REF_000645,PART_0024,Smith LLC,Silver,North,PROD_005,Investment Account,Investments,Paul Hansen,juanramirez@example.net,725.0,Very High,93027.96,0.045,4186.26,Won,2025-05-24,133.93,0.6429
+REF_000646,PART_0047,Barton-Stafford,Silver,East,PROD_001,Savings Account,Deposits,Jennifer Martin,kevin43@example.com,568.0,High,3272.66,0.02,0.0,Proposal,2025-09-30,4.53,0.4115
+REF_000647,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Cameron Richardson,robertcampbell@example.org,626.0,Low,237461.18,0.06,0.0,Qualified,2025-10-29,152.38,0.5871
+REF_000648,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_003,Personal Loan,Loans,William King,brownkevin@example.com,742.0,Medium,48419.47,0.05,2420.97,Won,2024-12-14,1.51,0.7724
+REF_000649,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Jeffrey Mcconnell,lovelinda@example.net,607.0,Low,86298.88,0.045,3883.45,Won,2025-03-16,7.27,0.9839
+REF_000650,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Anthony Thompson,bdavis@example.org,724.0,Very High,30178.43,0.05,1508.92,Won,2025-09-16,52.89,0.6999
+REF_000651,PART_0003,Acosta-Parrish,Silver,West,PROD_003,Personal Loan,Loans,Thomas Payne,kennethfrye@example.org,690.0,Medium,19998.72,0.05,0.0,Qualified,2024-12-11,280.72,0.844
+REF_000652,PART_0048,Barker and Sons,Silver,Central,PROD_005,Investment Account,Investments,Samantha Jensen,andersonkelly@example.com,557.0,Medium,252746.15,0.045,11373.58,Won,2025-10-03,15.63,0.8498
+REF_000653,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Edward Reynolds,lisa59@example.com,612.0,Very High,2042.04,0.02,0.0,Submitted,2025-11-26,5.37,0.7499
+REF_000654,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,George Moore,joneskristopher@example.org,541.0,Medium,32641.32,0.05,0.0,Submitted,2025-04-20,54.17,0.8562
+REF_000655,PART_0040,Hebert-Soto,Bronze,Central,PROD_005,Investment Account,Investments,Kristin Schneider,adrian00@example.net,592.0,Low,58658.96,0.045,0.0,Submitted,2025-01-20,23.51,0.4328
+REF_000656,PART_0049,Smith and Sons,Bronze,North,PROD_005,Investment Account,Investments,Wendy Fernandez,davidwood@example.com,710.0,High,161313.36,0.045,0.0,Proposal,2025-01-03,103.24,0.8331
+REF_000657,PART_0003,Acosta-Parrish,Silver,West,PROD_004,Business Loan,Loans,Jenny Weeks,yhall@example.org,637.0,Low,209501.53,0.06,0.0,Lost,2025-12-01,39.72,0.5763
+REF_000658,PART_0038,Kirk Group,Silver,South,PROD_003,Personal Loan,Loans,Troy Park,timothy82@example.org,607.0,Low,74989.49,0.05,0.0,Lost,2025-11-23,9.8,0.6229
+REF_000659,PART_0003,Acosta-Parrish,Silver,West,PROD_001,Savings Account,Deposits,Michael Galloway,brockerin@example.net,686.0,Very High,10008.47,0.02,0.0,Contacted,2025-11-26,51.16,0.7937
+REF_000660,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Jessica Ryan,rogercarr@example.com,669.0,Low,47991.79,0.05,0.0,Submitted,2024-12-12,151.01,0.6073
+REF_000661,PART_0004,Evans Group,Bronze,North,PROD_004,Business Loan,Loans,Elizabeth Smith,roymelissa@example.com,671.0,Low,226544.75,0.06,0.0,Lost,2025-08-08,18.94,0.7149
+REF_000662,PART_0010,Zuniga-Martinez,Bronze,West,PROD_003,Personal Loan,Loans,Alan Duke,timking@example.com,747.0,Low,34688.79,0.05,0.0,Lost,2025-03-09,84.28,0.5313
+REF_000663,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_003,Personal Loan,Loans,Ana Clark,wgarcia@example.org,672.0,Medium,49251.83,0.05,0.0,Submitted,2025-01-08,62.16,0.5791
+REF_000664,PART_0032,Weaver-Nguyen,Bronze,South,PROD_003,Personal Loan,Loans,John Glenn,catherinecurry@example.net,666.0,Very High,106748.51,0.05,0.0,Lost,2024-12-23,8.27,0.685
+REF_000665,PART_0048,Barker and Sons,Silver,Central,PROD_001,Savings Account,Deposits,John Cline,wintersmark@example.com,749.0,Very High,4106.14,0.02,0.0,Lost,2024-12-25,8.19,0.6569
+REF_000666,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_004,Business Loan,Loans,Emily Peterson,caitlin82@example.com,804.0,High,208573.96,0.06,0.0,Lost,2025-09-10,16.84,0.892
+REF_000667,PART_0014,Wagner and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Carolyn Ellis,janet42@example.org,705.0,Low,286108.96,0.06,0.0,Submitted,2025-02-09,69.72,0.7881
+REF_000668,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Alexandra Santana,rspears@example.org,589.0,High,216869.82,0.06,0.0,Submitted,2025-02-02,17.34,0.3964
+REF_000669,PART_0028,Cunningham and Sons,Silver,West,PROD_001,Savings Account,Deposits,Pamela Garza,sarah23@example.com,642.0,Very High,2433.64,0.02,0.0,Submitted,2025-01-26,50.82,0.7864
+REF_000670,PART_0008,Washington-Rodriguez,Silver,West,PROD_001,Savings Account,Deposits,Valerie Roberts,dawnshields@example.net,614.0,High,12669.77,0.02,253.4,Won,2025-07-30,12.81,0.5836
+REF_000671,PART_0012,Poole-Holmes,Gold,Central,PROD_003,Personal Loan,Loans,Kristen Stewart,jason30@example.org,765.0,Very High,12405.02,0.05,620.25,Won,2025-06-11,70.34,0.8895
+REF_000672,PART_0044,Rivera and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Adam Sanders,robertnelson@example.org,736.0,Very High,160113.46,0.05,0.0,Qualified,2025-04-05,9.89,0.4994
+REF_000673,PART_0031,Watkins-Randall,Bronze,South,PROD_003,Personal Loan,Loans,Amanda Novak,wayne25@example.org,748.0,Medium,61221.56,0.05,3061.08,Won,2025-06-19,0.08,0.8839
+REF_000674,PART_0030,Key LLC,Silver,East,PROD_004,Business Loan,Loans,Linda Shelton,djones@example.org,626.0,High,350693.12,0.06,0.0,Submitted,2025-08-27,2.36,0.8784
+REF_000675,PART_0034,Foster-Richardson,Platinum,South,PROD_001,Savings Account,Deposits,Michelle Duarte,owiggins@example.org,677.0,Low,6507.71,0.02,0.0,Lost,2025-03-01,25.88,0.9323
+REF_000676,PART_0001,Solomon-Ward,Platinum,North,PROD_001,Savings Account,Deposits,Sandra Watson,davenportmelissa@example.com,710.0,Medium,2841.84,0.02,0.0,Qualified,2025-03-29,35.41,0.6211
+REF_000677,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Scott Stone,daviddiaz@example.org,750.0,Low,3353.66,0.03,0.0,Contacted,2025-07-01,25.51,0.7873
+REF_000678,PART_0044,Rivera and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Larry Castillo,paulaustin@example.org,611.0,Low,10143.7,0.02,0.0,Lost,2025-04-19,128.59,0.1562
+REF_000679,PART_0011,Ford LLC,Platinum,South,PROD_004,Business Loan,Loans,Adrian Flowers,shannon20@example.org,677.0,Low,224321.07,0.06,0.0,Lost,2025-03-21,57.99,0.5603
+REF_000680,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Elizabeth Kent,rcobb@example.com,565.0,Very High,106915.91,0.045,4811.22,Won,2025-04-05,72.62,0.7858
+REF_000681,PART_0046,Cline Ltd,Bronze,West,PROD_004,Business Loan,Loans,Deborah Simpson,melissa30@example.net,632.0,Very High,124585.8,0.06,0.0,Contacted,2025-10-08,12.31,0.4781
+REF_000682,PART_0006,Mcmillan PLC,Bronze,Central,PROD_004,Business Loan,Loans,Michelle West,andrew61@example.org,682.0,High,159708.25,0.06,0.0,Lost,2024-12-12,151.59,0.4927
+REF_000683,PART_0004,Evans Group,Bronze,North,PROD_001,Savings Account,Deposits,Kristin Larsen,rgarcia@example.org,555.0,Low,4463.12,0.02,0.0,Proposal,2025-08-31,55.73,0.5775
+REF_000684,PART_0048,Barker and Sons,Silver,Central,PROD_002,Credit Card,Cards,Martin Price,williammunoz@example.org,709.0,High,3664.27,0.03,0.0,Proposal,2025-10-23,75.14,0.6267
+REF_000685,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Benjamin Fuentes,jjones@example.net,600.0,Very High,80461.37,0.045,0.0,Qualified,2025-09-03,27.4,0.6602
+REF_000686,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_005,Investment Account,Investments,Kent Hahn,xwhite@example.com,665.0,High,87115.36,0.045,0.0,Submitted,2025-03-31,14.65,0.8086
+REF_000687,PART_0022,Larson PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Michelle Walker,ricardogarcia@example.com,693.0,Low,5611.97,0.02,112.24,Won,2025-10-14,17.92,0.505
+REF_000688,PART_0047,Barton-Stafford,Silver,East,PROD_001,Savings Account,Deposits,Kyle Harris,danielvaldez@example.org,605.0,Very High,11162.79,0.02,0.0,Proposal,2024-12-30,32.9,0.7334
+REF_000689,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Jonathan Glenn,strongcatherine@example.net,791.0,Very High,3857.49,0.02,77.15,Won,2025-08-16,86.49,0.5278
+REF_000690,PART_0037,Cohen PLC,Bronze,West,PROD_001,Savings Account,Deposits,Mandy Williams,ycarlson@example.org,667.0,Low,3602.63,0.02,72.05,Won,2025-07-25,142.72,0.7198
+REF_000691,PART_0028,Cunningham and Sons,Silver,West,PROD_003,Personal Loan,Loans,Deborah Phelps,vrodgers@example.net,749.0,High,59805.3,0.05,0.0,Submitted,2025-06-19,16.42,0.7117
+REF_000692,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Ashley Hanson,imiranda@example.org,723.0,Very High,33175.07,0.05,0.0,Qualified,2025-12-04,5.69,0.6795
+REF_000693,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_002,Credit Card,Cards,David Smith,mclark@example.net,722.0,Medium,6929.09,0.03,0.0,Submitted,2025-07-11,107.53,0.577
+REF_000694,PART_0012,Poole-Holmes,Gold,Central,PROD_004,Business Loan,Loans,Jared Douglas,beckerthomas@example.org,776.0,High,383241.0,0.06,0.0,Contacted,2025-05-31,40.49,0.6808
+REF_000695,PART_0014,Wagner and Sons,Bronze,Central,PROD_005,Investment Account,Investments,William Clark,acarter@example.net,670.0,Medium,126688.6,0.045,0.0,Proposal,2025-03-14,45.82,0.3615
+REF_000696,PART_0030,Key LLC,Silver,East,PROD_004,Business Loan,Loans,Justin Garcia,johnsonjacqueline@example.com,680.0,Very High,411088.08,0.06,0.0,Lost,2025-09-09,30.36,0.6672
+REF_000697,PART_0018,Miller-Martinez,Silver,West,PROD_003,Personal Loan,Loans,Kelly Ryan,linda04@example.net,562.0,Very High,34726.42,0.05,0.0,Contacted,2025-08-16,67.07,0.6382
+REF_000698,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_004,Business Loan,Loans,Dr. Ian Murray,rgross@example.com,500.0,Medium,66627.2,0.06,0.0,Contacted,2025-01-15,121.22,0.7438
+REF_000699,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Alicia Webb,jbrown@example.com,556.0,Very High,2958.19,0.03,0.0,Qualified,2024-12-15,59.35,0.6122
+REF_000700,PART_0049,Smith and Sons,Bronze,North,PROD_003,Personal Loan,Loans,Justin Oneal,tsantana@example.org,704.0,High,41886.45,0.05,0.0,Proposal,2025-09-13,58.79,0.6674
+REF_000701,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Elizabeth Olson,timothyhill@example.com,613.0,High,6167.67,0.02,0.0,Qualified,2025-11-11,10.23,0.7983
+REF_000702,PART_0011,Ford LLC,Platinum,South,PROD_002,Credit Card,Cards,Christopher Cole,janice81@example.net,741.0,High,5241.86,0.03,0.0,Qualified,2025-06-01,27.44,0.7859
+REF_000703,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_003,Personal Loan,Loans,Sara Andersen,berryhannah@example.com,575.0,High,196764.83,0.05,0.0,Qualified,2025-03-09,44.33,0.7898
+REF_000704,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Cody Thomas,mgutierrez@example.org,540.0,Medium,55919.97,0.05,0.0,Proposal,2025-03-24,17.45,0.5644
+REF_000705,PART_0032,Weaver-Nguyen,Bronze,South,PROD_003,Personal Loan,Loans,Rita Berry,icameron@example.com,666.0,Very High,57360.85,0.05,2868.04,Won,2025-09-26,17.89,0.8623
+REF_000706,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_003,Personal Loan,Loans,Sarah Moore,pbrown@example.com,728.0,Medium,57991.18,0.05,0.0,Qualified,2025-10-14,10.08,0.69
+REF_000707,PART_0027,Parrish Inc,Silver,Central,PROD_005,Investment Account,Investments,Breanna Price,hansonlaurie@example.net,724.0,High,190707.91,0.045,0.0,Submitted,2025-02-01,34.57,0.5229
+REF_000708,PART_0024,Smith LLC,Silver,North,PROD_002,Credit Card,Cards,Jennifer Valentine,sarah64@example.net,590.0,Very High,2007.51,0.03,60.23,Won,2025-05-29,17.99,0.804
+REF_000709,PART_0006,Mcmillan PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Ashley Hogan MD,richard91@example.org,651.0,Very High,9640.38,0.02,192.81,Won,2025-05-09,16.8,0.8603
+REF_000710,PART_0037,Cohen PLC,Bronze,West,PROD_001,Savings Account,Deposits,Nicole Brown,dstewart@example.org,654.0,Very High,2441.01,0.02,48.82,Won,2025-06-07,26.35,0.4222
+REF_000711,PART_0024,Smith LLC,Silver,North,PROD_002,Credit Card,Cards,Rhonda Harper,aturner@example.com,480.0,Very High,1453.43,0.03,0.0,Lost,2025-05-14,94.84,0.6346
+REF_000712,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_002,Credit Card,Cards,Lisa Gordon,mcconnelldaniel@example.com,637.0,High,4203.16,0.03,0.0,Contacted,2025-12-08,2.81,0.6006
+REF_000713,PART_0040,Hebert-Soto,Bronze,Central,PROD_002,Credit Card,Cards,Adam Tucker,vanderson@example.net,696.0,Medium,2478.8,0.03,0.0,Contacted,2025-01-05,96.82,0.7602
+REF_000714,PART_0001,Solomon-Ward,Platinum,North,PROD_004,Business Loan,Loans,Timothy Guzman,hector87@example.com,568.0,Very High,471078.61,0.06,28264.72,Won,2025-11-06,16.43,0.7328
+REF_000715,PART_0040,Hebert-Soto,Bronze,Central,PROD_005,Investment Account,Investments,Michelle Villarreal,robert38@example.net,604.0,Very High,75882.74,0.045,0.0,Contacted,2025-11-15,50.43,0.7183
+REF_000716,PART_0018,Miller-Martinez,Silver,West,PROD_001,Savings Account,Deposits,Amy Lane,rodriguezheather@example.com,774.0,Very High,3319.5,0.02,0.0,Submitted,2025-11-28,34.01,0.6069
+REF_000717,PART_0003,Acosta-Parrish,Silver,West,PROD_001,Savings Account,Deposits,Breanna Huffman,qgarcia@example.net,727.0,Very High,6792.28,0.02,0.0,Contacted,2025-11-10,4.78,0.4947
+REF_000718,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Nicole Henderson,danielruiz@example.net,589.0,High,3249.12,0.02,0.0,Qualified,2025-06-17,52.65,0.7506
+REF_000719,PART_0016,Hodge Inc,Bronze,North,PROD_001,Savings Account,Deposits,Christopher Benson,heidi17@example.net,850.0,Low,2522.94,0.02,0.0,Lost,2025-04-02,64.96,0.8231
+REF_000720,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Joshua Floyd,davidrobinson@example.com,736.0,High,3747.14,0.02,0.0,Qualified,2025-02-26,17.74,0.7025
+REF_000721,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_003,Personal Loan,Loans,Christopher Adams,sophiahall@example.net,671.0,Low,45469.69,0.05,0.0,Lost,2025-02-04,86.01,0.6034
+REF_000722,PART_0013,Sharp and Sons,Bronze,South,PROD_003,Personal Loan,Loans,Nancy Harris,hollystewart@example.net,754.0,High,62727.85,0.05,0.0,Submitted,2025-05-03,8.27,0.6899
+REF_000723,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_001,Savings Account,Deposits,Linda Morris,ycollins@example.net,621.0,Low,2912.49,0.02,58.25,Won,2025-11-07,11.47,0.8092
+REF_000724,PART_0013,Sharp and Sons,Bronze,South,PROD_003,Personal Loan,Loans,Barbara Rivera,cesar44@example.net,727.0,Medium,37449.94,0.05,1872.5,Won,2025-02-08,23.83,0.6755
+REF_000725,PART_0015,Campbell-Coffey,Bronze,East,PROD_003,Personal Loan,Loans,Aaron Cruz,wilkinsonsandra@example.net,698.0,Medium,54270.78,0.05,0.0,Proposal,2025-09-02,90.58,0.6856
+REF_000726,PART_0046,Cline Ltd,Bronze,West,PROD_001,Savings Account,Deposits,Brett Blake,bbaker@example.net,715.0,Medium,3887.12,0.02,0.0,Qualified,2025-08-25,23.05,0.435
+REF_000727,PART_0023,Eaton LLC,Bronze,East,PROD_002,Credit Card,Cards,Ryan Lang,rogersroger@example.net,684.0,Low,1286.66,0.03,0.0,Lost,2025-04-24,37.96,0.7062
+REF_000728,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_002,Credit Card,Cards,Andrew Livingston,stacey18@example.net,768.0,Medium,2254.69,0.03,0.0,Proposal,2025-05-12,0.13,0.9264
+REF_000729,PART_0011,Ford LLC,Platinum,South,PROD_004,Business Loan,Loans,Victoria Wallace,susan51@example.org,679.0,Low,94478.13,0.06,5668.69,Won,2025-09-22,106.96,0.7581
+REF_000730,PART_0012,Poole-Holmes,Gold,Central,PROD_002,Credit Card,Cards,Dwayne Clayton,brandon41@example.org,689.0,Medium,1283.34,0.03,0.0,Submitted,2025-11-01,7.9,0.8723
+REF_000731,PART_0037,Cohen PLC,Bronze,West,PROD_001,Savings Account,Deposits,Michael Pearson,ydunn@example.org,615.0,High,4426.5,0.02,0.0,Submitted,2025-05-15,34.69,0.5599
+REF_000732,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,Andrew Lowe,laurablack@example.net,576.0,Low,2260.2,0.03,0.0,Qualified,2025-10-18,26.3,0.643
+REF_000733,PART_0038,Kirk Group,Silver,South,PROD_001,Savings Account,Deposits,Michelle Brown,jessica71@example.com,687.0,Very High,12195.58,0.02,0.0,Proposal,2025-04-26,12.78,0.4426
+REF_000734,PART_0032,Weaver-Nguyen,Bronze,South,PROD_003,Personal Loan,Loans,Daniel Lee,derekperry@example.org,778.0,Medium,59398.1,0.05,0.0,Qualified,2025-08-08,35.12,0.8033
+REF_000735,PART_0037,Cohen PLC,Bronze,West,PROD_002,Credit Card,Cards,James Bolton,ronald84@example.net,589.0,Very High,5070.31,0.03,0.0,Qualified,2025-07-06,11.53,0.4806
+REF_000736,PART_0006,Mcmillan PLC,Bronze,Central,PROD_002,Credit Card,Cards,Henry Ramirez,nicholsbrian@example.com,771.0,Medium,2182.04,0.03,0.0,Proposal,2025-01-13,118.11,0.7629
+REF_000737,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_002,Credit Card,Cards,Natasha Raymond,ataylor@example.com,759.0,Medium,2610.54,0.03,0.0,Proposal,2024-12-27,48.04,0.5267
+REF_000738,PART_0048,Barker and Sons,Silver,Central,PROD_004,Business Loan,Loans,Brittany Sanchez,michellehawkins@example.net,723.0,Low,685394.58,0.06,41123.67,Won,2025-01-07,18.7,0.5565
+REF_000739,PART_0031,Watkins-Randall,Bronze,South,PROD_005,Investment Account,Investments,Michael Palmer,elambert@example.org,624.0,Low,78001.96,0.045,3510.09,Won,2025-04-25,61.14,0.5745
+REF_000740,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Bethany Newton,bchung@example.org,637.0,Low,5730.22,0.02,0.0,Contacted,2025-01-15,4.12,0.6529
+REF_000741,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,Elizabeth Cox,mark48@example.com,648.0,Medium,35439.03,0.05,0.0,Qualified,2025-10-05,16.19,0.8053
+REF_000742,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_004,Business Loan,Loans,William Lynch,richardcarlson@example.net,560.0,High,238879.02,0.06,0.0,Submitted,2025-09-29,24.67,0.4187
+REF_000743,PART_0034,Foster-Richardson,Platinum,South,PROD_001,Savings Account,Deposits,Amy Lambert,juan77@example.net,700.0,Low,6191.19,0.02,123.82,Won,2025-08-21,37.01,0.5941
+REF_000744,PART_0048,Barker and Sons,Silver,Central,PROD_004,Business Loan,Loans,Joshua Nguyen,beasleychristopher@example.org,710.0,Very High,329098.48,0.06,0.0,Proposal,2024-12-24,207.37,0.717
+REF_000745,PART_0034,Foster-Richardson,Platinum,South,PROD_003,Personal Loan,Loans,Tanner Smith,kimberlybaker@example.org,526.0,Low,30823.96,0.05,1541.2,Won,2025-08-30,9.39,0.8279
+REF_000746,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_002,Credit Card,Cards,Jacob Hall,carterseth@example.org,611.0,Medium,2547.02,0.03,76.41,Won,2025-02-03,4.17,0.6915
+REF_000747,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_004,Business Loan,Loans,Randall Dixon,vallen@example.com,536.0,Low,167166.9,0.06,0.0,Contacted,2025-11-23,221.32,0.6933
+REF_000748,PART_0044,Rivera and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Alicia Baxter,virginia42@example.com,618.0,Low,6666.27,0.02,0.0,Contacted,2025-04-17,10.65,0.3412
+REF_000749,PART_0022,Larson PLC,Bronze,Central,PROD_004,Business Loan,Loans,Holly Collins,colleen22@example.com,764.0,High,310278.2,0.06,0.0,Submitted,2025-03-08,8.31,0.7048
+REF_000750,PART_0012,Poole-Holmes,Gold,Central,PROD_002,Credit Card,Cards,Brittany Huerta,maciasrobert@example.net,604.0,Low,1982.61,0.03,0.0,Lost,2025-12-08,9.6,0.7264
+REF_000751,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_001,Savings Account,Deposits,Christopher Jones,courtneywarren@example.org,640.0,Medium,4618.33,0.02,0.0,Submitted,2025-05-17,16.96,0.7321
+REF_000752,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_005,Investment Account,Investments,Jennifer Chung,james70@example.com,611.0,Medium,113791.17,0.045,5120.6,Won,2025-11-26,2.2,0.957
+REF_000753,PART_0040,Hebert-Soto,Bronze,Central,PROD_005,Investment Account,Investments,Lynn Blackwell,wrussell@example.com,622.0,High,45918.71,0.045,0.0,Qualified,2025-07-08,0.47,0.7723
+REF_000754,PART_0043,Logan and Sons,Platinum,West,PROD_005,Investment Account,Investments,Stephen Anderson,harrisjessica@example.com,622.0,Low,52057.27,0.045,2342.58,Won,2025-03-18,20.59,0.8569
+REF_000755,PART_0012,Poole-Holmes,Gold,Central,PROD_001,Savings Account,Deposits,Michael Johnson,tiffanyhunt@example.com,739.0,Low,2883.48,0.02,57.67,Won,2025-03-31,5.98,0.8192
+REF_000756,PART_0044,Rivera and Sons,Bronze,Central,PROD_005,Investment Account,Investments,Nathan Adams,allenzachary@example.com,718.0,High,201947.0,0.045,9087.61,Won,2025-01-28,12.61,0.7038
+REF_000757,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Michael Dennis,milesmichael@example.org,713.0,Low,196636.71,0.045,0.0,Submitted,2025-03-14,12.6,0.6664
+REF_000758,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Robert Edwards,hhuang@example.com,647.0,Medium,1855.64,0.03,0.0,Proposal,2025-05-04,9.11,0.9419
+REF_000759,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Holly Montgomery,jhenderson@example.com,574.0,Medium,5031.6,0.03,0.0,Contacted,2025-03-27,39.88,0.942
+REF_000760,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,David Rosales,uadams@example.net,823.0,Very High,1369.74,0.03,0.0,Lost,2025-08-24,16.88,0.664
+REF_000761,PART_0003,Acosta-Parrish,Silver,West,PROD_004,Business Loan,Loans,Andrew Daniels,mblack@example.com,746.0,Low,314955.48,0.06,18897.33,Won,2024-12-18,49.08,0.729
+REF_000762,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Tracie Garrison,karen86@example.net,760.0,Medium,2519.7,0.03,75.59,Won,2025-07-09,32.64,0.5599
+REF_000763,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Corey Cooke,billy04@example.com,665.0,High,4587.24,0.02,91.74,Won,2025-11-04,218.44,0.3315
+REF_000764,PART_0032,Weaver-Nguyen,Bronze,South,PROD_001,Savings Account,Deposits,Linda Wright,palmerjames@example.com,737.0,Low,6346.93,0.02,0.0,Submitted,2025-07-17,25.83,0.4902
+REF_000765,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Courtney Obrien,christopher90@example.net,605.0,Medium,1342.17,0.03,0.0,Lost,2025-10-01,54.6,0.5743
+REF_000766,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Mr. Daniel Dunn MD,lekaren@example.org,626.0,Low,916.53,0.03,0.0,Submitted,2025-05-12,13.03,0.9056
+REF_000767,PART_0001,Solomon-Ward,Platinum,North,PROD_002,Credit Card,Cards,Seth Castillo,travis30@example.net,639.0,Medium,3228.57,0.03,0.0,Contacted,2025-05-15,4.9,0.7111
+REF_000768,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_003,Personal Loan,Loans,Lisa Wiggins,jordanrebecca@example.org,723.0,Very High,72931.01,0.05,0.0,Contacted,2025-05-06,3.09,0.3565
+REF_000769,PART_0036,Beard and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Alexandra Davis,jennifer98@example.org,513.0,High,208080.86,0.06,0.0,Contacted,2025-01-17,17.16,0.8215
+REF_000770,PART_0008,Washington-Rodriguez,Silver,West,PROD_004,Business Loan,Loans,Jerry Drake,alicia76@example.net,602.0,High,320461.49,0.06,0.0,Submitted,2025-10-07,22.55,0.7216
+REF_000771,PART_0015,Campbell-Coffey,Bronze,East,PROD_004,Business Loan,Loans,Kelly Cowan,vgraham@example.com,519.0,High,588225.97,0.06,0.0,Qualified,2025-09-10,6.99,0.8771
+REF_000772,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Scott Cox,kyleleblanc@example.net,536.0,Medium,511566.88,0.06,0.0,Proposal,2025-04-20,31.86,0.6938
+REF_000773,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Andrew White,icalderon@example.org,582.0,High,2859.86,0.02,0.0,Qualified,2025-08-17,25.67,0.3798
+REF_000774,PART_0004,Evans Group,Bronze,North,PROD_004,Business Loan,Loans,Connie Thompson,blawrence@example.net,725.0,High,163922.22,0.06,0.0,Proposal,2025-08-07,24.47,0.6187
+REF_000775,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_001,Savings Account,Deposits,Susan Martin,myersjoseph@example.net,493.0,High,13123.45,0.02,0.0,Qualified,2025-01-28,7.33,0.9247
+REF_000776,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Vanessa Maldonado,bakerrobert@example.com,657.0,Low,2465.1,0.03,0.0,Qualified,2025-03-20,6.96,0.746
+REF_000777,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Trevor Jones,zharper@example.net,688.0,High,62129.39,0.045,2795.82,Won,2025-03-19,15.51,0.7499
+REF_000778,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Jordan Hall,bphillips@example.org,726.0,Medium,93288.89,0.05,0.0,Lost,2025-06-04,12.63,0.5665
+REF_000779,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Daniel Simpson,rebeccahamilton@example.com,703.0,Very High,65794.8,0.045,0.0,Lost,2025-03-01,125.47,0.785
+REF_000780,PART_0023,Eaton LLC,Bronze,East,PROD_004,Business Loan,Loans,Stephanie Martin,robertpeters@example.org,605.0,Very High,861310.99,0.06,0.0,Contacted,2025-04-10,47.01,0.4523
+REF_000781,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_005,Investment Account,Investments,Bethany Adams,nguyenjessica@example.net,681.0,Medium,147970.24,0.045,6658.66,Won,2025-07-15,11.21,0.546
+REF_000782,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Dakota Smith,matthewrojas@example.net,622.0,High,274331.33,0.06,0.0,Qualified,2025-10-20,5.19,0.7991
+REF_000783,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,Martin Duffy,danielle07@example.net,739.0,High,61915.36,0.045,0.0,Contacted,2025-01-24,9.97,0.4174
+REF_000784,PART_0034,Foster-Richardson,Platinum,South,PROD_003,Personal Loan,Loans,Brian Fischer,christophermosley@example.com,600.0,High,61000.91,0.05,0.0,Qualified,2025-06-04,14.3,0.6563
+REF_000785,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_003,Personal Loan,Loans,David Reilly,stevencalhoun@example.com,696.0,High,40443.93,0.05,0.0,Submitted,2025-03-14,31.73,0.7052
+REF_000786,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,James Scott,torresjennifer@example.net,647.0,Medium,120432.99,0.045,0.0,Lost,2025-02-08,47.41,0.7765
+REF_000787,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,David Wiley,kyle47@example.org,646.0,High,343793.36,0.06,0.0,Lost,2024-12-15,80.05,0.6101
+REF_000788,PART_0016,Hodge Inc,Bronze,North,PROD_002,Credit Card,Cards,Stephanie Brown,harrisgary@example.net,644.0,Low,2187.98,0.03,65.64,Won,2025-04-08,97.34,0.7014
+REF_000789,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,Dale Harrison,guerrajohn@example.org,769.0,Medium,3406.35,0.03,0.0,Qualified,2025-05-09,28.36,0.7156
+REF_000790,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_003,Personal Loan,Loans,Bradley Ortiz,schneiderwilliam@example.org,615.0,Low,71445.62,0.05,3572.28,Won,2025-03-29,7.71,0.7799
+REF_000791,PART_0009,Brown-Miller,Gold,West,PROD_001,Savings Account,Deposits,Michael Hull,udixon@example.com,542.0,High,3337.45,0.02,66.75,Won,2025-04-15,5.85,0.7893
+REF_000792,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Sean Stevens,lewisgilbert@example.org,699.0,High,177174.57,0.06,0.0,Proposal,2024-12-19,65.28,0.7745
+REF_000793,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_005,Investment Account,Investments,Dana Chen,robintorres@example.net,691.0,Very High,113345.45,0.045,5100.55,Won,2024-12-23,175.79,0.7859
+REF_000794,PART_0036,Beard and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Jared Davis,melinda88@example.net,489.0,High,289149.57,0.06,0.0,Proposal,2025-05-28,158.45,0.5103
+REF_000795,PART_0048,Barker and Sons,Silver,Central,PROD_005,Investment Account,Investments,Yvette Ritter,sarah27@example.com,681.0,Very High,127985.56,0.045,0.0,Proposal,2025-02-04,8.41,0.8404
+REF_000796,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Michael Fry,christy15@example.com,658.0,Very High,128066.4,0.05,0.0,Proposal,2025-08-01,8.61,0.6804
+REF_000797,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Phillip Ross,madisonfranklin@example.com,684.0,Low,8315.07,0.02,166.3,Won,2025-11-20,26.26,0.7141
+REF_000798,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_002,Credit Card,Cards,Kim Williams,garycarter@example.com,695.0,Low,1382.81,0.03,41.48,Won,2025-07-26,41.62,0.2424
+REF_000799,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_003,Personal Loan,Loans,Nicholas Williams,josebrown@example.com,576.0,Very High,46281.36,0.05,0.0,Proposal,2025-04-28,39.76,0.3882
+REF_000800,PART_0019,Freeman LLC,Bronze,West,PROD_001,Savings Account,Deposits,Brianna Suarez,qhall@example.net,719.0,High,3209.47,0.02,0.0,Qualified,2025-11-22,40.3,0.3007
+REF_000801,PART_0010,Zuniga-Martinez,Bronze,West,PROD_001,Savings Account,Deposits,Miranda Rodriguez,stacierivera@example.net,676.0,Medium,5498.93,0.02,0.0,Proposal,2025-02-23,110.38,0.8298
+REF_000802,PART_0032,Weaver-Nguyen,Bronze,South,PROD_002,Credit Card,Cards,Alexander Clark,jerome44@example.org,536.0,High,3321.36,0.03,0.0,Submitted,2025-11-16,12.03,0.5015
+REF_000803,PART_0033,Williams-Porter,Platinum,South,PROD_005,Investment Account,Investments,Jenna Taylor,cmayo@example.org,604.0,Low,80411.06,0.045,0.0,Contacted,2025-08-23,26.52,0.7846
+REF_000804,PART_0037,Cohen PLC,Bronze,West,PROD_001,Savings Account,Deposits,Daniel Rice,christygarcia@example.net,547.0,Very High,7690.16,0.02,0.0,Contacted,2025-06-08,51.96,0.7913
+REF_000805,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_003,Personal Loan,Loans,Sarah Anderson,phughes@example.org,651.0,High,75740.19,0.05,0.0,Qualified,2025-08-31,145.69,0.3201
+REF_000806,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_005,Investment Account,Investments,Victoria Evans,kellywagner@example.net,662.0,Medium,165026.26,0.045,0.0,Lost,2025-11-29,38.78,0.4978
+REF_000807,PART_0012,Poole-Holmes,Gold,Central,PROD_005,Investment Account,Investments,Sarah Thornton,nancyjackson@example.org,538.0,Medium,163993.35,0.045,7379.7,Won,2025-12-03,117.86,0.8615
+REF_000808,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Susan Richards,karinajones@example.com,504.0,Low,3692.14,0.03,110.76,Won,2025-05-19,18.19,0.6169
+REF_000809,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_001,Savings Account,Deposits,Kim Ray,bethjones@example.net,802.0,Very High,8181.33,0.02,163.63,Won,2025-07-30,17.86,0.7796
+REF_000810,PART_0014,Wagner and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Ralph Carson,nneal@example.org,771.0,Medium,3072.19,0.02,0.0,Contacted,2025-06-11,51.58,0.664
+REF_000811,PART_0031,Watkins-Randall,Bronze,South,PROD_001,Savings Account,Deposits,Zachary Mcconnell,taylorgordon@example.com,559.0,Very High,5143.89,0.02,0.0,Lost,2025-08-13,9.9,0.8305
+REF_000812,PART_0037,Cohen PLC,Bronze,West,PROD_002,Credit Card,Cards,Cynthia Gray,ybishop@example.net,560.0,High,3188.8,0.03,95.66,Won,2025-05-13,64.74,0.6394
+REF_000813,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Debra Coleman,cheryl65@example.org,607.0,High,83514.43,0.045,0.0,Lost,2025-07-15,17.9,0.5215
+REF_000814,PART_0018,Miller-Martinez,Silver,West,PROD_004,Business Loan,Loans,Robin Thornton,stokesmelissa@example.com,648.0,Low,219160.0,0.06,0.0,Qualified,2025-09-12,18.08,0.715
+REF_000815,PART_0040,Hebert-Soto,Bronze,Central,PROD_004,Business Loan,Loans,Maria Jacobs,achapman@example.org,633.0,Low,172666.85,0.06,0.0,Submitted,2025-10-23,7.84,0.7923
+REF_000816,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Megan Foley,aliceatkinson@example.org,534.0,Low,259511.86,0.045,0.0,Submitted,2025-10-29,59.42,0.7417
+REF_000817,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Brandon Romero,diana02@example.net,814.0,High,970.82,0.03,0.0,Contacted,2025-06-17,84.7,0.9073
+REF_000818,PART_0033,Williams-Porter,Platinum,South,PROD_004,Business Loan,Loans,Jason Lewis,alexandragardner@example.net,475.0,Very High,309925.11,0.06,18595.51,Won,2025-06-25,10.45,0.5611
+REF_000819,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Brent Mora,rcarpenter@example.org,707.0,Low,30883.75,0.045,0.0,Proposal,2025-03-12,76.64,0.5999
+REF_000820,PART_0012,Poole-Holmes,Gold,Central,PROD_001,Savings Account,Deposits,Adam Campbell,zcasey@example.net,589.0,Very High,7431.64,0.02,0.0,Qualified,2025-04-03,39.37,0.9827
+REF_000821,PART_0038,Kirk Group,Silver,South,PROD_001,Savings Account,Deposits,Tabitha Miller,josephallen@example.org,732.0,Medium,8853.6,0.02,0.0,Contacted,2025-06-30,6.59,0.5283
+REF_000822,PART_0011,Ford LLC,Platinum,South,PROD_003,Personal Loan,Loans,Susan Silva,shanehunt@example.com,778.0,Very High,14359.24,0.05,0.0,Lost,2025-06-26,22.13,0.8317
+REF_000823,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Matthew Weeks,jacqueline44@example.org,687.0,Low,130549.26,0.045,0.0,Qualified,2025-06-09,0.35,0.903
+REF_000824,PART_0027,Parrish Inc,Silver,Central,PROD_002,Credit Card,Cards,Stephanie Bennett,ericdeleon@example.net,717.0,Low,2288.38,0.03,68.65,Won,2025-09-26,5.12,0.2148
+REF_000825,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Kelly Stevenson,katherinesmith@example.com,643.0,Very High,13491.18,0.02,0.0,Lost,2025-03-30,58.56,0.6153
+REF_000826,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,John Ward,vvaldez@example.com,740.0,Low,147550.18,0.045,6639.76,Won,2025-11-19,75.09,0.7573
+REF_000827,PART_0001,Solomon-Ward,Platinum,North,PROD_001,Savings Account,Deposits,Tracy Cohen,allison42@example.com,736.0,Medium,4822.48,0.02,0.0,Lost,2025-11-16,2.59,0.8233
+REF_000828,PART_0033,Williams-Porter,Platinum,South,PROD_004,Business Loan,Loans,Megan Moran,natasha36@example.net,590.0,Medium,236792.35,0.06,0.0,Submitted,2025-04-28,11.98,0.79
+REF_000829,PART_0019,Freeman LLC,Bronze,West,PROD_004,Business Loan,Loans,Joseph Pratt,dianeaustin@example.net,713.0,Medium,270383.74,0.06,0.0,Submitted,2025-11-07,43.44,0.7133
+REF_000830,PART_0018,Miller-Martinez,Silver,West,PROD_003,Personal Loan,Loans,Melanie Vargas,sarahroberts@example.org,532.0,Medium,49501.14,0.05,0.0,Contacted,2025-06-07,8.42,0.8316
+REF_000831,PART_0027,Parrish Inc,Silver,Central,PROD_004,Business Loan,Loans,Dr. Christopher Sullivan,katherinebrown@example.org,603.0,Medium,146764.63,0.06,8805.88,Won,2025-02-10,173.81,0.495
+REF_000832,PART_0016,Hodge Inc,Bronze,North,PROD_004,Business Loan,Loans,Sarah Donovan,gabriella50@example.org,690.0,Low,204766.29,0.06,0.0,Contacted,2024-12-23,75.16,0.4002
+REF_000833,PART_0021,Hunter-Williams,Bronze,South,PROD_002,Credit Card,Cards,Courtney Brown,aimeerobinson@example.org,826.0,High,4380.88,0.03,0.0,Submitted,2025-03-21,11.94,0.8068
+REF_000834,PART_0008,Washington-Rodriguez,Silver,West,PROD_001,Savings Account,Deposits,Alexander Robles,heathersummers@example.com,678.0,Medium,3722.64,0.02,0.0,Proposal,2025-04-28,17.62,0.5841
+REF_000835,PART_0013,Sharp and Sons,Bronze,South,PROD_003,Personal Loan,Loans,Mary Mcneil,vmarks@example.com,760.0,Medium,45388.51,0.05,0.0,Lost,2025-06-27,61.57,0.7182
+REF_000836,PART_0043,Logan and Sons,Platinum,West,PROD_003,Personal Loan,Loans,Jason Chan,lisa07@example.net,731.0,Very High,72525.15,0.05,0.0,Lost,2025-01-22,7.76,0.7311
+REF_000837,PART_0019,Freeman LLC,Bronze,West,PROD_004,Business Loan,Loans,Richard Hall,gregorywright@example.net,619.0,High,168045.31,0.06,0.0,Proposal,2025-10-23,23.45,0.6952
+REF_000838,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_001,Savings Account,Deposits,Charles Romero,millermatthew@example.org,466.0,High,3523.32,0.02,0.0,Contacted,2025-04-15,83.03,0.5281
+REF_000839,PART_0048,Barker and Sons,Silver,Central,PROD_002,Credit Card,Cards,Amanda Smith,jenna55@example.com,602.0,High,2305.69,0.03,0.0,Lost,2024-12-17,75.17,0.4849
+REF_000840,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,John Sawyer,danielle39@example.com,561.0,Medium,46717.06,0.05,0.0,Submitted,2025-03-16,12.29,0.7027
+REF_000841,PART_0047,Barton-Stafford,Silver,East,PROD_002,Credit Card,Cards,Samantha Rogers PhD,nathaniel40@example.com,586.0,Very High,2403.25,0.03,0.0,Lost,2025-02-05,62.1,0.7294
+REF_000842,PART_0031,Watkins-Randall,Bronze,South,PROD_003,Personal Loan,Loans,Donald Stone,vincentsimpson@example.com,605.0,High,119294.24,0.05,0.0,Qualified,2025-01-04,25.88,0.8316
+REF_000843,PART_0047,Barton-Stafford,Silver,East,PROD_002,Credit Card,Cards,Rachel Mccoy,mbrown@example.com,684.0,Very High,3049.05,0.03,0.0,Proposal,2025-08-06,74.27,0.5461
+REF_000844,PART_0044,Rivera and Sons,Bronze,Central,PROD_004,Business Loan,Loans,Laura Perry,williambowers@example.org,735.0,Low,186214.6,0.06,0.0,Contacted,2025-02-02,75.27,0.6147
+REF_000845,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Amanda Lawrence,richard09@example.org,587.0,High,951.46,0.03,0.0,Qualified,2024-12-11,34.78,0.6828
+REF_000846,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,John Reyes,feliciawalls@example.com,634.0,Low,1290.47,0.03,38.71,Won,2025-05-25,87.54,0.7226
+REF_000847,PART_0033,Williams-Porter,Platinum,South,PROD_001,Savings Account,Deposits,Kristin Fernandez,moralesjessica@example.com,618.0,High,5070.34,0.02,0.0,Lost,2025-08-22,3.35,0.6841
+REF_000848,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_001,Savings Account,Deposits,Darlene Short,tlewis@example.org,700.0,Very High,5443.77,0.02,108.88,Won,2025-06-07,12.03,0.5539
+REF_000849,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Kyle Ruiz,ubrewer@example.net,589.0,Very High,75146.38,0.045,0.0,Submitted,2025-09-28,103.86,0.4031
+REF_000850,PART_0020,Mitchell LLC,Silver,North,PROD_004,Business Loan,Loans,Anthony Wolf,meganbaker@example.com,621.0,High,113641.38,0.06,6818.48,Won,2025-03-07,28.45,0.7174
+REF_000851,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_001,Savings Account,Deposits,Denise Montgomery,jthomas@example.com,568.0,High,5730.4,0.02,0.0,Contacted,2025-07-18,20.64,0.2867
+REF_000852,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Kathryn Juarez,oyoung@example.com,689.0,Low,291308.47,0.06,0.0,Qualified,2025-06-17,15.24,0.8425
+REF_000853,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Megan Gonzalez DVM,elizabethhernandez@example.com,760.0,High,165527.53,0.06,0.0,Proposal,2025-06-20,84.82,0.4598
+REF_000854,PART_0034,Foster-Richardson,Platinum,South,PROD_005,Investment Account,Investments,Madison May,tonya61@example.org,850.0,Very High,122104.03,0.045,0.0,Submitted,2025-03-25,20.59,0.9836
+REF_000855,PART_0030,Key LLC,Silver,East,PROD_003,Personal Loan,Loans,Kimberly Williams,marypreston@example.net,624.0,High,28186.47,0.05,1409.32,Won,2025-08-09,16.11,0.78
+REF_000856,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_002,Credit Card,Cards,Lisa Smith,thomasjeffrey@example.org,799.0,Low,1501.69,0.03,0.0,Contacted,2025-11-10,49.04,0.7408
+REF_000857,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Jared Armstrong,iking@example.net,598.0,High,171914.31,0.06,10314.86,Won,2025-03-04,4.24,0.7249
+REF_000858,PART_0044,Rivera and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Jeffrey Matthews,solomonallen@example.com,809.0,Low,1516.89,0.02,0.0,Qualified,2025-03-25,42.06,0.7446
+REF_000859,PART_0049,Smith and Sons,Bronze,North,PROD_004,Business Loan,Loans,Kristina Brown,jeremy33@example.com,850.0,High,242704.59,0.06,0.0,Lost,2025-01-08,70.22,0.3918
+REF_000860,PART_0049,Smith and Sons,Bronze,North,PROD_005,Investment Account,Investments,Bradley Thompson,alanbennett@example.net,515.0,Low,85151.09,0.045,3831.8,Won,2025-04-03,46.64,0.4629
+REF_000861,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_004,Business Loan,Loans,Sharon Lopez,qevans@example.net,647.0,High,253706.8,0.06,0.0,Qualified,2025-01-15,281.73,0.4927
+REF_000862,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_003,Personal Loan,Loans,Jessica Peterson,swilliams@example.com,663.0,Very High,41120.0,0.05,0.0,Qualified,2025-03-22,139.85,0.6772
+REF_000863,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Gloria Miller,darlene50@example.org,587.0,Low,4120.74,0.02,0.0,Lost,2025-07-18,34.19,0.8736
+REF_000864,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Christy Cooper,conleyashley@example.com,653.0,Medium,70215.28,0.05,0.0,Proposal,2025-08-13,140.96,0.6415
+REF_000865,PART_0013,Sharp and Sons,Bronze,South,PROD_001,Savings Account,Deposits,Kelli Harrison,acostajoseph@example.org,611.0,Very High,7765.9,0.02,0.0,Qualified,2025-09-16,6.51,0.7227
+REF_000866,PART_0049,Smith and Sons,Bronze,North,PROD_005,Investment Account,Investments,Justin Gomez,brandycarter@example.net,612.0,High,186116.76,0.045,0.0,Qualified,2025-10-10,7.8,0.3985
+REF_000867,PART_0019,Freeman LLC,Bronze,West,PROD_004,Business Loan,Loans,Joseph Jackson,jhenderson@example.net,680.0,Very High,311264.64,0.06,0.0,Submitted,2025-10-08,3.18,0.7483
+REF_000868,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Dana Cruz,juan89@example.net,531.0,Very High,38321.92,0.045,1724.49,Won,2025-12-06,11.74,0.8859
+REF_000869,PART_0024,Smith LLC,Silver,North,PROD_004,Business Loan,Loans,Kristina Kim,montgomerycaitlyn@example.net,667.0,Very High,564594.36,0.06,33875.66,Won,2025-09-23,32.51,0.5823
+REF_000870,PART_0023,Eaton LLC,Bronze,East,PROD_003,Personal Loan,Loans,Wendy Lee,beth20@example.org,850.0,Medium,10997.44,0.05,0.0,Qualified,2025-11-18,69.11,0.4692
+REF_000871,PART_0010,Zuniga-Martinez,Bronze,West,PROD_004,Business Loan,Loans,Whitney Schultz,jennifer65@example.com,728.0,High,231858.98,0.06,0.0,Contacted,2025-06-29,67.65,0.6857
+REF_000872,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_001,Savings Account,Deposits,Tina Higgins,waltonjeffrey@example.net,636.0,High,8793.21,0.02,0.0,Contacted,2025-04-06,22.05,0.7198
+REF_000873,PART_0027,Parrish Inc,Silver,Central,PROD_001,Savings Account,Deposits,Fred Fischer,charlesjohnson@example.com,683.0,Low,4499.43,0.02,0.0,Submitted,2025-10-03,27.51,0.7055
+REF_000874,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_004,Business Loan,Loans,John Cruz,ibridges@example.org,727.0,Low,180854.66,0.06,0.0,Submitted,2025-07-16,42.31,0.9279
+REF_000875,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_001,Savings Account,Deposits,Mary Mendoza,vincentangela@example.org,608.0,Low,6186.39,0.02,0.0,Contacted,2025-11-22,32.7,0.4621
+REF_000876,PART_0047,Barton-Stafford,Silver,East,PROD_004,Business Loan,Loans,Jeffrey Wiggins,xmiller@example.net,743.0,High,129598.19,0.06,0.0,Submitted,2025-05-16,35.22,0.5772
+REF_000877,PART_0043,Logan and Sons,Platinum,West,PROD_004,Business Loan,Loans,Sarah Parker,nicoleshaffer@example.net,619.0,High,536649.67,0.06,0.0,Lost,2025-09-23,2.98,0.7594
+REF_000878,PART_0006,Mcmillan PLC,Bronze,Central,PROD_004,Business Loan,Loans,Mary Vang,tracey35@example.org,668.0,High,278180.43,0.06,0.0,Contacted,2024-12-12,72.88,0.7743
+REF_000879,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,Timothy Mcdaniel,kara05@example.com,700.0,Very High,110194.48,0.045,0.0,Lost,2025-03-03,32.3,0.103
+REF_000880,PART_0049,Smith and Sons,Bronze,North,PROD_005,Investment Account,Investments,Lindsay Adams,zunigazachary@example.com,564.0,Very High,120299.33,0.045,5413.47,Won,2024-12-17,108.44,0.2862
+REF_000881,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_004,Business Loan,Loans,Timothy Wright,zdiaz@example.net,739.0,Very High,321556.68,0.06,0.0,Submitted,2025-09-23,36.21,0.5094
+REF_000882,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,Susan Turner,nlopez@example.net,681.0,High,110633.9,0.045,0.0,Contacted,2025-03-07,74.1,0.5229
+REF_000883,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Charles Kemp,qhayden@example.org,585.0,Very High,31180.32,0.05,0.0,Qualified,2025-06-17,323.83,0.7778
+REF_000884,PART_0011,Ford LLC,Platinum,South,PROD_002,Credit Card,Cards,Daniel Freeman,williamwilliams@example.com,778.0,High,1164.83,0.03,34.95,Won,2025-05-01,74.21,0.8617
+REF_000885,PART_0038,Kirk Group,Silver,South,PROD_002,Credit Card,Cards,Anthony Gomez,jessica71@example.com,553.0,Low,5870.74,0.03,0.0,Submitted,2025-10-06,91.22,0.8473
+REF_000886,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Natalie Pierce,jeffrey36@example.org,657.0,Very High,18309.8,0.05,0.0,Qualified,2024-12-25,6.01,0.8666
+REF_000887,PART_0048,Barker and Sons,Silver,Central,PROD_003,Personal Loan,Loans,James Reyes,alexis16@example.org,616.0,Very High,54792.76,0.05,0.0,Lost,2025-01-12,41.44,0.7775
+REF_000888,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Angela Watson,tgonzales@example.com,690.0,Medium,6296.51,0.02,125.93,Won,2025-05-29,57.87,0.7484
+REF_000889,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Roger Bryant,jcarroll@example.com,628.0,High,180809.23,0.06,0.0,Lost,2024-12-28,8.33,0.8453
+REF_000890,PART_0033,Williams-Porter,Platinum,South,PROD_002,Credit Card,Cards,Nancy Mckay,logan25@example.org,839.0,Very High,4820.06,0.03,0.0,Qualified,2025-07-02,16.8,0.8599
+REF_000891,PART_0028,Cunningham and Sons,Silver,West,PROD_005,Investment Account,Investments,Melanie Shaffer,fjohns@example.com,652.0,Very High,189845.4,0.045,0.0,Qualified,2025-07-14,47.41,0.2066
+REF_000892,PART_0008,Washington-Rodriguez,Silver,West,PROD_005,Investment Account,Investments,William Foster,lfreeman@example.net,806.0,High,64795.55,0.045,0.0,Contacted,2025-10-13,7.0,0.6506
+REF_000893,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Andrew Beard,middletonmichael@example.net,650.0,Very High,2780.13,0.03,0.0,Qualified,2025-08-05,45.43,0.5149
+REF_000894,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_001,Savings Account,Deposits,Ashley Smith,sheri68@example.com,772.0,Low,7762.72,0.02,0.0,Contacted,2025-04-26,31.52,0.5987
+REF_000895,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_005,Investment Account,Investments,Erin Rodgers,rebecca89@example.org,702.0,Very High,154416.23,0.045,6948.73,Won,2025-01-18,2.0,0.577
+REF_000896,PART_0004,Evans Group,Bronze,North,PROD_005,Investment Account,Investments,Kendra Phillips,james59@example.org,711.0,Low,167259.59,0.045,0.0,Qualified,2025-08-21,88.66,0.894
+REF_000897,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_005,Investment Account,Investments,Taylor Smith,tony11@example.net,616.0,High,110474.14,0.045,0.0,Qualified,2025-02-04,154.03,0.5754
+REF_000898,PART_0015,Campbell-Coffey,Bronze,East,PROD_003,Personal Loan,Loans,Shawna Alexander,wallacechad@example.com,660.0,Very High,76411.32,0.05,0.0,Contacted,2024-12-25,11.45,0.557
+REF_000899,PART_0030,Key LLC,Silver,East,PROD_002,Credit Card,Cards,Michael Swanson,nunezsara@example.com,681.0,Medium,2416.82,0.03,0.0,Submitted,2025-11-14,11.22,0.6619
+REF_000900,PART_0022,Larson PLC,Bronze,Central,PROD_003,Personal Loan,Loans,Mary Nelson,garciacrystal@example.org,596.0,Very High,271758.22,0.05,0.0,Submitted,2025-07-26,6.94,0.3975
+REF_000901,PART_0024,Smith LLC,Silver,North,PROD_001,Savings Account,Deposits,Matthew Brown,oliverjohn@example.net,658.0,High,5465.36,0.02,0.0,Submitted,2025-02-21,31.66,0.9065
+REF_000902,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_001,Savings Account,Deposits,Michael Mills,qramos@example.org,669.0,Very High,8011.9,0.02,160.24,Won,2025-01-22,38.64,0.9054
+REF_000903,PART_0006,Mcmillan PLC,Bronze,Central,PROD_005,Investment Account,Investments,Dr. Wayne Strickland,hernandezkayla@example.com,688.0,Medium,28226.78,0.045,0.0,Lost,2025-06-28,18.84,0.6239
+REF_000904,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_004,Business Loan,Loans,Katherine Young,marilyn15@example.com,738.0,Very High,227122.01,0.06,13627.32,Won,2025-01-07,3.9,0.661
+REF_000905,PART_0001,Solomon-Ward,Platinum,North,PROD_004,Business Loan,Loans,Sandra Young,eric72@example.com,720.0,High,275547.0,0.06,16532.82,Won,2025-11-29,5.05,0.841
+REF_000906,PART_0001,Solomon-Ward,Platinum,North,PROD_005,Investment Account,Investments,Brooke Hubbard,andre90@example.org,639.0,Very High,51251.83,0.045,0.0,Qualified,2024-12-20,16.36,0.7262
+REF_000907,PART_0015,Campbell-Coffey,Bronze,East,PROD_005,Investment Account,Investments,Deborah Powell,dorothyrivera@example.net,573.0,High,143460.61,0.045,0.0,Qualified,2025-09-17,18.31,0.6039
+REF_000908,PART_0003,Acosta-Parrish,Silver,West,PROD_004,Business Loan,Loans,Brittney Black,georgepena@example.org,478.0,Low,96198.21,0.06,0.0,Submitted,2025-12-07,40.52,0.705
+REF_000909,PART_0023,Eaton LLC,Bronze,East,PROD_002,Credit Card,Cards,Mr. Nicolas Whitney,stephensjasmin@example.org,699.0,Medium,2724.37,0.03,81.73,Won,2025-06-10,163.84,0.3665
+REF_000910,PART_0040,Hebert-Soto,Bronze,Central,PROD_001,Savings Account,Deposits,Kelly Smith,glenntara@example.net,581.0,High,2389.33,0.02,0.0,Qualified,2025-10-12,68.3,0.694
+REF_000911,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_002,Credit Card,Cards,Diane Kennedy,julie13@example.com,593.0,Low,2056.87,0.03,0.0,Lost,2025-03-15,16.33,0.6667
+REF_000912,PART_0047,Barton-Stafford,Silver,East,PROD_005,Investment Account,Investments,Tracey Suarez,ngarcia@example.org,786.0,Medium,125994.38,0.045,0.0,Submitted,2025-10-07,57.43,0.7245
+REF_000913,PART_0038,Kirk Group,Silver,South,PROD_002,Credit Card,Cards,David Carter,kramerjohn@example.org,709.0,Very High,3083.89,0.03,0.0,Contacted,2025-09-06,20.2,0.6248
+REF_000914,PART_0001,Solomon-Ward,Platinum,North,PROD_004,Business Loan,Loans,Andrea Hartman,christophersmith@example.org,586.0,Medium,308298.79,0.06,0.0,Submitted,2025-05-29,45.22,0.8554
+REF_000915,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Jeffrey King,yhahn@example.net,463.0,High,126306.69,0.045,0.0,Lost,2025-02-19,42.47,0.7966
+REF_000916,PART_0015,Campbell-Coffey,Bronze,East,PROD_001,Savings Account,Deposits,Morgan Molina,shawn86@example.com,695.0,Very High,3189.08,0.02,0.0,Submitted,2025-08-31,40.89,0.702
+REF_000917,PART_0038,Kirk Group,Silver,South,PROD_001,Savings Account,Deposits,Joseph Atkinson,gilessara@example.net,771.0,High,4196.74,0.02,83.93,Won,2025-07-13,5.11,0.4785
+REF_000918,PART_0022,Larson PLC,Bronze,Central,PROD_005,Investment Account,Investments,Cory Roberts,shawncarter@example.net,732.0,Very High,60762.51,0.045,0.0,Submitted,2025-06-25,60.38,0.6582
+REF_000919,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_001,Savings Account,Deposits,Erica Harris,zunigathomas@example.com,635.0,High,4881.42,0.02,0.0,Submitted,2025-06-04,39.03,0.7479
+REF_000920,PART_0004,Evans Group,Bronze,North,PROD_001,Savings Account,Deposits,Terry Kirby,erika34@example.net,734.0,Medium,2371.42,0.02,0.0,Proposal,2025-10-25,98.27,0.4995
+REF_000921,PART_0009,Brown-Miller,Gold,West,PROD_004,Business Loan,Loans,Ashley Martin,bjackson@example.net,520.0,High,405042.28,0.06,0.0,Submitted,2025-08-10,16.9,0.5808
+REF_000922,PART_0002,Peterson-Hart,Gold,South,PROD_003,Personal Loan,Loans,Henry Hall,timothy04@example.org,849.0,Low,139037.39,0.05,6951.87,Won,2024-12-25,5.97,0.9228
+REF_000923,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_003,Personal Loan,Loans,Richard Fuentes,keith86@example.org,729.0,Low,56293.19,0.05,0.0,Proposal,2025-01-13,48.26,0.5218
+REF_000924,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_004,Business Loan,Loans,Alexander Morris,jacob13@example.com,764.0,High,336536.12,0.06,0.0,Qualified,2025-03-13,5.24,0.9366
+REF_000925,PART_0006,Mcmillan PLC,Bronze,Central,PROD_005,Investment Account,Investments,Denise Franklin MD,mcconnellsean@example.org,671.0,High,82793.89,0.045,0.0,Contacted,2025-05-15,10.21,0.2799
+REF_000926,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_001,Savings Account,Deposits,Sandra Walker,sharonowens@example.net,783.0,Very High,7240.99,0.02,0.0,Proposal,2025-11-03,90.42,0.7833
+REF_000927,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_002,Credit Card,Cards,Jordan Brown,xanderson@example.org,574.0,High,1628.1,0.03,48.84,Won,2025-10-12,106.94,0.5434
+REF_000928,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_001,Savings Account,Deposits,Philip Bailey,jamesalice@example.com,652.0,Very High,9202.19,0.02,0.0,Qualified,2025-06-03,175.11,0.5141
+REF_000929,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_002,Credit Card,Cards,Gregory Bradford,carl90@example.org,574.0,Very High,2777.2,0.03,0.0,Qualified,2025-08-18,23.13,0.9753
+REF_000930,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Nathan Rosales,harriselizabeth@example.org,684.0,Very High,148968.55,0.045,0.0,Contacted,2025-08-06,1.38,0.7177
+REF_000931,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_001,Savings Account,Deposits,Kara Patton MD,calebprice@example.net,761.0,High,1827.04,0.02,36.54,Won,2025-01-05,28.85,0.7868
+REF_000932,PART_0011,Ford LLC,Platinum,South,PROD_004,Business Loan,Loans,Carolyn Mcbride,beardcarrie@example.net,820.0,High,71731.6,0.06,4303.9,Won,2025-08-09,19.05,0.8325
+REF_000933,PART_0033,Williams-Porter,Platinum,South,PROD_005,Investment Account,Investments,Morgan Schneider,amy21@example.com,796.0,Low,159794.84,0.045,7190.77,Won,2025-02-02,16.69,0.7346
+REF_000934,PART_0046,Cline Ltd,Bronze,West,PROD_003,Personal Loan,Loans,Christine King,pricechelsea@example.com,655.0,High,39646.69,0.05,1982.33,Won,2025-06-29,12.25,0.5664
+REF_000935,PART_0037,Cohen PLC,Bronze,West,PROD_005,Investment Account,Investments,Katelyn Mitchell,amanda13@example.org,705.0,Low,110541.41,0.045,0.0,Proposal,2025-12-01,135.87,0.5954
+REF_000936,PART_0016,Hodge Inc,Bronze,North,PROD_005,Investment Account,Investments,Gregory Brown,bakeraaron@example.com,667.0,Medium,129880.55,0.045,0.0,Proposal,2025-09-17,142.02,0.8599
+REF_000937,PART_0020,Mitchell LLC,Silver,North,PROD_005,Investment Account,Investments,Brandon Vasquez,wsosa@example.com,686.0,Low,129785.81,0.045,0.0,Qualified,2025-09-14,63.24,0.8991
+REF_000938,PART_0006,Mcmillan PLC,Bronze,Central,PROD_001,Savings Account,Deposits,Tyler Jefferson,jamescunningham@example.net,599.0,High,3083.68,0.02,0.0,Submitted,2025-06-27,26.2,0.2146
+REF_000939,PART_0019,Freeman LLC,Bronze,West,PROD_005,Investment Account,Investments,Kelly Elliott DDS,lmartinez@example.org,724.0,High,104320.68,0.045,0.0,Contacted,2025-03-23,99.62,0.3682
+REF_000940,PART_0030,Key LLC,Silver,East,PROD_005,Investment Account,Investments,Debbie Coleman,stownsend@example.com,732.0,Low,50131.09,0.045,0.0,Proposal,2025-05-10,84.16,0.7967
+REF_000941,PART_0036,Beard and Sons,Bronze,Central,PROD_004,Business Loan,Loans,John Richardson,dherrera@example.org,796.0,High,214226.27,0.06,0.0,Contacted,2025-12-02,0.11,0.9547
+REF_000942,PART_0004,Evans Group,Bronze,North,PROD_003,Personal Loan,Loans,Traci Cook,joshua73@example.net,712.0,High,43712.0,0.05,2185.6,Won,2025-11-19,15.52,0.8566
+REF_000943,PART_0049,Smith and Sons,Bronze,North,PROD_004,Business Loan,Loans,Scott Lewis,saracollins@example.net,639.0,Medium,310969.44,0.06,0.0,Submitted,2025-05-18,2.39,0.3653
+REF_000944,PART_0000,"Bentley, Wolfe and Garza",Bronze,Central,PROD_005,Investment Account,Investments,Lisa Arroyo,petersenrichard@example.net,700.0,Very High,167699.86,0.045,0.0,Contacted,2025-01-27,18.82,0.5443
+REF_000945,PART_0003,Acosta-Parrish,Silver,West,PROD_002,Credit Card,Cards,Kristy Franco,jonathan06@example.net,676.0,High,1254.2,0.03,37.63,Won,2025-08-06,43.26,0.8535
+REF_000946,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Maurice Lyons,reevesdylan@example.org,754.0,Very High,57086.92,0.045,0.0,Contacted,2025-08-31,103.41,0.5951
+REF_000947,PART_0028,Cunningham and Sons,Silver,West,PROD_002,Credit Card,Cards,Robert Vincent,garygreene@example.com,770.0,Low,5011.92,0.03,0.0,Qualified,2025-04-11,93.89,0.5176
+REF_000948,PART_0018,Miller-Martinez,Silver,West,PROD_003,Personal Loan,Loans,Melinda Hanna DVM,nealnathan@example.com,578.0,High,39780.84,0.05,1989.04,Won,2025-02-20,55.63,0.7384
+REF_000949,PART_0003,Acosta-Parrish,Silver,West,PROD_005,Investment Account,Investments,Dawn Thomas,trankristina@example.org,609.0,Medium,166814.66,0.045,0.0,Proposal,2024-12-25,7.24,0.4516
+REF_000950,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Christopher Price,joshuabishop@example.com,680.0,Low,83188.22,0.05,0.0,Proposal,2025-08-11,9.57,0.825
+REF_000951,PART_0018,Miller-Martinez,Silver,West,PROD_002,Credit Card,Cards,Christina Crawford,james67@example.com,558.0,Very High,3651.0,0.03,0.0,Qualified,2025-04-20,21.02,0.3406
+REF_000952,PART_0015,Campbell-Coffey,Bronze,East,PROD_004,Business Loan,Loans,Andrew Henry,michael59@example.net,743.0,High,267382.75,0.06,16042.96,Won,2025-11-12,12.51,0.6575
+REF_000953,PART_0036,Beard and Sons,Bronze,Central,PROD_001,Savings Account,Deposits,Michael Kim,mark14@example.org,683.0,Low,3095.31,0.02,0.0,Qualified,2025-06-06,84.42,0.3985
+REF_000954,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_003,Personal Loan,Loans,Jason Miller,tony05@example.net,603.0,Very High,107307.25,0.05,0.0,Contacted,2025-02-06,6.63,0.9265
+REF_000955,PART_0014,Wagner and Sons,Bronze,Central,PROD_005,Investment Account,Investments,Maria Solomon,feliciajones@example.org,716.0,Medium,74647.53,0.045,0.0,Proposal,2025-10-25,8.67,0.6051
+REF_000956,PART_0004,Evans Group,Bronze,North,PROD_002,Credit Card,Cards,Jeffrey Garner,ronald90@example.net,694.0,High,2541.78,0.03,76.25,Won,2024-12-19,22.75,0.7049
+REF_000957,PART_0040,Hebert-Soto,Bronze,Central,PROD_004,Business Loan,Loans,Jason Singh,ianturner@example.com,655.0,Very High,342379.39,0.06,0.0,Qualified,2025-01-12,165.73,0.5758
+REF_000958,PART_0044,Rivera and Sons,Bronze,Central,PROD_003,Personal Loan,Loans,Caitlin Wilson,emiller@example.org,619.0,High,74767.09,0.05,0.0,Contacted,2025-09-04,25.65,0.5943
+REF_000959,PART_0013,Sharp and Sons,Bronze,South,PROD_004,Business Loan,Loans,Matthew Douglas,michaelbutler@example.com,703.0,High,192427.17,0.06,11545.63,Won,2025-02-25,7.81,0.4812
+REF_000960,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_004,Business Loan,Loans,Angela Winters,carolyn69@example.net,684.0,Very High,146037.58,0.06,0.0,Proposal,2025-10-21,21.61,0.7083
+REF_000961,PART_0031,Watkins-Randall,Bronze,South,PROD_004,Business Loan,Loans,David Scott,thomasjessica@example.net,643.0,Medium,175752.67,0.06,0.0,Qualified,2025-04-16,18.51,0.9474
+REF_000962,PART_0026,"Spears, Goodman and Summers",Bronze,West,PROD_005,Investment Account,Investments,Jimmy Jones,romerochristina@example.net,785.0,Low,55366.89,0.045,2491.51,Won,2025-09-18,51.93,0.5426
+REF_000963,PART_0034,Foster-Richardson,Platinum,South,PROD_002,Credit Card,Cards,Anthony Little,yjones@example.net,850.0,Medium,4055.27,0.03,121.66,Won,2025-11-02,44.33,0.8694
+REF_000964,PART_0033,Williams-Porter,Platinum,South,PROD_004,Business Loan,Loans,Amy Cox,aayala@example.org,763.0,High,226957.55,0.06,13617.45,Won,2025-03-22,13.78,0.8134
+REF_000965,PART_0007,"Wade, Brown and Lopez",Gold,East,PROD_005,Investment Account,Investments,Timothy Miller,olivia16@example.com,593.0,High,73307.3,0.045,0.0,Submitted,2025-06-30,17.3,0.8188
+REF_000966,PART_0021,Hunter-Williams,Bronze,South,PROD_001,Savings Account,Deposits,Melissa Brown,allenbradley@example.net,628.0,High,4453.6,0.02,89.07,Won,2025-08-26,13.92,0.6223
+REF_000967,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_005,Investment Account,Investments,Mr. Michael Hebert,danielpruitt@example.com,710.0,High,99079.72,0.045,0.0,Proposal,2025-03-07,4.94,0.9018
+REF_000968,PART_0040,Hebert-Soto,Bronze,Central,PROD_002,Credit Card,Cards,Richard Perez,wilsonrose@example.net,752.0,High,3983.06,0.03,0.0,Proposal,2025-02-17,0.0,0.5086
+REF_000969,PART_0016,Hodge Inc,Bronze,North,PROD_003,Personal Loan,Loans,Lisa Walters,aaron35@example.org,617.0,Medium,58272.0,0.05,2913.6,Won,2025-02-04,231.2,0.5483
+REF_000970,PART_0028,Cunningham and Sons,Silver,West,PROD_004,Business Loan,Loans,Daniel Weber,qfowler@example.org,773.0,Medium,157881.3,0.06,9472.88,Won,2025-03-12,78.14,0.6586
+REF_000971,PART_0032,Weaver-Nguyen,Bronze,South,PROD_004,Business Loan,Loans,Karina Riggs,yortega@example.net,622.0,Very High,202618.9,0.06,0.0,Qualified,2025-10-12,64.73,0.5895
+REF_000972,PART_0013,Sharp and Sons,Bronze,South,PROD_002,Credit Card,Cards,Laura Hamilton,sanchezkevin@example.com,715.0,Low,2396.67,0.03,0.0,Contacted,2025-11-01,236.6,0.6614
+REF_000973,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,Dennis Olson,richardvasquez@example.org,415.0,Very High,95857.12,0.045,0.0,Proposal,2025-03-01,29.64,0.8569
+REF_000974,PART_0013,Sharp and Sons,Bronze,South,PROD_004,Business Loan,Loans,Jessica Gibson,kathleen08@example.net,656.0,High,337023.87,0.06,0.0,Lost,2025-07-06,15.4,0.7673
+REF_000975,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_005,Investment Account,Investments,Daniel Murphy,williamthomas@example.org,660.0,Medium,262883.23,0.045,0.0,Qualified,2025-09-09,17.54,0.7879
+REF_000976,PART_0011,Ford LLC,Platinum,South,PROD_002,Credit Card,Cards,Brooke Vega,aharris@example.org,683.0,Very High,1249.76,0.03,0.0,Proposal,2025-03-25,153.52,0.956
+REF_000977,PART_0045,"Nelson, Flores and Lopez",Silver,Central,PROD_004,Business Loan,Loans,Scott Padilla,knewman@example.org,788.0,High,208334.28,0.06,0.0,Qualified,2025-06-25,2.71,0.6614
+REF_000978,PART_0018,Miller-Martinez,Silver,West,PROD_002,Credit Card,Cards,Steven Smith,millergregory@example.org,592.0,Medium,1674.41,0.03,0.0,Proposal,2024-12-26,23.62,0.7819
+REF_000979,PART_0019,Freeman LLC,Bronze,West,PROD_003,Personal Loan,Loans,Melissa Tucker,seth35@example.org,632.0,Very High,47456.18,0.05,0.0,Submitted,2025-07-21,227.92,0.6328
+REF_000980,PART_0046,Cline Ltd,Bronze,West,PROD_005,Investment Account,Investments,Grace Lang,tylerhoffman@example.com,649.0,High,88869.36,0.045,0.0,Proposal,2025-01-29,15.45,0.7238
+REF_000981,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_001,Savings Account,Deposits,Shane Jones,nsimpson@example.org,688.0,Low,2678.87,0.02,53.58,Won,2024-12-23,5.93,0.6866
+REF_000982,PART_0041,"Brown, Davis and Frank",Silver,East,PROD_004,Business Loan,Loans,Crystal Baldwin,lancestokes@example.net,714.0,Medium,323320.15,0.06,0.0,Submitted,2025-06-18,40.35,0.7113
+REF_000983,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_001,Savings Account,Deposits,Laura Gross MD,cummingsrebecca@example.net,721.0,Low,9165.31,0.02,183.31,Won,2025-11-29,2.66,0.6849
+REF_000984,PART_0034,Foster-Richardson,Platinum,South,PROD_002,Credit Card,Cards,Christine Fields,oporter@example.com,586.0,Very High,3539.99,0.03,0.0,Submitted,2025-03-01,2.06,0.5177
+REF_000985,PART_0039,"Ferrell, Williams and Cox",Silver,West,PROD_003,Personal Loan,Loans,Bobby White,valerie29@example.net,634.0,Low,40852.54,0.05,0.0,Proposal,2025-05-13,14.47,0.7848
+REF_000986,PART_0002,Peterson-Hart,Gold,South,PROD_004,Business Loan,Loans,Christopher Austin,youngbruce@example.com,672.0,Medium,279937.44,0.06,16796.25,Won,2025-08-20,3.26,0.8183
+REF_000987,PART_0018,Miller-Martinez,Silver,West,PROD_005,Investment Account,Investments,Charles Hester,asellers@example.com,631.0,Very High,59452.47,0.045,0.0,Proposal,2025-04-29,27.36,0.6478
+REF_000988,PART_0042,"Wright, Patel and Torres",Bronze,East,PROD_002,Credit Card,Cards,Frank Wallace MD,katie22@example.net,726.0,Very High,1597.29,0.03,0.0,Contacted,2025-10-29,11.93,0.9089
+REF_000989,PART_0035,"Hughes, Barrera and Turner",Gold,North,PROD_003,Personal Loan,Loans,Lauren Walker,fdoyle@example.org,687.0,Very High,54988.12,0.05,0.0,Proposal,2025-02-14,5.92,0.8054
+REF_000990,PART_0025,"Mercer, Howard and Burns",Gold,South,PROD_003,Personal Loan,Loans,Casey Bonilla,amandagarrett@example.com,698.0,High,40525.49,0.05,0.0,Submitted,2025-03-22,13.27,0.8929
+REF_000991,PART_0017,"Joyce, Wilcox and Jones",Silver,South,PROD_003,Personal Loan,Loans,Sierra Willis,dlawrence@example.com,642.0,Medium,42838.86,0.05,0.0,Submitted,2025-06-09,30.5,0.5539
+REF_000992,PART_0049,Smith and Sons,Bronze,North,PROD_002,Credit Card,Cards,Crystal Hammond,bryantwilliam@example.com,718.0,Very High,1074.49,0.03,0.0,Lost,2025-05-29,31.65,0.7129
+REF_000993,PART_0005,Gregory-Rodriguez,Bronze,South,PROD_003,Personal Loan,Loans,Cody White,sarahdavenport@example.net,732.0,High,34221.26,0.05,0.0,Proposal,2025-05-31,2.89,0.5843
+REF_000994,PART_0016,Hodge Inc,Bronze,North,PROD_002,Credit Card,Cards,Amanda Lloyd,qmelendez@example.com,569.0,Very High,4500.46,0.03,0.0,Lost,2025-04-02,12.56,0.3921
+REF_000995,PART_0024,Smith LLC,Silver,North,PROD_005,Investment Account,Investments,Maria Castillo,ymassey@example.org,633.0,Low,59552.27,0.045,0.0,Submitted,2025-06-02,16.54,0.9067
+REF_000996,PART_0049,Smith and Sons,Bronze,North,PROD_001,Savings Account,Deposits,Molly Chambers,jamesmoore@example.com,645.0,Low,7494.71,0.02,149.89,Won,2025-10-22,59.63,0.787
+REF_000997,PART_0024,Smith LLC,Silver,North,PROD_002,Credit Card,Cards,Adriana Barnes,ffarmer@example.net,688.0,Very High,3074.54,0.03,92.24,Won,2025-01-21,14.34,0.5913
+REF_000998,PART_0029,"Parker, Collins and Bush",Bronze,Central,PROD_003,Personal Loan,Loans,Daniel Hudson,kochaaron@example.org,723.0,Medium,112307.6,0.05,0.0,Lost,2024-12-18,0.97,0.6113
+REF_000999,PART_0027,Parrish Inc,Silver,Central,PROD_002,Credit Card,Cards,Breanna Shaw,angelacarroll@example.com,698.0,Medium,2553.34,0.03,0.0,Lost,2025-10-21,40.75,0.5558

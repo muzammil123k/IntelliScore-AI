@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+easyocr
+spacy
+pandas
+xgboost
+mlflow
+python-multipart
+requests
+opencv-python-headless
