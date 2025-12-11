@@ -1,0 +1,31 @@
+{
+  "model_type": "random_forest",
+  "trained_at": "2025-12-09T14:45:34.702795",
+  "n_features": 17,
+  "feature_columns": [
+    "tier_encoded",
+    "region_encoded",
+    "category_encoded",
+    "income_encoded",
+    "deal_value",
+    "client_credit_score",
+    "response_time_hours",
+    "documentation_completeness",
+    "commission_rate",
+    "fast_response",
+    "high_credit",
+    "docs_complete",
+    "high_value",
+    "tier_response",
+    "credit_docs",
+    "log_deal_value",
+    "log_response_time"
+  ],
+  "metrics": {
+    "accuracy": 0.72,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.5218808777429467
+  }
+}

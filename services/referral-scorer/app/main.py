@@ -1,127 +1,102 @@
-
-# ===================================================================
-# REFERRAL SCORING SERVICE
-# File: services/referral-scorer/app/main.py
-# ===================================================================
-
-"""
-Referral Scoring Service - Production API
-Real-time referral success prediction
-"""
-
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
-from typing import Dict, List
+import sys
+import os
 import pandas as pd
-import numpy as np
-import joblib
-import logging
+import mlflow
+import mlflow.sklearn
+from fastapi import FastAPI
+from pydantic import BaseModel
+from fastapi.middleware.cors import CORSMiddleware
 
-logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger(__name__)
+# --- 1. SETUP PATHS ---
+# Add the shared folder to path so we can import FeatureEngineer
+sys.path.append("/app/shared/ml-pipeline")
 
-app = FastAPI(
-    title="IntelliScore Referral Scorer",
-    description="ML-powered referral success prediction",
-    version="1.0.0"
+# Attempt import
+try:
+    from train_model import FeatureEngineer
+except ImportError as e:
+    print(f"⚠️ Warning: Could not import FeatureEngineer. Error: {e}")
+
+# --- 2. CONFIGURATION ---
+app = FastAPI(title="Referral Scorer API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
-# Global model and features
-model = None
-feature_columns = None
-feature_engineer = None
+# Force local file storage
+mlflow.set_tracking_uri("file:///app/mlruns")
 
-class ReferralInput(BaseModel):
-    partner_tier: str = Field(..., description="Bronze/Silver/Gold/Platinum")
-    partner_region: str
-    product_category: str
-    client_income_level: str
-    deal_value: float = Field(..., gt=0)
-    client_credit_score: float = Field(..., ge=300, le=850)
-    response_time_hours: float = Field(..., ge=0)
-    documentation_completeness: float = Field(..., ge=0, le=1)
-    commission_rate: float = Field(..., ge=0, le=1)
-
-class PredictionResult(BaseModel):
-    success_probability: float
-    risk_level: str
-    priority: str
-    recommendation: str
-    key_factors: Dict[str, float]
-
-@app.on_event("startup")
-async def load_model():
-    """Load model on startup"""
-    global model, feature_columns, feature_engineer
-    
-    try:
-        model = joblib.load('data/models/referral/best_model.pkl')
-        feature_columns = joblib.load('data/models/referral/feature_columns.pkl')
-        
-        # Import feature engineer
-        import sys
-        sys.path.append('shared/ml-pipeline')
-        from train_model import FeatureEngineer
-        feature_engineer = FeatureEngineer()
-        
-        logger.info("✅ Model loaded successfully")
-    except Exception as e:
-        logger.error(f"❌ Error loading model: {str(e)}")
-        raise
-
-@app.post("/api/v1/score", response_model=PredictionResult)
-async def score_referral(referral: ReferralInput):
-    """Score a single referral"""
-    try:
-        # Convert to DataFrame
-        input_dict = referral.dict()
-        input_dict['status'] = 'Submitted'  # Dummy for feature engineering
-        df = pd.DataFrame([input_dict])
-        
-        # Engineer features
-        df_eng = feature_engineer.create_features(df)
-        X = df_eng[feature_columns]
-        
-        # Predict
-        probability = model.predict_proba(X)[0][1]
-        
-        # Determine risk and priority
-        if probability >= 0.7:
-            risk = "Low Risk"
-            priority = "HIGH"
-            recommendation = "✅ Fast-track approval - High success probability"
-        elif probability >= 0.5:
-            risk = "Medium Risk"
-            priority = "MEDIUM"
-            recommendation = "⚠️ Standard processing - Moderate success chance"
-        else:
-            risk = "High Risk"
-            priority = "LOW"
-            recommendation = "🔍 Additional validation recommended"
-        
-        # Key factors
-        factors = {
-            'partner_tier': 0.9 if referral.partner_tier == 'Platinum' else 0.5,
-            'response_speed': 1.0 if referral.response_time_hours < 24 else 0.5,
-            'documentation': referral.documentation_completeness,
-            'credit_score': (referral.client_credit_score - 300) / 550
-        }
-        
-        return PredictionResult(
-            success_probability=round(probability, 4),
-            risk_level=risk,
-            priority=priority,
-            recommendation=recommendation,
-            key_factors=factors
-        )
-        
-    except Exception as e:
-        logger.error(f"Error: {str(e)}")
-        raise HTTPException(status_code=500, detail=str(e))
+# --- 3. DATA SCHEMA ---
+class ReferralRequest(BaseModel):
+    income: float
+    loan_amount: float
+    client_credit_score: float
+    partner_tier: str
+    # Default values prevent 422 Errors if frontend forgets them
+    partner_region: str = "North"
+    product_category: str = "Loans"
+    client_income_level: str = "Medium"
+    deal_value: float = 0.0
+    response_time_hours: float = 24.0
+    documentation_completeness: float = 1.0
+    commission_rate: float = 0.0
 
 @app.get("/health")
-async def health():
-    return {"status": "healthy", "model_loaded": model is not None}
+def health():
+    return {"status": "active", "service": "Referral Scorer"}
+
+@app.post("/api/v1/score")
+def score(request: ReferralRequest):
+    try:
+        # A. Load Model
+        experiment = mlflow.get_experiment_by_name("Referral_Scorer_v1")
+        if not experiment:
+            return {"error": "Model not trained yet. Run training script."}
+        
+        runs = mlflow.search_runs(
+            experiment_ids=[experiment.experiment_id], 
+            order_by=["start_time DESC"], 
+            max_results=1
+        )
+        
+        if runs.empty:
+            return {"error": "No runs found."}
+            
+        run_id = runs.iloc[0].run_id
+        model_uri = f"runs:/{run_id}/model"
+        model = mlflow.sklearn.load_model(model_uri)
+
+        # B. Prepare Data
+        data_dict = request.dict()
+        df_raw = pd.DataFrame([data_dict])
+        
+        # C. Feature Engineering
+        engineer = FeatureEngineer()
+        df_eng = engineer.create_features(df_raw)
+        feature_cols = engineer.get_feature_columns()
+        
+        # Ensure columns exist
+        for col in feature_cols:
+            if col not in df_eng.columns: df_eng[col] = 0
+            
+        X_input = df_eng[feature_cols]
+
+        # D. Predict
+        probability = model.predict_proba(X_input)[0][1]
+
+        return {
+            "score": int(probability * 1000),
+            "probability": f"{probability:.2%}",
+            "risk_level": "Low" if probability > 0.7 else "High",
+            "model_version": run_id
+        }
+
+    except Exception as e:
+        return {"status": "error", "message": str(e)}
 
 if __name__ == "__main__":
     import uvicorn

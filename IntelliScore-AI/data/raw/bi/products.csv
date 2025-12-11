@@ -1,0 +1,6 @@
+product_id,name,category,commission_rate,avg_value
+PROD_001,Savings Account,Deposits,0.02,5000
+PROD_002,Credit Card,Cards,0.03,2500
+PROD_003,Personal Loan,Loans,0.05,50000
+PROD_004,Business Loan,Loans,0.06,250000
+PROD_005,Investment Account,Investments,0.045,100000

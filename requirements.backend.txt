@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pymongo
+requests
+pandas
+numpy
+torch
+spacy
+easyocr
+xgboost
+scikit-learn
